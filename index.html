@@ -29,7 +29,7 @@
                 padding: 0 !important;
                 margin: 0 !important;
             }
-            header, #banner-meta-diaria, #view-menu, #view-estadisticas, #view-imprimir,
+            header, #nav-rapida-global, #banner-meta-diaria, #view-menu, #view-estadisticas, #view-imprimir,
             #view-temario-pdf, #view-quiz, #view-resultados, #quiz-footer-bar,
             #modal-abandonar, .no-print {
                 display: none !important;
@@ -126,6 +126,17 @@
         </div>
     </header>
 
+    <!-- BARRA DE NAVEGACIÓN RÁPIDA PERMANENTE (FUERA DE EXAMEN) -->
+    <nav id="nav-rapida-global" class="no-print bg-slate-900 text-white border-b border-slate-800 sticky top-[76px] sm:top-[84px] z-40 shadow-xs">
+        <div class="max-w-5xl mx-auto px-3 py-2 flex items-center gap-1.5 sm:gap-2 overflow-x-auto text-xs font-bold">
+            <button type="button" id="nav-btn-inicio" onclick="volverMenu()" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white hover:bg-indigo-500 transition shrink-0">🏠 Inicio</button>
+            <button type="button" id="nav-btn-temas" onclick="irATemasMenu()" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 hover:bg-slate-700 hover:text-white transition shrink-0">📚 Temas</button>
+            <button type="button" id="nav-btn-imprimir" onclick="mostrarPantallaImprimir()" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 hover:bg-slate-700 hover:text-white transition shrink-0">🖨️ Imprimir PDF</button>
+            <button type="button" id="nav-btn-apuntes" onclick="mostrarPantallaTemarioPDF()" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 hover:bg-slate-700 hover:text-white transition shrink-0">📖 Apuntes</button>
+            <button type="button" id="nav-btn-estadisticas" onclick="mostrarPantallaEstadisticas()" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 hover:bg-slate-700 hover:text-white transition shrink-0">📊 Estadísticas</button>
+        </div>
+    </nav>
+
     <!-- BANNER META DIARIA -->
     <div id="banner-meta-diaria" class="hidden bg-amber-500 text-slate-950 px-4 py-2.5 text-center text-xs sm:text-sm font-bold shadow-xs flex flex-wrap justify-center items-center gap-2">
         <span>🔔 ¡Aviso de LAAF! Hoy aún no has completado tus 50 preguntas obligatorias. ¡A por ellas!</span>
@@ -203,7 +214,7 @@
             </div>
 
             <!-- ACORDEONES -->
-            <div class="space-y-4">
+            <div id="seccion-acordeones-temas" class="space-y-4">
                 <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
                     <button type="button" onclick="toggleAcordeon('bloque-gen')" class="w-full p-5 flex justify-between items-center bg-indigo-50/50 hover:bg-indigo-50 transition text-left">
                         <div>
@@ -327,9 +338,12 @@
         <!-- VISTA APUNTES Y TEMARIO DESARROLLADO -->
         <div id="view-temario-pdf" class="hidden space-y-4">
             <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
-                <div class="flex justify-between items-center border-b pb-4">
+                <div class="flex flex-wrap justify-between items-center gap-2 border-b pb-4">
                     <h2 class="text-lg sm:text-xl font-bold text-slate-900">Apuntes Desarrollados y Normativa Oficial</h2>
-                    <button type="button" onclick="volverMenu()" class="text-sm text-indigo-600 hover:text-indigo-800 font-bold">← Volver</button>
+                    <div class="flex items-center gap-3">
+                        <button type="button" onclick="cargarApuntesEnPantalla('esp_3')" class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border border-emerald-200 font-bold px-3 py-1.5 rounded-xl transition">Ir a Tema 3 (EFyC)</button>
+                        <button type="button" onclick="volverMenu()" class="text-sm text-indigo-600 hover:text-indigo-800 font-bold">← Volver</button>
+                    </div>
                 </div>
 
                 <div class="grid sm:grid-cols-2 gap-4">
@@ -516,7 +530,7 @@
                 "Taxonomía diagnóstica NANDA-I (dominios y clases)",
                 "Clasificación de Resultados de Enfermería (NOC) y Clasificación de Intervenciones de Enfermería (NIC)"
             ] },
-           "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Atención Primaria de Salud: organización, cartera de servicios y salud comunitaria.", apuntesHTML: "", pdfArchivo: "apuntes/enfermeria-familiar-comunitaria-resumen.pdf", normativa: [
+            "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Atención Primaria de Salud: organización, cartera de servicios y salud comunitaria.", apuntesHTML: "", pdfArchivo: "apuntes/enfermeria-familiar-comunitaria-resumen.pdf", normativa: [
                 "Constitución Española de 1978 (art. 43: derecho a la protección de la salud y organización de la salud pública; art. 148.1.21ª: competencias autonómicas en sanidad e higiene)",
                 "Ley 14/1986, de 25 de abril, General de Sanidad (articulación de la Atención Primaria de Salud, Zonas Básicas de Salud y Equipos de Atención Primaria)",
                 "Real Decreto 137/1984, de 11 de enero, sobre estructuras básicas de salud",
@@ -736,6 +750,43 @@
         let respuestaSeleccionada = false;
         let temaApunteSeleccionadoId = "gen_1";
         let cachePdfResumenHtml = null;
+
+        function actualizarBarraNavegacion(vistaActiva) {
+            const navEl = document.getElementById('nav-rapida-global');
+            if (!navEl) return;
+            if (vistaActiva === 'quiz') {
+                navEl.classList.add('hidden');
+                return;
+            }
+            navEl.classList.remove('hidden');
+
+            const mapaBotones = {
+                'menu': 'nav-btn-inicio',
+                'temas': 'nav-btn-temas',
+                'imprimir': 'nav-btn-imprimir',
+                'apuntes': 'nav-btn-apuntes',
+                'estadisticas': 'nav-btn-estadisticas'
+            };
+
+            Object.entries(mapaBotones).forEach(([claveVista, idBtn]) => {
+                const btn = document.getElementById(idBtn);
+                if (!btn) return;
+                if (claveVista === vistaActiva) {
+                    btn.className = "px-3 py-1.5 rounded-lg bg-indigo-600 text-white hover:bg-indigo-500 transition shrink-0";
+                } else {
+                    btn.className = "px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 hover:bg-slate-700 hover:text-white transition shrink-0";
+                }
+            });
+        }
+
+        function irATemasMenu() {
+            volverMenu();
+            const sec = document.getElementById('seccion-acordeones-temas');
+            if (sec) {
+                sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+            actualizarBarraNavegacion('temas');
+        }
 
         const EXAMENES_REALES_RESPALDO = [
             { id: "examen_2026", nombre: "Examen Oficial SACYL (2026)", archivo: "examenes/examen_2026.json" },
@@ -1322,6 +1373,7 @@
                 poblarSelectoresPDF();
                 actualizarControlesImpresion();
                 cargarApuntesEnPantalla("gen_1");
+                actualizarBarraNavegacion("menu");
             }
         }
 
@@ -1331,6 +1383,7 @@
             actualizarUIModalidad();
             verificarMetaDiariaUI();
             actualizarBannerExamenGuardado();
+            actualizarBarraNavegacion("menu");
             cargaInicialPromesa = ejecutarCargaInicial();
         });
 
@@ -1556,6 +1609,14 @@
             temaApunteSeleccionadoId = temaId;
             const info = CATALOGO_TEMAS[temaId];
             if (!info) return;
+
+            const selectGen = document.getElementById('select-tema-general-pdf');
+            const selectEsp = document.getElementById('select-tema-especifica-pdf');
+            if (info.bloque === "bloque-gen" && selectGen) {
+                selectGen.value = temaId;
+            } else if (selectEsp && Array.from(selectEsp.options).some(o => o.value === temaId)) {
+                selectEsp.value = temaId;
+            }
 
             document.getElementById('apunte-badge').textContent = info.label;
             document.getElementById('apunte-titulo').textContent = info.desc;
@@ -1946,6 +2007,7 @@
             document.getElementById('view-quiz').classList.remove('hidden');
             document.getElementById('header-stats').classList.remove('hidden');
             document.getElementById('quiz-footer-bar').classList.remove('hidden');
+            actualizarBarraNavegacion('quiz');
             document.getElementById('quiz-badge').textContent = badgeTexto;
             document.getElementById('total-q-num').textContent = preguntasActivas.length;
             actualizarContadorEnVivo();
@@ -2114,6 +2176,7 @@
             document.getElementById('quiz-footer-bar').classList.add('hidden');
             document.getElementById('header-stats').classList.add('hidden');
             document.getElementById('view-resultados').classList.remove('hidden');
+            actualizarBarraNavegacion('menu');
 
             let puntuacionFinal = Math.max(0, aciertos - (fallos * 0.25));
             let notaSobre10 = Math.min(10, (puntuacionFinal / (preguntasActivas.length || 90)) * 10);
@@ -2139,7 +2202,11 @@
 
         function mostrarPantallaEstadisticas() {
             document.getElementById('view-menu').classList.add('hidden');
+            document.getElementById('view-imprimir').classList.add('hidden');
+            document.getElementById('view-temario-pdf').classList.add('hidden');
+            document.getElementById('view-resultados').classList.add('hidden');
             document.getElementById('view-estadisticas').classList.remove('hidden');
+            actualizarBarraNavegacion('estadisticas');
 
             const exResumenEl = document.getElementById('resumen-examenes-stats');
             exResumenEl.innerHTML = '';
@@ -2172,7 +2239,11 @@
 
         function mostrarPantallaImprimir() {
             document.getElementById('view-menu').classList.add('hidden');
+            document.getElementById('view-estadisticas').classList.add('hidden');
+            document.getElementById('view-temario-pdf').classList.add('hidden');
+            document.getElementById('view-resultados').classList.add('hidden');
             document.getElementById('view-imprimir').classList.remove('hidden');
+            actualizarBarraNavegacion('imprimir');
             actualizarControlesImpresion();
         }
 
@@ -2342,7 +2413,11 @@
 
         function mostrarPantallaTemarioPDF() {
             document.getElementById('view-menu').classList.add('hidden');
+            document.getElementById('view-estadisticas').classList.add('hidden');
+            document.getElementById('view-imprimir').classList.add('hidden');
+            document.getElementById('view-resultados').classList.add('hidden');
             document.getElementById('view-temario-pdf').classList.remove('hidden');
+            actualizarBarraNavegacion('apuntes');
             cargarApuntesEnPantalla(temaApunteSeleccionadoId);
         }
 
@@ -2359,6 +2434,7 @@
             document.getElementById('view-temario-pdf').classList.add('hidden');
             document.getElementById('header-stats').classList.add('hidden');
             document.getElementById('view-menu').classList.remove('hidden');
+            actualizarBarraNavegacion('menu');
             renderizarAcordeonesTemas();
             verificarMetaDiariaUI();
         }
