@@ -6,6 +6,7 @@
     <title>ENFOPOS - Oposición SACYL</title>
     <link rel="icon" type="image/png" href="assets/logos/ENFOPOS.png">
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <style>
         @keyframes popUp {
             0% { transform: scale(0.8); opacity: 0; }
@@ -18,7 +19,7 @@
 
         @media print {
             @page {
-                margin: 16mm 15mm 16mm 15mm;
+                margin: 12mm 12mm 12mm 12mm;
             }
             html, body {
                 height: auto !important;
@@ -68,9 +69,9 @@
             background-color: #dc2626;
             color: #ffffff;
             font-weight: 800;
-            font-size: 0.95rem;
+            font-size: 0.85rem;
             letter-spacing: 0.06em;
-            padding: 3px 10px;
+            padding: 2px 8px;
             border-radius: 6px;
             margin-left: 8px;
             vertical-align: middle;
@@ -85,8 +86,8 @@
             .badge-anulada {
                 background-color: #dc2626 !important;
                 color: #ffffff !important;
-                font-size: 11pt !important;
-                padding: 2px 8px !important;
+                font-size: 8.5pt !important;
+                padding: 1px 6px !important;
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
             }
@@ -434,6 +435,10 @@
     <div id="pdf-print-area" class="hidden"></div>
 
     <script>
+        if (window.pdfjsLib && window.pdfjsLib.GlobalWorkerOptions) {
+            window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+        }
+
         let modalidadActual = localStorage.getItem('enfopos_modalidad') || 'libre';
 
         const COLORES_PASTEL = [
@@ -475,7 +480,7 @@
                 "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
                 "Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención",
                 "Real Decreto 664/1997, de 12 de mayo, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo",
-                "Orden ESS/1451/2013, de 29 de julio, por la que se establecen disposiciones para la prevención de lesiones causadas por instrumentos cortantes y punzantes en el sector sanitario y hospitalario",
+                "Orden ESS/1451/2013, de 29 de julio, por el que se establecen disposiciones para la prevención de lesiones causadas por instrumentos cortantes y punzantes en el sector sanitario y hospitalario",
                 "Real Decreto 487/1997, de 14 de abril, sobre manipulación manual de cargas y Real Decreto 665/1997 sobre agentes cancerígenos o mutágenos"
             ] },
             "gen_6": { bloque: "bloque-gen", label: "Tema 6", desc: "Bioética, consentimiento informado e instrucciones previas en Castilla y León.", apuntesHTML: "", normativa: [
@@ -511,7 +516,7 @@
                 "Taxonomía diagnóstica NANDA-I (dominios y clases)",
                 "Clasificación de Resultados de Enfermería (NOC) y Clasificación de Intervenciones de Enfermería (NIC)"
             ] },
-            "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Atención Primaria de Salud: organización, cartera de servicios y salud comunitaria.", apuntesHTML: "", normativa: [
+            "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Atención Primaria de Salud: organización, cartera de servicios y salud comunitaria.", apuntesHTML: "", pdfArchivo: "apuntes/enfermeria-familiar-comunitaria-resumen.pdf", normativa: [
                 "Real Decreto 137/1984, de 11 de enero, sobre estructuras básicas de salud",
                 "Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud",
                 "Decreto 73/2004 y normativa autonómica reguladora de la Cartera de Servicios de Atención Primaria de Castilla y León y programas de salud comunitaria"
@@ -713,6 +718,7 @@
         let cargaInicialPromesa = null;
         let respuestaSeleccionada = false;
         let temaApunteSeleccionadoId = "gen_1";
+        let cachePdfResumenHtml = null;
 
         const EXAMENES_REALES_RESPALDO = [
             { id: "examen_2026", nombre: "Examen Oficial SACYL (2026)", archivo: "examenes/examen_2026.json" },
@@ -1061,6 +1067,93 @@
             }
         }
 
+        function convertirObjetoApunteAHtml(info) {
+            if (!info || typeof info !== "object") return "";
+            const directo = info.apuntesHTML || info.contenidoHTML || info.html || info.resumenHTML;
+            if (typeof directo === "string" && directo.trim().length > 0) {
+                return directo;
+            }
+            const textoPlano = info.contenido || info.resumen || info.texto || info.desarrollo || "";
+            if (typeof textoPlano === "string" && textoPlano.trim().length > 0) {
+                return textoPlano
+                    .split(/\n{2,}/)
+                    .map(p => `<p>${p.trim().replace(/\n/g, "<br>")}</p>`)
+                    .join("");
+            }
+            const secciones = info.secciones || info.apartados || info.bloques;
+            if (Array.isArray(secciones) && secciones.length > 0) {
+                return secciones.map(sec => {
+                    if (typeof sec === "string") return `<p>${sec}</p>`;
+                    const tit = sec.titulo || sec.subtitulo || sec.nombre || "";
+                    const body = sec.html || sec.contenido || sec.texto || sec.resumen || "";
+                    const items = Array.isArray(sec.puntos || sec.items)
+                        ? `<ul class="list-disc pl-5 space-y-1">${(sec.puntos || sec.items).map(i => `<li>${i}</li>`).join("")}</ul>`
+                        : "";
+                    return `<div class="space-y-1.5">${tit ? `<h4 class="font-bold text-slate-900">${tit}</h4>` : ""}${body ? `<p>${body}</p>` : ""}${items}</div>`;
+                }).join("");
+            }
+            return "";
+        }
+
+        async function extraerHtmlDesdePdf(pdfUrl) {
+            if (cachePdfResumenHtml) return cachePdfResumenHtml;
+            try {
+                const res = await fetch(`${pdfUrl}?v=${Date.now()}`, { cache: 'no-store' });
+                if (!res.ok) return "";
+                const arrayBuffer = await res.arrayBuffer();
+                if (!window.pdfjsLib) return "";
+                const pdf = await window.pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+                const paginasHtml = [];
+
+                for (let p = 1; p <= pdf.numPages; p++) {
+                    const page = await pdf.getPage(p);
+                    const textContent = await page.getTextContent();
+                    const lineas = [];
+                    let lineaActual = "";
+                    let ultimoY = null;
+
+                    for (const item of textContent.items) {
+                        if (!item.str) continue;
+                        const y = Array.isArray(item.transform) ? Math.round(item.transform[5]) : null;
+                        if (ultimoY !== null && y !== null && Math.abs(y - ultimoY) > 4) {
+                            if (lineaActual.trim()) lineas.push(lineaActual.trim());
+                            lineaActual = item.str;
+                        } else {
+                            lineaActual += (lineaActual && !lineaActual.endsWith(" ") && !item.str.startsWith(" ") ? " " : "") + item.str;
+                        }
+                        if (y !== null) ultimoY = y;
+                    }
+                    if (lineaActual.trim()) lineas.push(lineaActual.trim());
+
+                    const parrafos = [];
+                    let bufferP = "";
+                    for (const ln of lineas) {
+                        if (/^[A-ZÁÉÍÓÚÑ0-9IVX]+[\s.:-]{1,4}[A-ZÁÉÍÓÚÑ]/.test(ln) && ln.length < 95) {
+                            if (bufferP.trim()) {
+                                parrafos.push(`<p>${bufferP.trim()}</p>`);
+                                bufferP = "";
+                            }
+                            parrafos.push(`<h4 class="font-bold text-slate-900 pt-1">${ln}</h4>`);
+                        } else {
+                            bufferP += (bufferP ? " " : "") + ln;
+                            if (/[.!?…]$/.test(ln) || bufferP.length > 420) {
+                                parrafos.push(`<p>${bufferP.trim()}</p>`);
+                                bufferP = "";
+                            }
+                        }
+                    }
+                    if (bufferP.trim()) parrafos.push(`<p>${bufferP.trim()}</p>`);
+                    paginasHtml.push(`<div class="space-y-2">${parrafos.join("")}</div>`);
+                }
+
+                cachePdfResumenHtml = paginasHtml.join('<hr class="my-3 border-slate-200">');
+                return cachePdfResumenHtml;
+            } catch (err) {
+                console.error("Error extrayendo PDF de resumen:", err);
+                return "";
+            }
+        }
+
         async function cargarCatalogoApuntesAutomatico() {
             let archivosApuntes = [];
             try {
@@ -1101,7 +1194,8 @@
                         if (infoNueva.bloque) CATALOGO_TEMAS[temaId].bloque = infoNueva.bloque;
                         if (infoNueva.label) CATALOGO_TEMAS[temaId].label = infoNueva.label;
                         if (infoNueva.desc) CATALOGO_TEMAS[temaId].desc = infoNueva.desc;
-                        if (infoNueva.apuntesHTML) CATALOGO_TEMAS[temaId].apuntesHTML = infoNueva.apuntesHTML;
+                        const htmlConvertido = convertirObjetoApunteAHtml(infoNueva);
+                        if (htmlConvertido) CATALOGO_TEMAS[temaId].apuntesHTML = htmlConvertido;
                         if (Array.isArray(infoNueva.normativa) && infoNueva.normativa.length > 0) {
                             CATALOGO_TEMAS[temaId].normativa = infoNueva.normativa;
                         } else if (Array.isArray(infoNueva.enlaces) && infoNueva.enlaces.length > 0) {
@@ -1115,6 +1209,13 @@
                     else Object.keys(data).forEach(k => aplicarTema(k, data[k]));
                 } catch (_) {}
             }));
+
+            if (CATALOGO_TEMAS["esp_3"] && !CATALOGO_TEMAS["esp_3"].apuntesHTML) {
+                const htmlPdfEsp3 = await extraerHtmlDesdePdf("apuntes/enfermeria-familiar-comunitaria-resumen.pdf");
+                if (htmlPdfEsp3) {
+                    CATALOGO_TEMAS["esp_3"].apuntesHTML = htmlPdfEsp3;
+                }
+            }
         }
 
         function obtenerPreguntasDeTemaCombinadas(temaId) {
@@ -1434,14 +1535,23 @@
             return [limpiarTextoReferencia(info.desc)].filter(Boolean);
         }
 
-        function cargarApuntesEnPantalla(temaId) {
+        async function cargarApuntesEnPantalla(temaId) {
             temaApunteSeleccionadoId = temaId;
             const info = CATALOGO_TEMAS[temaId];
             if (!info) return;
 
             document.getElementById('apunte-badge').textContent = info.label;
             document.getElementById('apunte-titulo').textContent = info.desc;
-            document.getElementById('apunte-contenido-html').innerHTML = info.apuntesHTML || `<p class="text-sm text-slate-700">${info.desc}</p>`;
+
+            let htmlCuerpo = info.apuntesHTML || "";
+            if (!htmlCuerpo && temaId === "esp_3") {
+                htmlCuerpo = await extraerHtmlDesdePdf("apuntes/enfermeria-familiar-comunitaria-resumen.pdf");
+                if (htmlCuerpo) {
+                    info.apuntesHTML = htmlCuerpo;
+                }
+            }
+
+            document.getElementById('apunte-contenido-html').innerHTML = htmlCuerpo || `<p class="text-sm text-slate-700">${info.desc}</p>`;
 
             const linksContainer = document.getElementById('apunte-bibliografia-links');
             linksContainer.innerHTML = '';
@@ -1462,7 +1572,7 @@
         function construirContenidoApunteImprimible(info) {
             const normas = obtenerNormativaTema(info);
             const normasHTML = normas.length > 0
-                ? `<div style="margin-top: 16px; border-top: 1px solid #cbd5e1; padding-top: 10px;"><h3 style="font-size: 11.5pt; margin: 0 0 6px;">Normativa, Leyes y Técnicas Aplicables</h3><ul style="font-size: 10pt; margin: 0; padding-left: 18px;">${normas.map(n => `<li style="margin-bottom: 4px;">${n}</li>`).join('')}</ul></div>`
+                ? `<div style="margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 8px;"><h3 style="font-size: 11pt; margin: 0 0 6px;">Normativa, Leyes y Técnicas Aplicables</h3><ul style="font-size: 9.5pt; margin: 0; padding-left: 18px;">${normas.map(n => `<li style="margin-bottom: 3px;">${n}</li>`).join('')}</ul></div>`
                 : '';
             const cuerpo = (info.apuntesHTML && String(info.apuntesHTML).trim().length > 0)
                 ? info.apuntesHTML
@@ -1470,94 +1580,72 @@
 
             return `
                 <div class="print-watermark">ENFOPOS-LAAF</div>
-                <div style="display: block; position: static; font-family: Arial, sans-serif; color: black; line-height: 1.5; margin: 0; padding: 0;">
-                    <div style="border-bottom: 1.5px solid #0f172a; padding-bottom: 8px; margin-bottom: 14px;">
-                        <p style="margin: 0; font-size: 10.5pt; font-weight: bold;">ENFOPOS por LAAF. Aplicación no oficial. Solicita la aplicación en lavendanoenf@gmail.com</p>
-                        <h1 style="margin: 6px 0 0; font-size: 14pt;">${info.label} — ${info.desc}</h1>
+                <div style="display: block; position: static; font-family: Arial, sans-serif; color: black; line-height: 1.4; margin: 0; padding: 0;">
+                    <div style="border-bottom: 1.5px solid #0f172a; padding-bottom: 6px; margin-bottom: 12px;">
+                        <p style="margin: 0; font-size: 10pt; font-weight: bold;">ENFOPOS por LAAF. Aplicación no oficial. Solicita la aplicación en lavendanoenf@gmail.com</p>
+                        <h1 style="margin: 4px 0 0; font-size: 13pt;">${info.label} — ${info.desc}</h1>
                     </div>
-                    <div style="font-size: 11pt; margin: 0; padding: 0;">${cuerpo}</div>
+                    <div style="font-size: 10pt; margin: 0; padding: 0;">${cuerpo}</div>
                     ${normasHTML}
                 </div>`;
         }
 
-        function imprimirApunteActual() {
-            const pdfUrl = "apuntes/enfermeria-familiar-comunitaria-resumen.pdf";
-            const printArea = document.getElementById('pdf-print-area');
+        async function imprimirApunteActual() {
+            const info = CATALOGO_TEMAS[temaApunteSeleccionadoId];
+            if (!info) return;
 
-            printArea.innerHTML = `
-                <iframe id="pdf-resumen-efc-frame" src="${pdfUrl}" style="position: fixed; inset: 0; width: 100vw; height: 100vh; border: none; z-index: 99999; background: #fff;" title="Enfermería Familiar y Comunitaria - Resumen"></iframe>`;
+            if (temaApunteSeleccionadoId === "esp_3") {
+                const pdfUrl = "apuntes/enfermeria-familiar-comunitaria-resumen.pdf";
+                const printArea = document.getElementById('pdf-print-area');
+                printArea.innerHTML = `
+                    <div id="pdf-resumen-efc-overlay" style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.85); z-index: 99999; display: flex; flex-direction: column; padding: 12px; gap: 8px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; background: #fff; padding: 8px 14px; border-radius: 10px; font-family: Arial, sans-serif; font-size: 12px;">
+                            <strong>Enfermería Familiar y Comunitaria — Resumen (PDF)</strong>
+                            <div style="display: flex; gap: 8px;">
+                                <button type="button" onclick="imprimirIframePdfResumen()" style="background: #4f46e5; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; font-weight: bold; cursor: pointer;">🖨️ Imprimir PDF</button>
+                                <button type="button" onclick="cerrarVisorPdfResumen()" style="background: #e2e8f0; color: #0f172a; border: none; padding: 6px 12px; border-radius: 6px; font-weight: bold; cursor: pointer;">✕ Cerrar</button>
+                            </div>
+                        </div>
+                        <iframe id="pdf-resumen-efc-frame" src="${pdfUrl}" style="flex: 1; width: 100%; border: none; border-radius: 10px; background: #fff;" title="Enfermería Familiar y Comunitaria - Resumen"></iframe>
+                    </div>`;
 
-            const frame = document.getElementById('pdf-resumen-efc-frame');
-            const lanzarImpresion = () => {
-                try {
-                    frame.contentWindow.focus();
-                    frame.contentWindow.print();
-                } catch (_) {
-                    window.print();
+                const frame = document.getElementById('pdf-resumen-efc-frame');
+                if (frame) {
+                    frame.addEventListener('load', () => {
+                        setTimeout(() => {
+                            try {
+                                frame.contentWindow.focus();
+                                frame.contentWindow.print();
+                            } catch (_) {}
+                        }, 250);
+                    }, { once: true });
                 }
-            };
-
-            if (frame) {
-                frame.addEventListener('load', () => {
-                    setTimeout(lanzarImpresion, 200);
-                }, { once: true });
-                setTimeout(lanzarImpresion, 600);
-            } else {
-                window.print();
+                return;
             }
+
+            if (!info.apuntesHTML) {
+                await cargarApuntesEnPantalla(temaApunteSeleccionadoId);
+            }
+            const printArea = document.getElementById('pdf-print-area');
+            printArea.innerHTML = construirContenidoApunteImprimible(CATALOGO_TEMAS[temaApunteSeleccionadoId]);
+            window.print();
         }
 
-        async function imprimirResumenEnfermeriaFamiliarComunitaria() {
-            let contenidoResumen = "";
-            const rutasCandidatas = [
-                "apuntes/enfermeria-familiar-comunitaria-resumen.html",
-                "apuntes/enfermeria-familiar-comunitaria-resumen.json",
-                "apuntes/enfermeria-familiar-comunitaria-resumen.md",
-                "apuntes/enfermeria-familiar-comunitaria-resumen.txt",
-                "enfermeria-familiar-comunitaria-resumen.html",
-                "enfermeria-familiar-comunitaria-resumen.json",
-                "enfermeria-familiar-comunitaria-resumen.md",
-                "enfermeria-familiar-comunitaria-resumen.txt"
-            ];
+        function imprimirIframePdfResumen() {
+            const frame = document.getElementById('pdf-resumen-efc-frame');
+            try {
+                if (frame && frame.contentWindow) {
+                    frame.contentWindow.focus();
+                    frame.contentWindow.print();
+                    return;
+                }
+            } catch (_) {}
+            window.open("apuntes/enfermeria-familiar-comunitaria-resumen.pdf", "_blank");
+        }
 
-            for (const ruta of rutasCandidatas) {
-                try {
-                    const res = await fetch(`${ruta}?v=${Date.now()}`, { cache: 'no-store' });
-                    if (!res.ok) continue;
-                    const rawText = await res.text();
-                    if (!rawText || !rawText.trim()) continue;
-
-                    if (ruta.endsWith('.json')) {
-                        try {
-                            const parsed = JSON.parse(rawText);
-                            const titulo = parsed.titulo || parsed.label || "Enfermería Familiar y Comunitaria — Resumen";
-                            const cuerpo = parsed.apuntesHTML || parsed.contenidoHTML || parsed.contenido || parsed.resumen || JSON.stringify(parsed, null, 2);
-                            contenidoResumen = `<h1 style="margin: 0 0 10px; font-size: 14pt;">${titulo}</h1><div>${cuerpo}</div>`;
-                            break;
-                        } catch (_) {}
-                    } else {
-                        contenidoResumen = rawText;
-                        break;
-                    }
-                } catch (_) {}
-            }
-
+        function cerrarVisorPdfResumen() {
             const printArea = document.getElementById('pdf-print-area');
-            const cuerpoFinal = contenidoResumen || `
-                <h1 style="margin: 0 0 10px; font-size: 14pt;">Enfermería Familiar y Comunitaria — Resumen</h1>
-                <p style="margin: 0 0 8px;">Atención Primaria de Salud, promoción de la salud, prevención comunitaria, abordaje familiar y seguimiento de pacientes crónicos y vulnerables en el marco del Sistema Nacional de Salud y Sacyl.</p>
-                <p style="margin: 0;"><strong>Normativa de referencia:</strong> Real Decreto 137/1984 sobre estructuras básicas de salud, Ley 14/1986 General de Sanidad, Ley 8/2010 de ordenación del sistema de salud de Castilla y León y cartera de servicios de Atención Primaria.</p>
-            `;
-
-            printArea.innerHTML = `
-                <div class="print-watermark">ENFOPOS-LAAF</div>
-                <div style="display: block; position: static; font-family: Arial, sans-serif; color: black; line-height: 1.5; margin: 0; padding: 0;">
-                    <div style="border-bottom: 1.5px solid #0f172a; padding-bottom: 8px; margin-bottom: 14px;">
-                        <p style="margin: 0; font-size: 10.5pt; font-weight: bold;">ENFOPOS por LAAF. Aplicación no oficial. Solicita la aplicación en lavendanoenf@gmail.com</p>
-                    </div>
-                    <div style="font-size: 11pt; margin: 0; padding: 0;">${cuerpoFinal}</div>
-                </div>`;
-            window.print();
+            if (printArea) printArea.innerHTML = "";
         }
 
         function renderizarAcordeonesTemas() {
@@ -2173,10 +2261,10 @@
 
             let htmlPreguntas = `
                 <div class="print-watermark">ENFOPOS-LAAF</div>
-                <div style="display: block; position: static; font-family: Arial, sans-serif; font-size: 11pt; line-height: 1.5; color: black; margin: 0; padding: 0;">
-                    <div style="border-bottom: 1.5px solid #0f172a; padding-bottom: 8px; margin-bottom: 16px;">
-                        <p style="margin: 0; font-size: 10.5pt; font-weight: bold;">ENFOPOS por LAAF. Aplicación no oficial. Solicita la aplicación en lavendanoenf@gmail.com</p>
-                        <p style="margin: 4px 0 0; font-size: 11.5pt; font-weight: bold;">${tituloDocumento}</p>
+                <div style="display: block; position: static; font-family: Arial, sans-serif; font-size: 9pt; line-height: 1.25; color: black; margin: 0; padding: 0;">
+                    <div style="border-bottom: 1px solid #0f172a; padding-bottom: 4px; margin-bottom: 8px;">
+                        <p style="margin: 0; font-size: 8.5pt; font-weight: bold;">ENFOPOS por LAAF. Aplicación no oficial. Solicita la aplicación en lavendanoenf@gmail.com</p>
+                        <p style="margin: 2px 0 0; font-size: 9.5pt; font-weight: bold;">${tituloDocumento}</p>
                     </div>`;
 
             let filasPlantilla = '';
@@ -2190,25 +2278,25 @@
                 const detalle = construirDetalleExplicacion(q);
                 const refLimpia = detalle.referenciaNormativa;
                 const estiloEnunciado = esAnulada
-                    ? 'margin-bottom: 6px; font-weight: bold; font-family: Arial, sans-serif; font-size: 11pt; line-height: 1.4; color: #dc2626;'
-                    : 'margin-bottom: 6px; font-weight: bold; font-family: Arial, sans-serif; font-size: 11pt; line-height: 1.4; color: black;';
+                    ? 'margin-bottom: 2px; font-weight: bold; font-family: Arial, sans-serif; font-size: 8.8pt; line-height: 1.2; color: #dc2626;'
+                    : 'margin-bottom: 2px; font-weight: bold; font-family: Arial, sans-serif; font-size: 8.8pt; line-height: 1.2; color: black;';
                 const badgeAnuladaPrint = esAnulada
                     ? ' <span class="badge-anulada">ANULADA</span>'
                     : '';
                 htmlPreguntas += `
-                    <div class="${esAnulada ? 'pregunta-anulada-texto' : ''}" style="margin-bottom: 1.6em; page-break-inside: avoid; break-inside: avoid;${esAnulada ? ' border-left: 3px solid #dc2626; padding-left: 8px;' : ''}">
+                    <div class="${esAnulada ? 'pregunta-anulada-texto' : ''}" style="margin-bottom: 0.65em; page-break-inside: avoid; break-inside: avoid;${esAnulada ? ' border-left: 2px solid #dc2626; padding-left: 5px;' : ''}">
                         <p style="${estiloEnunciado}"><b>${idx + 1}.</b> ${q.enunciado}${badgeAnuladaPrint}</p>
-                        <div style="padding-left: 0.8cm; display: flex; flex-direction: column; gap: 3px;">`;
+                        <div style="padding-left: 0.55cm; display: flex; flex-direction: column; gap: 1px;">`;
                 (q.opciones || []).forEach((op, opIdx) => {
-                    htmlPreguntas += `<div style="font-family: Arial, sans-serif; font-size: 10.5pt; line-height: 1.25; text-indent: -0.6cm; padding-left: 0.6cm; margin-bottom: 2px;${esAnulada ? ' color: #dc2626;' : ''}"><b>${String.fromCharCode(65 + opIdx)})</b> ${op}</div>`;
+                    htmlPreguntas += `<div style="font-family: Arial, sans-serif; font-size: 8.3pt; line-height: 1.15; text-indent: -0.45cm; padding-left: 0.45cm; margin-bottom: 1px;${esAnulada ? ' color: #dc2626;' : ''}"><b>${String.fromCharCode(65 + opIdx)})</b> ${op}</div>`;
                 });
                 htmlPreguntas += `</div></div>`;
 
                 filasPlantilla += `
                     <tr${esAnulada ? ' style="background-color: #fef2f2; color: #dc2626;"' : ''}>
-                        <td style="border: 1px solid #64748b; padding: 3px 8px; font-weight: bold; text-align: center; line-height: 1.2;">${idx + 1}</td>
-                        <td style="border: 1px solid #64748b; padding: 3px 8px; font-weight: bold; text-align: center; line-height: 1.2;">${letraCorrecta}</td>
-                        <td style="border: 1px solid #64748b; padding: 3px 8px; font-size: 9pt; line-height: 1.2;">${refLimpia}</td>
+                        <td style="border: 1px solid #64748b; padding: 2px 6px; font-weight: bold; text-align: center; line-height: 1.1;">${idx + 1}</td>
+                        <td style="border: 1px solid #64748b; padding: 2px 6px; font-weight: bold; text-align: center; line-height: 1.1;">${letraCorrecta}</td>
+                        <td style="border: 1px solid #64748b; padding: 2px 6px; font-size: 8pt; line-height: 1.1;">${refLimpia}</td>
                     </tr>`;
             });
 
@@ -2216,13 +2304,13 @@
 
             const htmlPlantillaFinal = `
                 <div class="page-break" style="display: block; position: static; font-family: Arial, sans-serif; color: black; margin: 0; padding: 0;">
-                    <h2 style="margin: 0 0 10px; font-size: 13pt;">Plantilla de Respuestas — ${tituloDocumento}</h2>
-                    <table style="width: 100%; border-collapse: collapse; font-size: 9.5pt;">
+                    <h2 style="margin: 0 0 6px; font-size: 10.5pt;">Plantilla de Respuestas — ${tituloDocumento}</h2>
+                    <table style="width: 100%; border-collapse: collapse; font-size: 8pt;">
                         <thead>
                             <tr style="background-color: #f1f5f9;">
-                                <th style="border: 1px solid #64748b; padding: 4px 8px; width: 14%; line-height: 1.2;">Pregunta</th>
-                                <th style="border: 1px solid #64748b; padding: 4px 8px; width: 16%; line-height: 1.2;">Respuesta</th>
-                                <th style="border: 1px solid #64748b; padding: 4px 8px; line-height: 1.2;">Referencia</th>
+                                <th style="border: 1px solid #64748b; padding: 2.5px 6px; width: 12%; line-height: 1.1;">Pregunta</th>
+                                <th style="border: 1px solid #64748b; padding: 2.5px 6px; width: 14%; line-height: 1.1;">Respuesta</th>
+                                <th style="border: 1px solid #64748b; padding: 2.5px 6px; line-height: 1.1;">Referencia</th>
                             </tr>
                         </thead>
                         <tbody>
