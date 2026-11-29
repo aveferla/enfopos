@@ -360,8 +360,8 @@
                 <div id="visor-apuntes-container" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-5">
                     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b border-slate-200 pb-4">
                         <div>
-                            <span id="apunte-badge" class="text-xs font-extrabold bg-indigo-700 text-white px-2.5 py-0.5 rounded-md">Tema 1</span>
-                            <h3 id="apunte-titulo" class="text-lg font-extrabold text-slate-900 mt-1">Estructura Consejería de Sanidad y GRS</h3>
+                            <span id="apunte-badge" class="text-xs font-extrabold bg-indigo-700 text-white px-2.5 py-0.5 rounded-md">Sin tema seleccionado</span>
+                            <h3 id="apunte-titulo" class="text-lg font-extrabold text-slate-900 mt-1">Selecciona un tema de Parte General o Parte Específica</h3>
                         </div>
                         <button type="button" onclick="imprimirApunteActual()" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-xs transition">🖨️ Imprimir / Guardar PDF</button>
                     </div>
@@ -464,6 +464,29 @@
             "bg-rose-50/70 border-rose-200 hover:bg-rose-50"
         ];
 
+        const NORMATIVA_ESP_3_BASE = [
+            "Constitución Española de 1978 (art. 43: derecho a la protección de la salud y organización de la salud pública; art. 148.1.21ª: competencias autonómicas en sanidad e higiene)",
+            "Ley 14/1986, de 25 de abril, General de Sanidad (articulación de la Atención Primaria de Salud, Zonas Básicas de Salud y Equipos de Atención Primaria)",
+            "Real Decreto 137/1984, de 11 de enero, sobre estructuras básicas de salud",
+            "Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización",
+            "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+            "Ley 33/2011, de 4 de octubre, General de Salud Pública",
+            "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+            "Orden SAS/1729/2010, de 17 de junio, por la que se aprueba y publica el programa formativo de la especialidad de Enfermería Familiar y Comunitaria",
+            "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (modificado por el Real Decreto 1302/2018)",
+            "Ley 8/2010, de 30 de agosto, de ordenación del sistema de salud de Castilla y León (organización territorial en Áreas y Zonas Básicas de Salud, Atención Primaria, participación comunitaria y derechos y deberes)",
+            "Decreto 42/2016, de 10 de noviembre, por el que se establece la organización y funcionamiento de la Gerencia Regional de Salud de Castilla y León",
+            "Decreto 14/2022, de 5 de mayo, por el que se establece la estructura orgánica de la Consejería de Sanidad",
+            "Mostaza JM, Pintó X, Armario P, Masana L, Real JT, Valdivielso P, et al. Estándares de la Sociedad Española de Arteriosclerosis 2024 para el control global del riesgo vascular. Clin Investig Arterioscler. 2024;36(2):133-194",
+            "Guía European Society of Cardiology 2024 sobre el manejo de la presión arterial elevada y la hipertensión. Grupo de Trabajo para el manejo de la presión arterial elevada y la hipertensión de la Sociedad Europea de Cardiología (ESC). Traducida por la Sociedad Española de Cardiología. 2024",
+            "Actualización del documento de consenso sobre prevención de la fragilidad en la persona mayor (2022). Grupo de Trabajo de Prevención de la Fragilidad y Caídas de la Estrategia de Promoción de la Salud y Prevención en el Sistema Nacional de Salud. Ministerio de Sanidad. Madrid; 2022",
+            "Lecube A., Azriel S., Barreiro E., Blay G., Carretero J., Ciudin A., Fernández JM., Flores L., de Hollanda A., Martínez E., Miñambres I., Moizé V., Morales C., Ramírez V., Salvador J., Soler MJ., Supervía M., Valentí V., Vicente G., Vilarrasa N., Malagón MªM. Guía Española GIRO: guía española del manejo integral y multidisciplinar de la obesidad en personas adultas, 2024",
+            "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease (GOLD 2025). Disponible en https://goldcopd.org/2025-gold-report/",
+            "Giménez Basallote S, Caballero Vega J, Martín Jiménez JA, Sánchez Fierro J, García García A. Guía práctica para el tratamiento en atención primaria de la artrosis en pacientes con comorbilidad. Madrid: SEMERGEN, SEMG; 2016",
+            "Ministerio de Sanidad, Consumo y Bienestar Social. Página oficial con información sobre cesación tabáquica y recursos disponibles. Consultado en febrero de 2025",
+            "Comité Nacional para la Prevención del Tabaquismo (CNPT). Recomendaciones y estrategias en la lucha contra el tabaquismo. Consultado en febrero de 2025"
+        ];
+
         const CATALOGO_TEMAS = {
             "gen_1": { bloque: "bloque-gen", label: "Tema 1", desc: "Estructura de la Consejería de Sanidad y Gerencia Regional de Salud de Castilla y León.", apuntesHTML: "", normativa: [
                 "Constitución Española de 1978 (arts. 43 y 148.1.21ª: derecho a la protección de la salud y asunción de competencias sanitarias por las CC.AA.)",
@@ -530,28 +553,7 @@
                 "Taxonomía diagnóstica NANDA-I (dominios y clases)",
                 "Clasificación de Resultados de Enfermería (NOC) y Clasificación de Intervenciones de Enfermería (NIC)"
             ] },
-            "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Atención Primaria de Salud: organización, cartera de servicios y salud comunitaria.", apuntesHTML: "", pdfArchivo: "apuntes/enfermeria-familiar-comunitaria-resumen.pdf", normativa: [
-                "Constitución Española de 1978 (art. 43: derecho a la protección de la salud y organización de la salud pública; art. 148.1.21ª: competencias autonómicas en sanidad e higiene)",
-                "Ley 14/1986, de 25 de abril, General de Sanidad (articulación de la Atención Primaria de Salud, Zonas Básicas de Salud y Equipos de Atención Primaria)",
-                "Real Decreto 137/1984, de 11 de enero, sobre estructuras básicas de salud",
-                "Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización",
-                "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
-                "Ley 33/2011, de 4 de octubre, General de Salud Pública",
-                "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
-                "Orden SAS/1729/2010, de 17 de junio, por la que se aprueba y publica el programa formativo de la especialidad de Enfermería Familiar y Comunitaria",
-                "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (modificado por el Real Decreto 1302/2018)",
-                "Ley 8/2010, de 30 de agosto, de ordenación del sistema de salud de Castilla y León (organización territorial en Áreas y Zonas Básicas de Salud, Atención Primaria, participación comunitaria y derechos y deberes)",
-                "Decreto 42/2016, de 10 de noviembre, por el que se establece la organización y funcionamiento de la Gerencia Regional de Salud de Castilla y León",
-                "Decreto 14/2022, de 5 de mayo, por el que se establece la estructura orgánica de la Consejería de Sanidad",
-                "Mostaza JM, Pintó X, Armario P, Masana L, Real JT, Valdivielso P, et al. Estándares de la Sociedad Española de Arteriosclerosis 2024 para el control global del riesgo vascular. Clin Investig Arterioscler. 2024;36(2):133-194",
-                "Guía European Society of Cardiology 2024 sobre el manejo de la presión arterial elevada y la hipertensión. Grupo de Trabajo para el manejo de la presión arterial elevada y la hipertensión de la Sociedad Europea de Cardiología (ESC). Traducida por la Sociedad Española de Cardiología. 2024",
-                "Actualización del documento de consenso sobre prevención de la fragilidad en la persona mayor (2022). Grupo de Trabajo de Prevención de la Fragilidad y Caídas de la Estrategia de Promoción de la Salud y Prevención en el Sistema Nacional de Salud. Ministerio de Sanidad. Madrid; 2022",
-                "Lecube A., Azriel S., Barreiro E., Blay G., Carretero J., Ciudin A., Fernández JM., Flores L., de Hollanda A., Martínez E., Miñambres I., Moizé V., Morales C., Ramírez V., Salvador J., Soler MJ., Supervía M., Valentí V., Vicente G., Vilarrasa N., Malagón MªM. Guía Española GIRO: guía española del manejo integral y multidisciplinar de la obesidad en personas adultas, 2024",
-                "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease (GOLD 2025). Disponible en https://goldcopd.org/2025-gold-report/",
-                "Giménez Basallote S, Caballero Vega J, Martín Jiménez JA, Sánchez Fierro J, García García A. Guía práctica para el tratamiento en atención primaria de la artrosis en pacientes con comorbilidad. Madrid: SEMERGEN, SEMG; 2016",
-                "Ministerio de Sanidad, Consumo y Bienestar Social. Página oficial con información sobre cesación tabáquica y recursos disponibles. Consultado en febrero de 2025",
-                "Comité Nacional para la Prevención del Tabaquismo (CNPT). Recomendaciones y estrategias en la lucha contra el tabaquismo. Consultado en febrero de 2025"
-            ] },
+            "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Atención Primaria de Salud: organización, cartera de servicios y salud comunitaria.", apuntesHTML: "", pdfArchivo: "apuntes/enfermeria-familiar-comunitaria-resumen.pdf", normativa: [...NORMATIVA_ESP_3_BASE] },
             "esp_4": { bloque: "bloque-esp-1", label: "Tema 4", desc: "Educación para la salud y promoción de hábitos saludables.", apuntesHTML: "", normativa: [
                 "Carta de Ottawa para el Fomento de la Salud (OMS, 1986) y Declaración de Adelaida / Yakarta sobre promoción de la salud",
                 "Estrategia de Promoción de la Salud y Prevención en el SNS y técnicas de educación sanitaria individual, grupal y entrevista motivacional"
@@ -748,7 +750,7 @@
         let examenEnCursoId = null;
         let cargaInicialPromesa = null;
         let respuestaSeleccionada = false;
-        let temaApunteSeleccionadoId = "gen_1";
+        let temaApunteSeleccionadoId = null;
         let cachePdfResumenHtml = null;
 
         function actualizarBarraNavegacion(vistaActiva) {
@@ -1222,6 +1224,20 @@
             }
         }
 
+        function fusionarReferenciasSinDuplicar(baseList, extraList) {
+            const resultado = Array.isArray(baseList) ? [...baseList] : [];
+            const vistas = new Set(resultado.map(x => normalizarTextoClave(limpiarTextoReferencia(x))));
+            (Array.isArray(extraList) ? extraList : []).forEach(item => {
+                const limpio = limpiarTextoReferencia(typeof item === 'string' ? item : (item?.titulo || item?.nombre || item?.url || ''));
+                const clave = normalizarTextoClave(limpio);
+                if (limpio && !vistas.has(clave)) {
+                    vistas.add(clave);
+                    resultado.push(limpio);
+                }
+            });
+            return resultado;
+        }
+
         async function cargarCatalogoApuntesAutomatico() {
             let archivosApuntes = [];
             try {
@@ -1264,12 +1280,17 @@
                         if (infoNueva.desc) CATALOGO_TEMAS[temaId].desc = infoNueva.desc;
                         const htmlConvertido = convertirObjetoApunteAHtml(infoNueva);
                         if (htmlConvertido) CATALOGO_TEMAS[temaId].apuntesHTML = htmlConvertido;
+
                         if (Array.isArray(infoNueva.normativa) && infoNueva.normativa.length > 0) {
-                            CATALOGO_TEMAS[temaId].normativa = infoNueva.normativa;
+                            CATALOGO_TEMAS[temaId].normativa = fusionarReferenciasSinDuplicar(
+                                CATALOGO_TEMAS[temaId].normativa,
+                                infoNueva.normativa
+                            );
                         } else if (Array.isArray(infoNueva.enlaces) && infoNueva.enlaces.length > 0) {
-                            CATALOGO_TEMAS[temaId].normativa = infoNueva.enlaces.map(l =>
-                                typeof l === 'string' ? l : (l.titulo || l.nombre || l.url || '')
-                            ).filter(Boolean);
+                            CATALOGO_TEMAS[temaId].normativa = fusionarReferenciasSinDuplicar(
+                                CATALOGO_TEMAS[temaId].normativa,
+                                infoNueva.enlaces
+                            );
                         }
                     };
 
@@ -1278,10 +1299,16 @@
                 } catch (_) {}
             }));
 
-            if (CATALOGO_TEMAS["esp_3"] && !CATALOGO_TEMAS["esp_3"].apuntesHTML) {
-                const htmlPdfEsp3 = await extraerHtmlDesdePdf("apuntes/enfermeria-familiar-comunitaria-resumen.pdf");
-                if (htmlPdfEsp3) {
-                    CATALOGO_TEMAS["esp_3"].apuntesHTML = htmlPdfEsp3;
+            if (CATALOGO_TEMAS["esp_3"]) {
+                CATALOGO_TEMAS["esp_3"].normativa = fusionarReferenciasSinDuplicar(
+                    CATALOGO_TEMAS["esp_3"].normativa,
+                    NORMATIVA_ESP_3_BASE
+                );
+                if (!CATALOGO_TEMAS["esp_3"].apuntesHTML) {
+                    const htmlPdfEsp3 = await extraerHtmlDesdePdf("apuntes/enfermeria-familiar-comunitaria-resumen.pdf");
+                    if (htmlPdfEsp3) {
+                        CATALOGO_TEMAS["esp_3"].apuntesHTML = htmlPdfEsp3;
+                    }
                 }
             }
         }
@@ -1382,6 +1409,9 @@
             actualizarUIModalidad();
             verificarMetaDiariaUI();
             actualizarBannerExamenGuardado();
+            poblarSelectoresPDF();
+            renderizarAcordeonesTemas();
+            limpiarVisorApuntes();
             actualizarBarraNavegacion("menu");
             cargaInicialPromesa = ejecutarCargaInicial();
         });
@@ -1577,46 +1607,87 @@
         }
 
         function poblarSelectoresPDF() {
-            selectGen.innerHTML = '<option value="" disabled selected>-- Elige un tema general --</option>';
-            selectEsp.innerHTML = '<option value="" disabled selected>-- Elige un tema específico --</option>';
             const selectGen = document.getElementById('select-tema-general-pdf');
             const selectEsp = document.getElementById('select-tema-especifica-pdf');
             const selectPrint = document.getElementById('select-print-tema');
-            selectGen.innerHTML = ''; selectEsp.innerHTML = '';
+            if (!selectGen || !selectEsp || !selectPrint) return;
+
+            selectGen.innerHTML = '<option value="" disabled selected>-- Elige un tema general --</option>';
+            selectEsp.innerHTML = '<option value="" disabled selected>-- Elige un tema específico --</option>';
             selectPrint.innerHTML = '<option value="todos">-- Todos los temas --</option>';
 
             Object.keys(CATALOGO_TEMAS).forEach(temaId => {
                 const info = CATALOGO_TEMAS[temaId];
-                const opt = document.createElement('option');
-                opt.value = temaId; opt.textContent = `${info.label}: ${info.desc}`;
-                if (info.bloque === "bloque-gen") selectGen.appendChild(opt);
-                else selectEsp.appendChild(opt);
-                selectPrint.appendChild(opt.cloneNode(true));
+                if (!info) return;
+                const textoTema = `${info.label}: ${info.desc}`;
+
+                const optPrint = document.createElement('option');
+                optPrint.value = temaId;
+                optPrint.textContent = textoTema;
+                selectPrint.appendChild(optPrint);
+
+                const optTema = document.createElement('option');
+                optTema.value = temaId;
+                optTema.textContent = textoTema;
+
+                if (info.bloque === "bloque-gen") {
+                    selectGen.appendChild(optTema);
+                } else {
+                    selectEsp.appendChild(optTema);
+                }
             });
         }
 
         function obtenerNormativaTema(info) {
             if (!info) return [];
+            const base = [];
             if (Array.isArray(info.normativa) && info.normativa.length > 0) {
-                return info.normativa.map(n => limpiarTextoReferencia(n)).filter(Boolean);
+                base.push(...info.normativa);
             }
             if (Array.isArray(info.enlaces) && info.enlaces.length > 0) {
-                return info.enlaces.map(l => limpiarTextoReferencia(typeof l === 'string' ? l : (l.titulo || l.nombre || ''))).filter(Boolean);
+                info.enlaces.forEach(l => {
+                    base.push(typeof l === 'string' ? l : (l.titulo || l.nombre || l.url || ''));
+                });
             }
-            return [limpiarTextoReferencia(info.desc)].filter(Boolean);
+            return fusionarReferenciasSinDuplicar([], base);
+        }
+
+        function limpiarVisorApuntes() {
+            temaApunteSeleccionadoId = null;
+            const selGen = document.getElementById('select-tema-general-pdf');
+            const selEsp = document.getElementById('select-tema-especifica-pdf');
+            if (selGen) selGen.value = '';
+            if (selEsp) selEsp.value = '';
+
+            document.getElementById('apunte-badge').textContent = "Sin tema seleccionado";
+            document.getElementById('apunte-titulo').textContent = "Selecciona un tema de Parte General o Parte Específica";
+            document.getElementById('apunte-contenido-html').innerHTML = '<p class="text-sm text-slate-600">Elige un tema en los desplegables superiores o pulsa el acceso directo para cargar los apuntes y su normativa.</p>';
+            document.getElementById('apunte-bibliografia-links').innerHTML = '';
         }
 
         async function cargarApuntesEnPantalla(temaId) {
+            if (!temaId) {
+                limpiarVisorApuntes();
+                return;
+            }
+            if (cargaInicialPromesa) await cargaInicialPromesa;
+
             temaApunteSeleccionadoId = temaId;
             const info = CATALOGO_TEMAS[temaId];
             if (!info) return;
 
             const selectGen = document.getElementById('select-tema-general-pdf');
             const selectEsp = document.getElementById('select-tema-especifica-pdf');
-            if (info.bloque === "bloque-gen" && selectGen) {
-                selectGen.value = temaId;
-            } else if (selectEsp && Array.from(selectEsp.options).some(o => o.value === temaId)) {
-                selectEsp.value = temaId;
+            if (info.bloque === "bloque-gen") {
+                if (selectGen && Array.from(selectGen.options).some(o => o.value === temaId)) {
+                    selectGen.value = temaId;
+                }
+                if (selectEsp) selectEsp.value = '';
+            } else {
+                if (selectEsp && Array.from(selectEsp.options).some(o => o.value === temaId)) {
+                    selectEsp.value = temaId;
+                }
+                if (selectGen) selectGen.value = '';
             }
 
             document.getElementById('apunte-badge').textContent = info.label;
@@ -1670,6 +1741,9 @@
         }
 
         async function imprimirApunteActual() {
+            if (!temaApunteSeleccionadoId) {
+                return alert("Selecciona primero un tema en Apuntes para imprimir.");
+            }
             const info = CATALOGO_TEMAS[temaApunteSeleccionadoId];
             if (!info) return;
 
@@ -1734,17 +1808,25 @@
                 "bloque-esp-2": document.getElementById('content-bloque-esp-2'),
                 "bloque-esp-3": document.getElementById('content-bloque-esp-3')
             };
-            Object.values(contenedores).forEach(c => c.innerHTML = '');
+            Object.values(contenedores).forEach(c => {
+                if (c) c.innerHTML = '';
+            });
             let indexColor = 0;
 
             Object.keys(CATALOGO_TEMAS).forEach(temaId => {
                 const info = CATALOGO_TEMAS[temaId];
+                if (!info || !contenedores[info.bloque]) return;
                 const stats = estadisticasTemas[temaId] || { aciertos: 0, fallos: 0 };
-                const totalTema = obtenerPreguntasDeTemaCombinadas(temaId).length;
+                let totalTema = 0;
+                try {
+                    totalTema = obtenerPreguntasDeTemaCombinadas(temaId).length;
+                } catch (_) {
+                    totalTema = 0;
+                }
 
                 const card = document.createElement('div');
                 card.className = `p-4 rounded-2xl border transition shadow-2xs flex flex-col justify-between cursor-pointer ${COLORES_PASTEL[indexColor++ % COLORES_PASTEL.length]}`;
-                card.onclick = () => iniciarEstudioTema(temaId);
+                card.addEventListener('click', () => iniciarEstudioTema(temaId));
                 card.innerHTML = `
                     <div>
                         <div class="flex justify-between items-center mb-2">
@@ -1758,9 +1840,14 @@
                         <span class="text-rose-800 bg-rose-100/80 px-2.5 py-1 rounded-lg">✕ ${stats.fallos}</span>
                     </div>
                 `;
-                if (contenedores[info.bloque]) contenedores[info.bloque].appendChild(card);
+                contenedores[info.bloque].appendChild(card);
             });
-            document.getElementById('contador-total-global').textContent = obtenerTotalPreguntasExamenesYTemas();
+            const elTotal = document.getElementById('contador-total-global');
+            if (elTotal) {
+                try {
+                    elTotal.textContent = obtenerTotalPreguntasExamenesYTemas();
+                } catch (_) {}
+            }
         }
 
         function barajarArray(array) {
@@ -2245,6 +2332,7 @@
             document.getElementById('view-resultados').classList.add('hidden');
             document.getElementById('view-imprimir').classList.remove('hidden');
             actualizarBarraNavegacion('imprimir');
+            poblarSelectoresPDF();
             actualizarControlesImpresion();
         }
 
@@ -2419,22 +2507,10 @@
             document.getElementById('view-resultados').classList.add('hidden');
             document.getElementById('view-temario-pdf').classList.remove('hidden');
             actualizarBarraNavegacion('apuntes');
+            poblarSelectoresPDF();
             limpiarVisorApuntes();
         }
-function limpiarVisorApuntes() {
-    temaApunteSeleccionadoId = null;
-    const selGen = document.getElementById('select-tema-general-pdf');
-    const selEsp = document.getElementById('select-tema-especifica-pdf');
-    if (selGen) selGen.selectedIndex = -1;
-    if (selEsp) selEsp.selectedIndex = -1;
 
-    document.getElementById('apunte-badge').textContent = "Sin tema seleccionado";
-    document.getElementById('apunte-titulo').textContent = "Selecciona un tema de Parte General o Parte Específica";
-    document.getElementById('apunte-contenido-html').innerHTML = '<p class="text-sm text-slate-600">Elige un tema en los desplegables superiores o pulsa el acceso directo para cargar los apuntes y su normativa.</p>';
-    document.getElementById('apunte-bibliografia-links').innerHTML = '';
-}
-
-        
         function volverMenu() {
             detenerCronometrosQuiz();
             examenEnCursoId = null;
