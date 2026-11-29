@@ -1372,7 +1372,6 @@
                 renderizarAcordeonesTemas();
                 poblarSelectoresPDF();
                 actualizarControlesImpresion();
-                cargarApuntesEnPantalla("gen_1");
                 actualizarBarraNavegacion("menu");
             }
         }
@@ -1578,6 +1577,8 @@
         }
 
         function poblarSelectoresPDF() {
+            selectGen.innerHTML = '<option value="" disabled selected>-- Elige un tema general --</option>';
+            selectEsp.innerHTML = '<option value="" disabled selected>-- Elige un tema específico --</option>';
             const selectGen = document.getElementById('select-tema-general-pdf');
             const selectEsp = document.getElementById('select-tema-especifica-pdf');
             const selectPrint = document.getElementById('select-print-tema');
@@ -2418,9 +2419,22 @@
             document.getElementById('view-resultados').classList.add('hidden');
             document.getElementById('view-temario-pdf').classList.remove('hidden');
             actualizarBarraNavegacion('apuntes');
-            cargarApuntesEnPantalla(temaApunteSeleccionadoId);
+            limpiarVisorApuntes();
         }
+function limpiarVisorApuntes() {
+    temaApunteSeleccionadoId = null;
+    const selGen = document.getElementById('select-tema-general-pdf');
+    const selEsp = document.getElementById('select-tema-especifica-pdf');
+    if (selGen) selGen.selectedIndex = -1;
+    if (selEsp) selEsp.selectedIndex = -1;
 
+    document.getElementById('apunte-badge').textContent = "Sin tema seleccionado";
+    document.getElementById('apunte-titulo').textContent = "Selecciona un tema de Parte General o Parte Específica";
+    document.getElementById('apunte-contenido-html').innerHTML = '<p class="text-sm text-slate-600">Elige un tema en los desplegables superiores o pulsa el acceso directo para cargar los apuntes y su normativa.</p>';
+    document.getElementById('apunte-bibliografia-links').innerHTML = '';
+}
+
+        
         function volverMenu() {
             detenerCronometrosQuiz();
             examenEnCursoId = null;
