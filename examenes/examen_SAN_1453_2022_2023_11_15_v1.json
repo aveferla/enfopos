@@ -13,7 +13,8 @@
         "Distanasia."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "gen_6"
     },
     {
       "numero": 2,
@@ -25,7 +26,8 @@
         "Informe Anual del Sistema Nacional de Salud."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_5"
     },
     {
       "numero": 3,
@@ -37,7 +39,8 @@
         "Personas que puedan tratarse de manera ambulatoria o en domicilio por el personal sanitario de los Equipos de Atención Primaria y que no precisen la presencia continuada de personal sanitario."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_22"
     },
     {
       "numero": 4,
@@ -49,7 +52,8 @@
         "Tobramicina."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_8"
     },
     {
       "numero": 5,
@@ -61,7 +65,8 @@
         "Que la prueba de cribado tenga alta sensibilidad y especificidad, con alto valor predictivo positivo."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_5"
     },
     {
       "numero": 6,
@@ -73,7 +78,8 @@
         "Usar siempre que sea posible un dispositivo de atomización ya que aumenta la difusión del fármaco."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_8"
     },
     {
       "numero": 7,
@@ -85,7 +91,8 @@
         "Innovación y gestión del conocimiento."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_22"
     },
     {
       "numero": 8,
@@ -97,7 +104,8 @@
         "Sesgo de Hawthorne."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_41"
     },
     {
       "numero": 9,
@@ -109,7 +117,8 @@
         "En el modelo EFQM 2020 se ha excluido la escala de puntuación REDER."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "gen_7"
     },
     {
       "numero": 10,
@@ -121,7 +130,8 @@
         "Los receptores de la comunicación pueden desarrollar mecanismos defensivos."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_4"
     },
     {
       "numero": 11,
@@ -133,7 +143,8 @@
         "Infecciones bacterianas repetitivas."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_16"
     },
     {
       "numero": 12,
@@ -145,7 +156,8 @@
         "La prueba de la tuberculina en niños se considera positiva cuando la medida de la induración en el sitio de la punción sea mayor o igual a 5 mm."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_37"
     },
     {
       "numero": 13,
@@ -157,7 +169,8 @@
         "Alcalosis metabólica."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_9"
     },
     {
       "numero": 14,
@@ -169,7 +182,8 @@
         "Bloqueo de tercer grado."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_11"
     },
     {
       "numero": 15,
@@ -181,7 +195,8 @@
         "Fístula arteriovenosa interna radiocefálica."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_15"
     },
     {
       "numero": 16,
@@ -193,7 +208,8 @@
         "Muertes de Mayores de 50 años en un año x 1000/Total de Muertes en un año."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_5"
     },
     {
       "numero": 17,
@@ -205,7 +221,8 @@
         "Estudios experimentales."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_41"
     },
     {
       "numero": 18,
@@ -217,7 +234,8 @@
         "La cordialidad."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_40"
     },
     {
       "numero": 19,
@@ -229,7 +247,8 @@
         "Emergencias cuya consecuencia son daños materiales o medioambientales de extensión limitada y daños a personas, que puedan ser controladas con los servicios y recursos propios de la Administración de Castilla y León, o asignados al PLANCAL."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_28"
     },
     {
       "numero": 20,
@@ -241,7 +260,8 @@
         "Orientar al paciente sobre lo que hay que hacer y dónde recurrir ante determinadas situaciones que se le presenten."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_37"
     },
     {
       "numero": 21,
@@ -253,7 +273,8 @@
         "Medidas generales para el control de la transmisión respiratoria."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_37"
     },
     {
       "numero": 22,
@@ -265,7 +286,8 @@
         "Trastorno de adaptación."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_24"
     },
     {
       "numero": 23,
@@ -277,7 +299,8 @@
         "Fractura en rodete."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_17"
     },
     {
       "numero": 24,
@@ -289,7 +312,8 @@
         "Atrofia muscular."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_21"
     },
     {
       "numero": 25,
@@ -301,7 +325,8 @@
         "Prevención cuaternaria."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_5"
     },
     {
       "numero": 26,
@@ -313,7 +338,8 @@
         "Hipocondrio izquierdo."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_34"
     },
     {
       "numero": 27,
@@ -325,7 +351,8 @@
         "Los pacientes del grupo G3 son aquellos pacientes pluripatológicos severos que requieren un abordaje multidisciplinar e individualizado."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_22"
     },
     {
       "numero": 28,
@@ -337,7 +364,8 @@
         "En los determinantes sociales de salud, ofrece datos del índice de dependencia y de la tasa de riesgo de pobreza."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_5"
     },
     {
       "numero": 29,
@@ -349,7 +377,8 @@
         "Representa la estructura de la población de un territorio por sexo y edad."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_5"
     },
     {
       "numero": 30,
@@ -361,7 +390,8 @@
         "Promueve la capacidad de las personas para nadar y mantenerse alejadas de la cascada."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_4"
     },
     {
       "numero": 31,
@@ -373,7 +403,8 @@
         "Helsinki 2013, \"Políticas públicas favorables a la salud\"."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_4"
     },
     {
       "numero": 32,
@@ -385,7 +416,8 @@
         "Salud laboral."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_5"
     },
     {
       "numero": 33,
@@ -397,7 +429,8 @@
         "Adulto correctamente vacunado durante su infancia, debe recibir una dosis de recuerdo frente a tétanos-difteria-tosferina a los 60 años."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_6"
     },
     {
       "numero": 34,
@@ -409,7 +442,8 @@
         "Nervio accesorio."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_16"
     },
     {
       "numero": 35,
@@ -421,7 +455,8 @@
         "G4."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_15"
     },
     {
       "numero": 36,
@@ -433,7 +468,8 @@
         "Tratamiento prolongado con AINEs."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_15"
     },
     {
       "numero": 37,
@@ -445,7 +481,8 @@
         "Moritz."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_2"
     },
     {
       "numero": 38,
@@ -457,7 +494,8 @@
         "9."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_2"
     },
     {
       "numero": 39,
@@ -469,7 +507,8 @@
         "Barreras percibidas."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_4"
     },
     {
       "numero": 40,
@@ -481,7 +520,8 @@
         "La indefensión aprendida es una condición que genera que quien la sufre se muestre reactivo ante la enfermedad, intentando controlar la situación en todo momento, mostrando una actitud de defensa ante la enfermedad."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_24"
     },
     {
       "numero": 41,
@@ -493,7 +533,8 @@
         "Erradicar los daños asociados al consumo de sustancias adictivas."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_25"
     },
     {
       "numero": 42,
@@ -505,7 +546,8 @@
         "Test de Malt."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_25"
     },
     {
       "numero": 43,
@@ -517,7 +559,8 @@
         "Violencia de los mayores a sus familiares: malos tratos al cuidador."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "gen_8"
     },
     {
       "numero": 44,
@@ -529,7 +572,8 @@
         "Detección y evaluación."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "gen_8"
     },
     {
       "numero": 45,
@@ -541,7 +585,8 @@
         "Deterioro cognitivo permanente."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_22"
     },
     {
       "numero": 46,
@@ -553,7 +598,8 @@
         "En personas con sobrepeso, o con uno o más factores de riesgo, cada 6 meses."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_3"
     },
     {
       "numero": 47,
@@ -565,7 +611,8 @@
         "Los pacientes con SIADH suelen presentar normovolemia o ligera hipervolemia."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_14"
     },
     {
       "numero": 48,
@@ -577,7 +624,8 @@
         "Fase metodológica."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_41"
     },
     {
       "numero": 49,
@@ -589,7 +637,8 @@
         "Prevalencia."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_41"
     },
     {
       "numero": 50,
@@ -601,7 +650,8 @@
         "Error tipo III."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_41"
     },
     {
       "numero": 51,
@@ -613,7 +663,8 @@
         "Rehabilitar la marcha y el equilibrio."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_21"
     },
     {
       "numero": 52,
@@ -625,7 +676,8 @@
         "Anhelo y búsqueda de la pérdida."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_23"
     },
     {
       "numero": 53,
@@ -637,7 +689,8 @@
         "Se considera primera víctima a los familiares y amigos cercanos al paciente afectado."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "gen_7"
     },
     {
       "numero": 54,
@@ -649,7 +702,8 @@
         "Dabigatrán."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_8"
     },
     {
       "numero": 55,
@@ -661,7 +715,8 @@
         "Trasplante heterólogo."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_31"
     },
     {
       "numero": 56,
@@ -673,7 +728,8 @@
         "Su implantación se realiza mediante técnica tunelizada percutánea."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_31"
     },
     {
       "numero": 57,
@@ -685,7 +741,8 @@
         "En el tejido muscular esquelético, una fibra muscular está rodeada por una membrana celular también conocida como epimisio."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_17"
     },
     {
       "numero": 58,
@@ -697,7 +754,8 @@
         "La pauta de vacunación es con tres dosis en el caso de utilizar la vacuna pentavalente y con dos dosis si la vacuna utilizada es monovalente."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_6"
     },
     {
       "numero": 59,
@@ -709,7 +767,8 @@
         "Conseguir la coordinación adecuada entre las unidades de detección y los servicios asistenciales implicados en el proceso, para asegurar el diagnóstico, tratamiento y seguimiento correctos de los casos detectados, en el menor tiempo posible."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_20"
     },
     {
       "numero": 60,
@@ -721,7 +780,8 @@
         "Moderar el consumo de sal."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_18"
     },
     {
       "numero": 61,
@@ -733,7 +793,8 @@
         "Educar en lactancia materna a través de los cursos de educación maternal."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_18"
     },
     {
       "numero": 62,
@@ -745,7 +806,8 @@
         "Tener al menos dos piezas dentarias."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_19"
     },
     {
       "numero": 63,
@@ -757,7 +819,8 @@
         "Falta de interés en juegos interactivos simples como el \"cucu-tras\" o el \"toma y daca\"."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_19"
     },
     {
       "numero": 64,
@@ -769,7 +832,8 @@
         "Proporcionar un seguimiento regular desde la Atención Primaria."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_19"
     },
     {
       "numero": 65,
@@ -781,7 +845,8 @@
         "Está contraindicado el uso de corticoides tópicos."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_19"
     },
     {
       "numero": 66,
@@ -793,7 +858,8 @@
         "Evitar recalentar los alimentos cocinados."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_13"
     },
     {
       "numero": 67,
@@ -805,7 +871,8 @@
         "Sospecha de sobreinfección corneal."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_36"
     },
     {
       "numero": 68,
@@ -817,7 +884,8 @@
         "115 ml/h."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_9"
     },
     {
       "numero": 69,
@@ -829,7 +897,8 @@
         "Reincorporación de la persona sustituida a la misma plaza o función."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "gen_2"
     },
     {
       "numero": 70,
@@ -841,7 +910,8 @@
         "Gripe."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_6"
     },
     {
       "numero": 71,
@@ -853,7 +923,8 @@
         "Los profesionales que le atiendan durante su proceso asistencial o le apliquen una técnica o un procedimiento concreto también serán responsables de informarle."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "gen_3"
     },
     {
       "numero": 72,
@@ -865,7 +936,8 @@
         "El Consejo de Política Fiscal y Financiera."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "gen_1"
     },
     {
       "numero": 73,
@@ -877,7 +949,8 @@
         "Cada una de las luces se inserta a través de una coana nasal."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_33"
     },
     {
       "numero": 74,
@@ -889,7 +962,8 @@
         "Uso de catéteres impregnados con antimicrobianos."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_7"
     },
     {
       "numero": 75,
@@ -901,7 +975,8 @@
         "Desde los 12 años de edad en adelante, incluyendo la vida adulta."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_19"
     },
     {
       "numero": 76,
@@ -913,7 +988,8 @@
         "1 Gin-tonic (30 ml de ginebra)."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_25"
     },
     {
       "numero": 77,
@@ -925,7 +1001,8 @@
         "Los vasos sanguíneos se tornan menos elásticos y la respuesta es más lenta a los cambios de posición del cuerpo, por lo que hay una mayor probabilidad de sufrir crisis de hipotensión ortostática."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_21"
     },
     {
       "numero": 78,
@@ -937,7 +1014,8 @@
         "Valorar la dependencia para las actividades instrumentales de la vida diaria mediante el Cuestionario VIDA."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_22"
     },
     {
       "numero": 79,
@@ -949,7 +1027,8 @@
         "Control de glucemia."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_16"
     },
     {
       "numero": 80,
@@ -961,7 +1040,8 @@
         "Una vez insertado un tubo traqueal, ventile los pulmones a una frecuencia de 10 por minuto y continúe las compresiones torácicas sin hacer pausas durante las ventilaciones."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_27"
     },
     {
       "numero": 81,
@@ -973,7 +1053,8 @@
         "El tono."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_40"
     },
     {
       "numero": 82,
@@ -985,7 +1066,8 @@
         "A. Vía aérea y control de la columna cervical. B. Respiración y ventilación. C. Circulación con control de la hemorragia. D. Déficit neurológico. E. Exploración abdominal."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_26"
     },
     {
       "numero": 83,
@@ -997,7 +1079,8 @@
         "Mejorar la cultura de seguridad de los profesionales sanitarios en las áreas quirúrgicas."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_7"
     },
     {
       "numero": 84,
@@ -1009,7 +1092,8 @@
         "Esponjas con clorhexidina."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_34"
     },
     {
       "numero": 85,
@@ -1021,7 +1105,8 @@
         "Aceptar el alta."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_10"
     },
     {
       "numero": 86,
@@ -1033,7 +1118,8 @@
         "Los pacientes incapaces de comprender y respetar las instrucciones orales y escritas sobre el procedimiento, a excepción de que asuma la responsabilidad el adulto acompañante."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_10"
     },
     {
       "numero": 87,
@@ -1045,7 +1131,8 @@
         "Las quemaduras de tercer grado forman una escara blanquecina, amarilla o marrón oscuro dura y seca y no son dolorosas."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_32"
     },
     {
       "numero": 88,
@@ -1057,7 +1144,8 @@
         "Son lesiones elevadas que aparecen rellenas de un líquido purulento."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "esp_32"
     },
     {
       "numero": 89,
@@ -1069,7 +1157,8 @@
         "En un adulto de 70 kilogramos de peso, cada concentrado de hematíes trasfundido eleva la cifra de hemoglobina (Hb) 1 gr/dL."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_31"
     },
     {
       "numero": 90,
@@ -1081,7 +1170,8 @@
         "Es conveniente informar con lenguaje técnico."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_40"
     },
     {
       "numero": 91,
@@ -1093,7 +1183,8 @@
         "Desde las Corporaciones Locales."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "gen_1"
     },
     {
       "numero": 92,
@@ -1105,7 +1196,8 @@
         "Indicación y, en su caso, administración de medicación, nutrición enteral o parenteral, curas, material fungible, ortoprótesis y otros productos sanitarios que sean precisos."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_22"
     },
     {
       "numero": 93,
@@ -1117,7 +1209,8 @@
         "Categoría 1."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_32"
     },
     {
       "numero": 94,
@@ -1129,7 +1222,8 @@
         "Disminuir (al máximo) la incidencia y la prevalencia del suicidio en Castilla y León, garantizando una atención adecuada de la persona y sus allegados, mediante el abordaje integral del proceso de prevención, atención y seguimiento de la conducta suicida."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_24"
     },
     {
       "numero": 95,
@@ -1141,7 +1235,8 @@
         "Como consecuencia de la organización y estructura del sistema sanitario en cuanto a determinantes de la respuesta del enfermo."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_24"
     },
     {
       "numero": 96,
@@ -1153,7 +1248,8 @@
         "Insultar es violencia invisible que se realiza de forma explícita."
       ],
       "correcta": 0,
-      "letraCorrecta": "a"
+      "letraCorrecta": "a",
+      "temaId": "gen_8"
     },
     {
       "numero": 97,
@@ -1165,7 +1261,8 @@
         "La lactancia materna, en sí misma, no supone ninguna limitación para la utilización de vacunas."
       ],
       "correcta": 1,
-      "letraCorrecta": "b"
+      "letraCorrecta": "b",
+      "temaId": "esp_6"
     },
     {
       "numero": 98,
@@ -1177,7 +1274,8 @@
         "Astenia."
       ],
       "correcta": 3,
-      "letraCorrecta": "d"
+      "letraCorrecta": "d",
+      "temaId": "esp_30"
     },
     {
       "numero": 99,
@@ -1189,7 +1287,8 @@
         "Clase IV o residuos sanitarios especiales."
       ],
       "correcta": 2,
-      "letraCorrecta": "c"
+      "letraCorrecta": "c",
+      "temaId": "esp_7"
     }
   ]
 }
