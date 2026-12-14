@@ -1,0 +1,1478 @@
+[
+  {
+    "numero": 1,
+    "temaId": "gen_3",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. En el capítulo IV, El respeto a la autonomía del paciente. En relación al consentimiento informado. Señale la respuesta CORRECTA:",
+    "opciones": [
+      "Toda actuación en el ámbito de la salud de un paciente necesita el consentimiento libre y voluntario del afectado, una vez que, recibida la información prevista en el artículo 1, haya valorado las opciones propias del caso.",
+      "Toda actuación en el ámbito de la salud de un paciente necesita el consentimiento libre y voluntario del afectado, una vez que, recibida la información prevista en el artículo 2, haya valorado las opciones propias del caso.",
+      "Toda actuación en el ámbito de la salud de un paciente necesita el consentimiento libre y voluntario del afectado, una vez que, recibida la información prevista en el artículo 3, haya valorado las opciones propias del caso.",
+      "Toda actuación en el ámbito de la salud de un paciente necesita el consentimiento libre y voluntario del afectado, una vez que, recibida la información prevista en el artículo 4, haya valorado las opciones propias del caso."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 2,
+    "temaId": "gen_6",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. En el capítulo IV, El respeto de la autonomía del paciente, en su artículo 11. Instrucciones previas. Señale la respuesta CORRECTA:",
+    "opciones": [
+      "Las instrucciones previas no podrán revocarse libremente en cualquier momento dejando constancia por escrito.",
+      "Las instrucciones previas podrán revocarse libremente en cualquier momento dejando constancia verbal.",
+      "Las instrucciones previas podrán revocarse libremente en cualquier momento dejando constancia por escrito.",
+      "Las instrucciones previas no podrán revocarse libremente en cualquier momento dejando constancia verbal."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 3,
+    "temaId": "gen_2",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. CAPÍTULO III Formación especializada en Ciencias de la Salud. Sección 1 ª Objeto y definiciones. Artículo 16. Títulos de Especialistas en Ciencias de la Salud. En su punto 2. Señale la respuesta CORRECTA:",
+    "opciones": [
+      "El título de especialista tiene carácter oficial y validez en todo el territorio de la Comunidad de Madrid.",
+      "El título de especialista tiene carácter oficial y validez en todo el territorio de la Comunidad de Madrid y Castilla la Mancha.",
+      "El título de especialista tiene carácter oficial y validez en todo el territorio del Estado.",
+      "El título de especialista tiene carácter oficial y validez en todo el territorio de Castilla la Mancha y Castilla León."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 4,
+    "temaId": "gen_2",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud. CAPÍTULO IV, Derechos y deberes. Artículo 19. Deberes. Señale la respuesta CORRECTA:",
+    "opciones": [
+      "Ser identificados por su nombre y no categoría profesional por los usuarios del Sistema Nacional de Salud.",
+      "No ser identificados por su nombre y sí por la categoría profesional por los usuarios del Sistema Nacional de Salud.",
+      "Ser identificados por su nombre y categoría profesional por los usuarios del Sistema Nacional de Salud.",
+      "No ser identificados por su nombre, ni por la categoría profesional por los usuarios del Sistema Nacional de Salud."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 5,
+    "temaId": "gen_1",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la Resolución 400/38239/2009, de 23 de octubre, de la Subsecretaría, por la que se delegan competencias en materia de personal estatutario de la Red Hospitalaria del Ministerio Defensa. Son competencias de los Gerentes. Señale la respuesta CORRECTA:",
+    "opciones": [
+      "Conceder permisos sin sueldo de hasta seis meses.",
+      "Conceder las vacaciones y los permisos establecidos en la legislación vigente.",
+      "Conceder las jornadas a congresos.",
+      "Declarar la excedencia por cuidado de compañeros."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 6,
+    "temaId": "gen_1",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": true,
+    "enunciado": "En la Resolución 400/38239/2009, de 23 de octubre, de la Subsecretaría, por la que se delegan competencias en materia de personal estatutario de la Red Hospitalaria del Ministerio Defensa. Son competencias del Director General de Personal Civil. Señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Convocar y resolver procesos de provisión de puestos de trabajo.",
+      "Declarar la situación de servicios especiales.",
+      "Autorizar las comisiones de servicios.",
+      "Informar las solicitudes sobre compatibilidades."
+    ],
+    "correctaOriginal": null,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 7,
+    "temaId": "esp_41",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "De los siguientes operadores lógicos, señale cuál es un operador de posición:",
+    "opciones": [
+      "\"AND\".",
+      "\"WITH\".",
+      "\"XOR\".",
+      "\"NOT\"."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 8,
+    "temaId": "esp_41",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "De los siguientes niveles de evidencia y grados de recomendación de la escala SIGN (Scottish Intercollegiate Guidelines Network) para valorar la calidad de los estudios disponibles y utilizarla en la graduación de la fuerza de las recomendaciones. Señale la respuesta CORRECTA:",
+    "opciones": [
+      "Estudios de cohortes o de casos y controles con alto riesgo de sesgo y riesgo significativo de que la significación no sea causal (2-).",
+      "Metaanálisis, revisiones sistemáticas de ensayos clínicos o ensayos clínicos con alto riesgo de sesgo (1+).",
+      "Metaanálisis bien realizados, revisiones sistemáticas de ensayos clínicos bien realizados con poco riesgo de sesgo (1++).",
+      "Estudio de cohortes o de casos y controles bien realizados con bajo riesgo de sesgo y con una moderada probabilidad de establecer una relación causal (2++)."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 9,
+    "temaId": "gen_7",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La definición de “es una medida cuantitativa que puede usarse como guía para controlar y valorar la calidad de las actividades”, corresponde a:",
+    "opciones": [
+      "Indicador.",
+      "Criterio.",
+      "Estándar.",
+      "Protocolo"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 10,
+    "temaId": "esp_41",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El Documento, aprobado por la Comisión de Salud Pública del Consejo Interterritorial del Sistema Nacional de Salud (26 de octubre de 2017) sobre Indicadores del Impacto del Cambio climático en la Salud, establece la categoría básica de indicadores relacionados con los efectos directos del cambio climático sobre la salud. ¿Qué indicador NO pertenece a esta categoría básica?:",
+    "opciones": [
+      "Exceso de mortalidad general observada sobre la esperada debida a temperaturas y eventos climáticos extremos.",
+      "Concentración atmosférica de esporas de hongos alergénicas.",
+      "Ingresos hospitalarios por efectos de calor.",
+      "Casos autóctonos de Virus del Nilo Occidental."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 11,
+    "temaId": "esp_5",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El modelo de los determinantes de salud expresado en el Informe Lalonde está basado en la categorización del campo de la salud en los siguientes elementos:",
+    "opciones": [
+      "Comportamientos y estilos de vida, biología humana, medio ambiente y la organización para la atención de la salud.",
+      "Atención de la salud (atención primaria y especializada).",
+      "Aspectos biológicos, psicológicos y sociales de la salud y la enfermedad.",
+      "Genética, herencia, estilos de vida y la capacidad de respuesta del individuo."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 12,
+    "temaId": "esp_5",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En relación a los test de cribado poblacional o “screening”:",
+    "opciones": [
+      "Se realizan en individuos con signos o síntomas de enfermedad.",
+      "La enfermedad no debe ser frecuente, pero sí ha de ser grave.",
+      "Se debe conocer la historia natural de la enfermedad.",
+      "No ayudan a distinguir aquellas personas que probablemente están enfermas de las que no lo están."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 13,
+    "temaId": "esp_37",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El procedimiento en el que se inactivan todas las formas vegetativas bacterianas, virus y hongos y la mayoría de las esporas bacterianas para conseguir un nivel adecuado que permita un uso seguro para el paciente es:",
+    "opciones": [
+      "Antisepsia.",
+      "Asepsia.",
+      "Desinfección de Nivel Alto.",
+      "Esterilización."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 14,
+    "temaId": "esp_37",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La mejor forma de controlar la infección por Clostridium Difficile es:",
+    "opciones": [
+      "Precauciones contra agentes de transmisión aérea.",
+      "Precauciones contra gotas.",
+      "Precauciones de contacto.",
+      "Uso de mascarilla y puerta cerrada en la habitación."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 15,
+    "temaId": "esp_40",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué Hospital fue uno de los precursores de la Hospitalización a domicilio en España?:",
+    "opciones": [
+      "Hospital Universitario Virgen del Rocío de Sevilla.",
+      "Hospital Universitario Gregorio Marañón de Madrid.",
+      "Hospital Universitario La Fe de Valencia.",
+      "Hospital Carlos Haya de Málaga."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 16,
+    "temaId": "esp_34",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de los siguientes criterios se considera de exclusión para la Cirugía Mayor Ambulatoria?:",
+    "opciones": [
+      "Mayor de 60 años.",
+      "Carencia de persona responsable en su domicilio.",
+      "Enfermos diabéticos, aunque estén controlados.",
+      "Pacientes que hayan sido tratados con antineoplásicos."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 17,
+    "temaId": "esp_3",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La fase de planificación del proceso enfermero implica:",
+    "opciones": [
+      "Entrevistar, recoger, organizar, validar y evaluar.",
+      "Priorizar, definir criterios de resultados e intervenciones enfermeras.",
+      "Identificar, validar, inferir e interpretar.",
+      "Actualizar datos, actuar, favorecer la relación de ayuda."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 18,
+    "temaId": "esp_3",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué eje es el descriptor que limita o especifica el significado del foco del diagnóstico en la Taxonomía NANDA-I?:",
+    "opciones": [
+      "Tiempo.",
+      "Estado.",
+      "Juicio.",
+      "Localización."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 19,
+    "temaId": "esp_5",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Las inmunoglobulinas producen una inmunización:",
+    "opciones": [
+      "Artificial Activa.",
+      "Artificial Pasiva.",
+      "Natural Activa.",
+      "Natural Pasiva."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 20,
+    "temaId": "esp_5",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En relación al establecimiento o refuerzo de estrategias para la mejora de las coberturas de vacunación frente a la Gripe para la temporada 2022-2023, emitidas por el Consejo Interterritorial del Sistema Nacional de Salud, los objetivos de cobertura de vacunación son:",
+    "opciones": [
+      "Alcanzar el 65% en personal sanitario y socio-sanitario.",
+      "Superar el 75% en embarazadas.",
+      "Alcanzar o superar el 75% en mayores.",
+      "Superar el 65% en personas con condiciones de riesgo."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 21,
+    "temaId": "esp_22",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Indique cuál de los siguientes niveles de planificación NO está presente en los Programas de Salud:",
+    "opciones": [
+      "Planificación Normativa.",
+      "Planificación Estratégica.",
+      "Planificación Sistemática.",
+      "Planificación Operativa"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 22,
+    "temaId": "esp_22",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Dentro de las técnicas de investigación en el aula, que se llevan a cabo dentro de los procesos implicados en la educación para la salud, indique en cuál de ellas se propone una estructura diseñada para poder a través de un enunciado y dos o tres situaciones, expresen sus experiencias, vivencias,…, para posteriormente recoger la información obtenida y ser devuelta a los grupos a modo de resumen:",
+    "opciones": [
+      "Phillips 66.",
+      "Cuestionario de respuestas abiertas.",
+      "Rejilla.",
+      "Fotopalabra."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 23,
+    "temaId": "esp_22",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La tendencia de la persona a entablar relaciones con los demás basadas en el afecto, la consideración, el respeto y la sensibilidad hacia los demás, es considerado un rasgo descriptor de la personalidad según el Modelo de los Cinco Factores y se corresponde con la dimensión de:",
+    "opciones": [
+      "Extraversión.",
+      "Afabilidad.",
+      "Apertura a la experiencia.",
+      "Apertura mental."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 24,
+    "temaId": "esp_22",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Dentro de las características psicológicas genéricas de la situación de enfermedad según Lain Entralgo, la aparición de actitudes y conductas manifiestas de dependencia, especialmente en el medio familiar, se corresponde con:",
+    "opciones": [
+      "Introversión.",
+      "Invalidez.",
+      "Elevado egocentrismo.",
+      "Regresión infantil."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 25,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿El método anticonceptivo hormonal recomendado en la mujer durante el periodo de lactancia es?:",
+    "opciones": [
+      "Progesterona.",
+      "Estrógenos.",
+      "Gestágenos y estrógenos.",
+      "No se puede tomar un anticonceptivo oral durante la lactancia"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 26,
+    "temaId": "esp_37",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": true,
+    "enunciado": "Respecto a la sífilis, indique la respuesta FALSA:",
+    "opciones": [
+      "Es una enfermedad infecciosa sistémica de transmisión sexual, producida por el Treponema Pallidum.",
+      "La sífilis primaria se caracteriza por la presencia de úlceras y adenopatías.",
+      "El 30-40% de los pacientes no tratados pueden desarrollar sífilis terciaria, que puede ser mucocutánea, ósea o neurológica.",
+      "A las 10-12 semanas se desarrolla la sífilis secundaria."
+    ],
+    "correctaOriginal": null,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 27,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Se considera que una gestación es cronológicamente prolongada cuando su duración es superior a:",
+    "opciones": [
+      "Los 280 días.",
+      "Los 287 días.",
+      "Los 294 días.",
+      "Los 300 días."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 28,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Respecto al test de Coombs indirecto, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Se realiza tanto a mujeres con Rh negativo como positivo.",
+      "En caso de test de Coombs indirecto positivo, hay que determinar qué antígeno es el responsable.",
+      "A las gestantes Rh negativo se les repite el test de Coombs indirecto en el tercer trimestre, después de la semana 28.",
+      "En caso necesario, se administrará inmunoglobulina anti-D vía intramuscular."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 29,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué cambios se producen en las hormonas de la reproducción tras la menopausia?:",
+    "opciones": [
+      "Se produce un aumento de progesterona y estrógenos y una disminución de FSH y LH.",
+      "Se produce un aumento de estrógenos y LH y una disminución de progesterona y FSH.",
+      "Se produce una disminución de progesterona y estrógenos y un aumento de FSH y LH.",
+      "Se produce una disminución de estrógenos y LH y un aumento de progesterona y FSH."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 30,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué recomendación es INCORRECTA en la menopausia?:",
+    "opciones": [
+      "Realizar ejercicio físico.",
+      "Evitar alimentos ricos en fitoestrógenos.",
+      "Evitar la cafeína.",
+      "Tomar alimentos ricos en isoflavonas."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 31,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Señale la respuesta INCORRECTA respecto al test de APGAR:",
+    "opciones": [
+      "Se denomina así en honor a su creadora Virginia Apgar.",
+      "Evalúa la frecuencia cardíaca, respiración, tono muscular, respuesta a estímulos y color de la piel.",
+      "Se realiza al primer minuto de vida para valorar la tolerancia al parto y a los 10 minutos para la valoración a la vida extrauterina.",
+      "El resultado final, suma del valor de los distintos parámetros, va de 0 a 10 puntos."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 32,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué prueba o cribado NO se realiza en las primeras 48 horas del nacimiento del neonato?:",
+    "opciones": [
+      "Cribado de Denver.",
+      "Cribado metabólico.",
+      "Prueba de potencial evocado auditivo.",
+      "Cribado de cardiopatía congénita."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 33,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de estas cardiopatías congénitas es cianosante?:",
+    "opciones": [
+      "Comunicación interventricular.",
+      "Ductus arterioso persistente.",
+      "Coartación de aorta.",
+      "Transposición de grandes vasos arteriales."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 34,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuáles son las principales causas de la ictericia? Indique la respuesta INCORRECTA:",
+    "opciones": [
+      "Lactancia materna.",
+      "Sepsis.",
+      "Déficit de 21-hidroxilasa.",
+      "Enfermedad hemolítica del recién nacido."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 35,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Indique la respuesta CORRECTA respecto al síndrome de Münchausen por poderes:",
+    "opciones": [
+      "Presenta una sintomatología clara con pruebas diagnósticas concluyentes.",
+      "La sintomatología cesa al estar junto a su progenitor.",
+      "Uno de los progenitores simula o causa una enfermedad en su hijo.",
+      "Los tratamientos son efectivos."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 36,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cómo se denomina a la “conducta llevada a cabo generalmente por un adulto mediante el uso de las TIC, con la finalidad de engañar, manipular o embaucar a un menor para un futuro contacto sexual online u offline”?:",
+    "opciones": [
+      "Sexting.",
+      "Chemsex.",
+      "Slamming.",
+      "Grooming."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 37,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Para la valoración del desarrollo de los caracteres sexuales se utilizan las tablas de Tanner. Dentro del desarrollo pubiano en la mujer, el Estadio 3 (P3), corresponde con:",
+    "opciones": [
+      "Vello adulto, extensión a la cara interna de muslos.",
+      "Vello púbico rizado y oscuro.",
+      "Vello escaso de los labios.",
+      "Vello de tipo adulto, pero que cubre menor área."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 38,
+    "temaId": "esp_14",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El concepto de lo que hoy se conoce como atracón, fue descrito en 1959 como un síndrome caracterizado por atracones en una muestra de pacientes obesos. Identifique al autor:",
+    "opciones": [
+      "Stunkard.",
+      "Erikson.",
+      "Piaget.",
+      "Freud."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 39,
+    "temaId": "esp_6",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La estructura del Plan Gerontológico ha sido diseñada distribuyéndola en:",
+    "opciones": [
+      "2 áreas.",
+      "3 áreas.",
+      "4 áreas.",
+      "5 áreas."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 40,
+    "temaId": "esp_24",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Los pliegues cutáneos:",
+    "opciones": [
+      "Permiten realizar una aproximación a la composición corporal y permite conocer la masa magra del sujeto.",
+      "El índice ideal para personas > de 65 años: 24-29.",
+      "Se mide con un compás de pliegues o lipocaliper.",
+      "Se medirán en brazo, cintura, cadera y muñeca."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 41,
+    "temaId": "esp_38",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En relación al alivio del dolor durante el proceso de agonía, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "La OMS no defiende una estrategia escalonada para el tratamiento del dolor.",
+      "El dolor se clasifica en dolor leve, dolor moderado y dolor severo.",
+      "En ocasiones es necesario administrar anticonvulsivos y antidepresivos.",
+      "El paracetamol normalmente es el fármaco de primera opción."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 42,
+    "temaId": "esp_38",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Qué tipo de dolor es el causado por lesiones tisulares en estructuras somáticas o viscerales:",
+    "opciones": [
+      "Dolor neuropático.",
+      "Dolor nociceptivo.",
+      "Dolor idiopático.",
+      "Ninguno es cierto."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 43,
+    "temaId": "esp_19",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Entre los trastornos de la ansiedad NO se encuentra:",
+    "opciones": [
+      "Trastorno bipolar.",
+      "Trastornos de estrés postraumático.",
+      "Fobias.",
+      "Trastorno obsesivo compulsivo."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 44,
+    "temaId": "esp_19",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Índique que signo/síntoma es correcto en una persona con trastorno de hipocondría:",
+    "opciones": [
+      "Se queda convencido con las repetidas exploraciones y la garantía de que la enfermedad no existe.",
+      "Su hipocondría no influye en las relaciones familiares y sociales.",
+      "Rechaza las derivaciones a profesionales de la salud mental.",
+      "No hace peregrinaciones médicas."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 45,
+    "temaId": "esp_30",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Un paciente que presenta apertura de los ojos al dolor, respuesta verbal con sonidos incomprensibles y una respuesta motora de flexión/retirada al dolor tiene una puntuación en la Escala de Coma de Glasgow de:",
+    "opciones": [
+      "7.",
+      "8.",
+      "13.",
+      "5."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 46,
+    "temaId": "esp_20",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál es el antídoto ante intoxicaciones por Plomo, Mercurio y Arsénico?:",
+    "opciones": [
+      "Fisostigmina.",
+      "Desferroxamina.",
+      "Protamina.",
+      "Dimercaprol."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 47,
+    "temaId": "esp_37",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La Bordetella Pertussis produce:",
+    "opciones": [
+      "Difteria.",
+      "Tos Ferina.",
+      "Tétanos.",
+      "Tuberculosis."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 48,
+    "temaId": "esp_37",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué enfermedad tiene como elemento característico la \"risa sardónica\" y la posición de opistótonos?:",
+    "opciones": [
+      "Cólera.",
+      "Tétanos.",
+      "Triquinosis.",
+      "Paludismo."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 49,
+    "temaId": "esp_25",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Según el Real Decreto 577/2013, de 26 de julio, por el que se regula la farmacovigilancia de medicamentos de uso humano, de las fuentes de información en farmacovigilancia. Señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Notificaciones espontáneas recogidas por los profesionales sanitarios de sospechas de reacciones adversas.",
+      "Los ciudadanos podrán notificar sospechas de reacciones adversas a los medicamentos, solamente poniéndolas en conocimiento de los profesionales sanitarios.",
+      "Publicaciones científicas.",
+      "Bases de datos sanitarias informatizadas."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 50,
+    "temaId": "esp_25",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Es cierto que el tratamiento con ácido valproico:",
+    "opciones": [
+      "Tiene efecto sobre los niveles de litio.",
+      "Entre las reacciones adversas es poco frecuente el temblor.",
+      "No está contraindicado en mujeres en edad fértil.",
+      "En caso de administración intravenosa, si se están administrando otras sustancias en perfusión, no utilizar la misma vía."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 51,
+    "temaId": "esp_25",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "NO es una vía parenteral:",
+    "opciones": [
+      "Intradérmica.",
+      "Transdérmica.",
+      "Subcutánea.",
+      "Intramuscular."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 52,
+    "temaId": "esp_25",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Tras la intervención quirúrgica de un paciente con un cuadro de peritonitis se pautan como antibioterapia, cefoxitina y gentamicina. Se añaden los dos antibióticos al frasco de suero y se inicia la infusión. ¿Cómo considera esta medida?",
+    "opciones": [
+      "La administración de gentamicina y cefalosporinas en el mismo recipiente no supone la inactivación de los antibióticos.",
+      "Los aminoglucósidos deben ser administrados de forma separada cualquiera que sea su vía de administración, no debiendo ser físicamente premezclados con otros fármacos.",
+      "En la solución de administración se pueden mezclar betalactámicos con aminoglucósidos.",
+      "Pueden administrarse de forma conjunta si la perfusión se realiza durante más de 120 minutos"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 53,
+    "temaId": "esp_24",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "De acuerdo con los números de Atwater. Señale la respuesta INCORRECTA:",
+    "opciones": [
+      "1 g de Hidratos de Carbono = 4 kcal.",
+      "1 g de Proteínas = 7 kcal.",
+      "1 g de Proteínas = 4 kcal.",
+      "1 g de Grasas = 9 kcal."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 54,
+    "temaId": "esp_24",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En orden de MAYOR porcentaje a MENOR porcentaje, ordene los componentes de la leche materna:",
+    "opciones": [
+      "Proteínas > Hidratos de Carbono > Lípidos.",
+      "Proteínas > Lípidos > Hidratos de Carbono.",
+      "Hidratos de Carbono > Lípidos > Proteínas.",
+      "Hidratos de Carbono > Proteínas > Lípidos."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 55,
+    "temaId": "esp_24",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Durante un ataque agudo de gota deben de eliminarse de la dieta los alimentos altos en purinas ¿cuál de los siguientes alimentos estaría permitido?",
+    "opciones": [
+      "Espárragos.",
+      "Marisco.",
+      "Café.",
+      "Vísceras animales."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 56,
+    "temaId": "esp_24",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué tipo de desnutrición se caracteriza por edemas, despigmentación del cabello, descamación de la piel y abdomen hinchado?:",
+    "opciones": [
+      "Kwashiorkor o energético proteica.",
+      "Marasmo o energético calórica.",
+      "Kwashiorkor o energético calórica.",
+      "Marasmo o energético proteica."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 57,
+    "temaId": "esp_26",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La clasificación de las heridas quirúrgicas según Altemeier se adaptó en limpia, limpia-contaminada, contaminada y sucia. Según esta clasificación la penetración en los aparatos respiratorio, digestivo o genitourinario, se considera cirugía:",
+    "opciones": [
+      "Limpia.",
+      "Limpia-contaminada.",
+      "Contaminada.",
+      "Sucia."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 58,
+    "temaId": "esp_29",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Si un paciente presenta un pH disminuido, un bicarbonato normal y un dióxido de carbono aumentado, estamos hablando de:",
+    "opciones": [
+      "Alcalosis metabólica.",
+      "Alcalosis respiratoria.",
+      "Acidosis metabólica.",
+      "Acidosis respiratoria."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 59,
+    "temaId": "esp_29",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La secuencia de las cinco fases de la hemostasia es:",
+    "opciones": [
+      "Espasmo vascular, formación tapón plaquetario, coagulación de la sangre, retracción del coagulo, disolución del coagulo.",
+      "Espasmo vascular, retracción de la sangre, formación del tapón plaquetario, retracción del coagulo, lisis del coagulo.",
+      "Lesión vaso sanguíneo, coagulación de la sangre, retracción del coagulo, formación tapón plaquetario, lisis del coagulo.",
+      "Lesión vaso sanguíneo, espasmo vascular, contracción de la actina y miosina de las plaquetas atrapadas en el coagulo, formación del coagulo, disolución del coagulo."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 60,
+    "temaId": "esp_27",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El peritoneo parietal cubre:",
+    "opciones": [
+      "Cara inferior del diafragma.",
+      "Estómago.",
+      "Hígado.",
+      "Riñones."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 61,
+    "temaId": "esp_40",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Indique cuál de los siguientes grupos de riesgo no estaría incluido en la atención domiciliaria tras el alta hospitalaria:",
+    "opciones": [
+      "Pacientes crónicos con ingresos frecuentes.",
+      "Ancianos frágiles.",
+      "Pacientes psiquiátricos.",
+      "Pacientes que han sufrido una intervención quirúrgica en cirugía mayor ambulatoria o cirugía de estancia corta."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 62,
+    "temaId": "esp_6",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Si aplicamos a un paciente el índice de Katz, estaremos evaluando:",
+    "opciones": [
+      "Su capacidad para realizar las actividades básicas de la vida diaria.",
+      "Su capacidad cognitiva.",
+      "Su riesgo de úlceras por presión.",
+      "Su grado de depresión."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 63,
+    "temaId": "esp_30",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": true,
+    "enunciado": "La escala de Waterlow fue desarrollada en Inglaterra para la valoración del riesgo de lesiones cutáneas relacionadas con la dependencia. ¿Qué ítems valora? Señale la respuesta CORRECTA:",
+    "opciones": [
+      "Movilidad.",
+      "Estado físico general.",
+      "Relación peso/talla.",
+      "Las opciones a y b son correctas."
+    ],
+    "correctaOriginal": null,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 64,
+    "temaId": "esp_32",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la clasificación de Meggit-Wagner, el grado II “úlceras profundas”, con cuál de las siguientes características se corresponde:",
+    "opciones": [
+      "Destrucción total del espesor de la piel.",
+      "Necrosis de parte del pie.",
+      "Extensa, profunda, secreción y mal olor.",
+      "Penetra en la piel, grasa y ligamentos, pero sin afectar al hueso, infectada."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 65,
+    "temaId": "esp_31",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En relación a la Esclerosis Lateral Amiotrófica, indique la respuesta FALSA:",
+    "opciones": [
+      "Es una enfermedad neurodegenerativa.",
+      "Es también conocida como enfermedad de Lou Gehring.",
+      "Su incidencia es superior en mujeres.",
+      "El tratamiento prolonga la supervivencia, aunque no evita la progresión de la enfermedad."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 66,
+    "temaId": "esp_31",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la enfermedad de Parkinson, el temblor suele tener una de las siguientes características:",
+    "opciones": [
+      "Es arrítmico.",
+      "Se produce en reposo.",
+      "Es intencional.",
+      "Aumenta durante el sueño."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 67,
+    "temaId": "esp_29",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El asma se caracteriza mejor como:",
+    "opciones": [
+      "Una enfermedad inflamatoria.",
+      "Una progresión lineal de la broncoconstricción.",
+      "Una enfermedad obstructiva con pérdida de paredes alveolares.",
+      "Un trastorno obstructivo crónico con producción de moco."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 68,
+    "temaId": "esp_29",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué es la suma del volumen corriente y del volumen de reserva inspiratorio?:",
+    "opciones": [
+      "La capacidad inspiratoria.",
+      "La capacidad residual funcional.",
+      "La capacidad vital.",
+      "La capacidad pulmonar total."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 69,
+    "temaId": "esp_29",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuáles son las indicaciones del balón de contrapulsación intraaórtico?:",
+    "opciones": [
+      "Traumatismo cráneoencefálico.",
+      "Infarto mesentérico.",
+      "Shock cardiogénico.",
+      "Hipertensión portal."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 70,
+    "temaId": "esp_29",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué es el gasto cardíaco?:",
+    "opciones": [
+      "El gradiente de potencia de la contracción, también llamado contractilidad.",
+      "La sangre que queda en el corazón cuando el gradiente de presión determina la distensión de las fibras cardíacas.",
+      "El volumen de sangre que sale del corazón por unidad de tiempo.",
+      "El latido cardíaco completo constituido por la sístole y la diástole en ambas aurículas y en ambos ventrículos medido en tiempo."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 71,
+    "temaId": "esp_32",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Dentro de los tipos de incontinencia urinaria, el que hace referencia a la perdida involuntaria de orina no asociada a ninguna patología o problema relacionado con el sistema urinario es, según NANDA-I:",
+    "opciones": [
+      "Incontinencia urinaria mixta.",
+      "Incontinencia urinaria asociada a discapacidad.",
+      "Incontinencia urinaria de esfuerzo.",
+      "Incontinencia urinaria de urgencia."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 72,
+    "temaId": "esp_32",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Las manifestaciones clínicas del síndrome nefrótico son:",
+    "opciones": [
+      "Proteinuria masiva.",
+      "Hiperalbuminemia.",
+      "Hipolipidemia.",
+      "No existe edema periférico."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 73,
+    "temaId": "esp_32",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Según la clasificación de Meggit-Wagner para el pie diabético, el grado III, corresponde con la lesión:",
+    "opciones": [
+      "Úlceras superficiales.",
+      "Úlceras profundas.",
+      "Gangrena limitada.",
+      "Úlceras profundas más absceso (osteomielitis)."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 74,
+    "temaId": "esp_32",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El síndrome de Bartter se diagnostica por existir:",
+    "opciones": [
+      "Hipocalcemia.",
+      "Alcalosis hipopotasémica.",
+      "Hipertensión.",
+      "Edemas."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 75,
+    "temaId": "esp_25",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "De las siguientes presentaciones de un fármaco, es una característica de las grageas:",
+    "opciones": [
+      "Suspensión espesa de polvos absorbentes disueltos en vaselina.",
+      "Preparado sólido, habitualmente en una base de crema de cacao o gelatina.",
+      "Comprimidos envueltos en una capa, tienen la ventaja de que enmascaran malos sabores y facilitan que el fármaco se libere en el intestino delgado.",
+      "Presentación en forma de polvo, por lo general sólido, finamente dividido, protegido de la luz y la humedad"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 76,
+    "temaId": "esp_3",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "El diseño de los ejes de la NANDA-I para la representación de diagnósticos cumple con los estándares de acreditación de la Norma:",
+    "opciones": [
+      "ISO 18207:2004",
+      "ISO 18105:2003",
+      "ISO 18104:2003",
+      "ISO 18308:2004"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 77,
+    "temaId": "esp_3",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "¿De qué Resultado de Enfermería de la taxonomía NOC forma parte el Indicador “Utiliza estrategias de superación efectivas”?:",
+    "opciones": [
+      "Competencia social.",
+      "Autocontrol del miedo.",
+      "Adaptación al traslado.",
+      "Bienestar personal."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 78,
+    "temaId": "gen_3",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "La Intervención de la taxonomía NIC “Asesoramiento”, se encuentra en la Clase:",
+    "opciones": [
+      "Terapia cognitiva.",
+      "Ayuda para el afrontamiento.",
+      "Educación de los pacientes.",
+      "Terapia conductual."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 79,
+    "temaId": "esp_41",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "En la ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. En su capítulo IV. El respeto a la autonomía del paciente. De los artículos que contempla, señale cuál es CORRECTO:",
+    "opciones": [
+      "Artículo 7. Consentimiento informado",
+      "Artículo 9. Límites del consentimiento informado y consentimiento por representación.",
+      "Artículo 10. Instrucciones previas.",
+      "Artículo 8. Condiciones de la información y consentimiento por escrito."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 80,
+    "temaId": "esp_41",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "Entre las Bases de Datos de cobertura internacional, NO se encuentra:",
+    "opciones": [
+      "IBECS.",
+      "CINAHL",
+      "EMBASE.",
+      "WEB OF SCIENCE."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 81,
+    "temaId": "esp_6",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "Al definir el concepto de salud teniendo en cuenta el cumplimiento satisfactorio o no de las actividades sociales, sin fatiga excesiva y sin daño aparente, se está haciendo, según Laín Entralgo, con un criterio:",
+    "opciones": [
+      "Morfológico.",
+      "Etiológico.",
+      "Entomológico.",
+      "Utilitario."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  },
+  {
+    "numero": 82,
+    "temaId": "esp_20",
+    "examenId": "defensa_estabilizacion_2024_01_15",
+    "examenNombre": "Defensa Estabilización (2024, fecha pendiente de confirmar)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "¿Cuál es la concentración máxima de oxígeno que puede administrarse en un contexto de parada cardiorrespiratoria con un dispositivo de balón de reanimación (AMBU) no conectado a toma de oxígeno?:",
+    "opciones": [
+      "18%.",
+      "Hasta 45%.",
+      "21%.",
+      "Hasta 28%."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Proceso de estabilización, Resolución 400/38495/2022. Plantilla definitiva."
+  }
+]
