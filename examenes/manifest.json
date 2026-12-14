@@ -40,7 +40,12 @@
     "nombre": "Defensa Estabilización (2024, fecha por confirmar)",
     "archivo": "examen_defensa_estabilizacion_2024_01_15.json",
     "tipo": "real"
+  },
+  {
+    "id": "defensa_extraordinario_2023_06_29",
+    "nombre": "Defensa extraordinario (29/06/2023)",
+    "archivo": "examen_defensa_extraordinario_2023_06_29.json",
+    "tipo": "real"
   }
 ]
-
 
