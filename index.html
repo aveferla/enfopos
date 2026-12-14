@@ -1167,8 +1167,7 @@ let modalidadActual = 'libre';
             try {
                 await Promise.allSettled([
                     cargarExamenesReales(),
-                    cargarPreguntasTemas(),
-                    cargarCatalogoApuntesAutomatico()
+                    cargarPreguntasTemas()
                 ]);
             } catch (err) {
                 console.error("Error inicializando datos:", err);
@@ -1188,7 +1187,6 @@ let modalidadActual = 'libre';
             verificarMetaDiariaUI();
             actualizarBannerExamenGuardado();
             renderizarAcordeonesTemas();
-            limpiarVisorApuntes();
             actualizarBarraNavegacion("menu");
             cargaInicialPromesa = ejecutarCargaInicial();
         });
