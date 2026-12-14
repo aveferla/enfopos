@@ -34,6 +34,13 @@
     "nombre": "Defensa (26/04/2026)",
     "archivo": "examen_defensa_2026_04_26.json",
     "tipo": "real"
+  },
+  {
+    "id": "defensa_estabilizacion_2024_01_15",
+    "nombre": "Defensa Estabilización (2024, fecha por confirmar)",
+    "archivo": "examen_defensa_estabilizacion_2024_01_15.json",
+    "tipo": "real"
   }
 ]
+
 
