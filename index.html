@@ -1978,7 +1978,9 @@ let modalidadActual = 'libre';
                 if (!exObj || !exObj.preguntas || exObj.preguntas.length === 0) {
                     return alert("No hay preguntas en el examen seleccionado.");
                 }
-                pool = exObj.preguntas.filter(esPreguntaValidaParaAleatoriaOImpresion).map((q, idx) => normalizarPregunta({ numero: q?.numero ?? (idx + 1), ...q }));
+                // Los exámenes oficiales conservan TODAS sus preguntas, incluidas las anuladas.
+                // No aplicar el filtro de preguntas aleatorias, que excluye las anuladas.
+                pool = exObj.preguntas.map((q, idx) => normalizarPregunta({ numero: q?.numero ?? (idx + 1), ...q }));
                 tituloDocumento = exObj.nombre;
             } else if (tipoPrint === 'todos_temas') {
                 const fuenteMezcla = [...preguntasTemasCargadas, ...examenesRealesCargados.flatMap(e => e.preguntas || []), ...PREGUNTAS_INVENTADAS].filter(esPreguntaValidaParaAleatoriaOImpresion).map((q, idx) => normalizarPregunta({ numero: q?.numero ?? (idx + 1), ...q }));
@@ -2049,9 +2051,14 @@ let modalidadActual = 'libre';
             pool.forEach((rawQ, idx) => {
                 const q = normalizarPregunta({ numero: rawQ?.numero ?? (idx + 1), ...rawQ });
                 const esAnulada = Boolean(q.anulada);
+                const indiceRespuesta = Number(q.correctaOriginal);
+                const respuestaValida = q.correctaOriginal !== null && q.correctaOriginal !== undefined
+                    && Number.isInteger(indiceRespuesta) && indiceRespuesta >= 0 && indiceRespuesta < q.opciones.length;
                 const letraCorrecta = esAnulada
                     ? '<span style="color: #dc2626; font-weight: 800;">ANULADA</span>'
-                    : String.fromCharCode(65 + (q.correctaOriginal || 0));
+                    : (respuestaValida ? String.fromCharCode(65 + indiceRespuesta) : 'SIN RESPUESTA');
+                const numeroImpreso = tipoPrint === 'real' && Number.isInteger(Number(q.numero))
+                    ? Number(q.numero) : idx + 1;
                 const detalle = construirDetalleExplicacion(q);
                 const refLimpia = detalle.referenciaNormativa;
                 const estiloEnunciado = esAnulada
@@ -2062,7 +2069,7 @@ let modalidadActual = 'libre';
                     : '';
                 htmlPreguntas += `
                     <div class="${esAnulada ? 'pregunta-anulada-texto' : ''}" style="margin-bottom: 0.65em; page-break-inside: avoid; break-inside: avoid;${esAnulada ? ' border-left: 2px solid #dc2626; padding-left: 5px;' : ''}">
-                        <p style="${estiloEnunciado}"><b>${idx + 1}.</b> ${q.enunciado}${badgeAnuladaPrint}</p>
+                        <p style="${estiloEnunciado}"><b>${numeroImpreso}.</b> ${q.enunciado}${badgeAnuladaPrint}</p>
                         <div style="padding-left: 0.55cm; display: flex; flex-direction: column; gap: 1px;">`;
                 (q.opciones || []).forEach((op, opIdx) => {
                     htmlPreguntas += `<div style="font-family: Arial, sans-serif; font-size: 8.3pt; line-height: 1.15; text-indent: -0.45cm; padding-left: 0.45cm; margin-bottom: 1px;${esAnulada ? ' color: #dc2626;' : ''}"><b>${String.fromCharCode(65 + opIdx)})</b> ${op}</div>`;
@@ -2071,7 +2078,7 @@ let modalidadActual = 'libre';
 
                 filasPlantilla += `
                     <tr${esAnulada ? ' style="background-color: #fef2f2; color: #dc2626;"' : ''}>
-                        <td style="border: 1px solid #64748b; padding: 2px 6px; font-weight: bold; text-align: center; line-height: 1.1;">${idx + 1}</td>
+                        <td style="border: 1px solid #64748b; padding: 2px 6px; font-weight: bold; text-align: center; line-height: 1.1;">${numeroImpreso}</td>
                         <td style="border: 1px solid #64748b; padding: 2px 6px; font-weight: bold; text-align: center; line-height: 1.1;">${letraCorrecta}</td>
                         <td style="border: 1px solid #64748b; padding: 2px 6px; font-size: 8pt; line-height: 1.1;">${refLimpia}</td>
                     </tr>`;
