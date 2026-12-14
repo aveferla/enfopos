@@ -46,6 +46,12 @@
     "nombre": "Defensa extraordinario (29/06/2023)",
     "archivo": "examen_defensa_extraordinario_2023_06_29.json",
     "tipo": "real"
+  },
+  {
+    "id": "defensa_promocion_interna_2024_03_20",
+    "nombre": "Defensa Promoción interna (20/03/2024)",
+    "archivo": "examen_defensa_promocion_interna_2024_03_20.json",
+    "tipo": "real"
   }
 ]
 
