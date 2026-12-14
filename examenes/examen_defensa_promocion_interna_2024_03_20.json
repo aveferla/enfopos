@@ -1,0 +1,1479 @@
+[
+  {
+    "numero": 1,
+    "temaId": "gen_7",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de las siguientes afirmaciones sobre la evaluación de un programa de salud es cierta?",
+    "opciones": [
+      "La evaluación del programa se hace sobre los resultados y sobre las actividades.",
+      "La fijación de estándares es una fase de la evaluación.",
+      "Todos los programas han de contener indicadores.",
+      "Todas son ciertas."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 2,
+    "temaId": "gen_7",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Dentro de los requisitos que deben presentar los objetivos a la hora de elaborar un programa de salud no se encuentra:",
+    "opciones": [
+      "Han de ser medibles.",
+      "Deben ser numerosos.",
+      "Deben ser alcanzables.",
+      "Deben estar formulados con un lenguaje claro."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 3,
+    "temaId": "gen_7",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Respecto a la atención especializada:",
+    "opciones": [
+      "Comprenderá las actuaciones encaminadas a la promoción de la salud, educación sanitaria, la prevención de la enfermedad, la recuperación de la salud y la rehabilitación, la investigación y la docencia.",
+      "Cada área de salud está vinculada al menos a un centro hospitalario general.",
+      "El hospital es la estructura básica funcional de la Atención Especializada.",
+      "Todas son ciertas."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 4,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de las siguientes no es una escala de valoración del riesgo de padecer una ulcera por presión?",
+    "opciones": [
+      "Escala de Norton.",
+      "Escala Nova-5.",
+      "Escala EVA.",
+      "Escala Waterloo."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 5,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La escala Norton, utilizada para valorar el riesgo que presenta un paciente de desarrollar ulceras por presión, valora cinco parámetros entre los cuales no se encuentra:",
+    "opciones": [
+      "Incontinencia.",
+      "Actividad.",
+      "Estado nutricional.",
+      "Estado físico general."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 6,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Entre los factores de riesgo de padecer una úlcera por presión no se incluye:",
+    "opciones": [
+      "La hipertensión arterial.",
+      "La diabetes.",
+      "La inmovilización.",
+      "Las infecciones."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 7,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La escala Norton de riesgo de úlcera por presión forma parte del patrón funcional de M. Gordon:",
+    "opciones": [
+      "Patrón 1: Percepción/manejo de la salud.",
+      "Patrón 2: Nutricional/Metabólico.",
+      "Patrón3: Eliminación.",
+      "Patrón 4: Actividad/Ejercicio."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 8,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Los puntos más susceptibles de aparición de úlceras por presión en un paciente en posición de decúbito prono son:",
+    "opciones": [
+      "Sacro, codos y omóplatos.",
+      "Rodillas, mamas y orejas.",
+      "Maléolos, hombros y cara interna de las rodillas.",
+      "Omoplatos, isquion y coxis."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 9,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Dentro de las funciones de la piel está:",
+    "opciones": [
+      "Regulación de la temperatura.",
+      "Recepción sensorial.",
+      "Regular el equilibrio hidroelectrolítico.",
+      "Todas son ciertas."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 10,
+    "temaId": "esp_33",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Unas pupilas de diferente tamaño se denominan:",
+    "opciones": [
+      "Isocóricas.",
+      "Disocóricas.",
+      "Anisocóricas.",
+      "Mióticas."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 11,
+    "temaId": "esp_33",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La pérdida de la visión de la mitad del campo visual se denomina:",
+    "opciones": [
+      "Hemianopsia.",
+      "Escotoma.",
+      "Heterónima.",
+      "Cuadrantanopsia."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 12,
+    "temaId": "esp_33",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Una puntuación en la Escala de Glasgow catalogada como normal es:",
+    "opciones": [
+      "15.",
+      "13.",
+      "9.",
+      "8."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 13,
+    "temaId": "gen_7",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Cualquier medida que permita reducir la probabilidad de aparición de una afección o enfermedad o bien interrumpir o aminorar su progresión se llama:",
+    "opciones": [
+      "Promoción de salud.",
+      "Prevención de enfermedades.",
+      "Salud pública.",
+      "Planificación de salud."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 14,
+    "temaId": "gen_7",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Un test de cribado se caracteriza por:",
+    "opciones": [
+      "Simple y segura",
+      "Alta sensibilidad, especificidad y alto valor predictivo",
+      "Bien aceptado por los profesionales y pacientes.",
+      "Todas son correctas."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 15,
+    "temaId": "gen_7",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La primera conferencia mundial sobre la Promoción de la Salud se celebró en Ottawa en el año:",
+    "opciones": [
+      "1966",
+      "1976",
+      "1986",
+      "1996"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 16,
+    "temaId": "esp_41",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Seleccione los componentes del diagnóstico enfermero, enfocados en el problema según NANDA:",
+    "opciones": [
+      "Factores predictivos y características diferenciales.",
+      "Características definitorias y factores de riesgo.",
+      "Características definitorias y factores relacionados.",
+      "Características definitorias y factores concurrentes."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 17,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Marque cuál de estas afirmaciones es correcta en cuanto a la definición de una infección nosocomial.",
+    "opciones": [
+      "La adquirida exclusivamente durante la estancia en un hospital.",
+      "Las que ocurren pasadas las 72h después de un ingreso",
+      "No estaba presente en el momento de ingreso.",
+      "Todas son falsas."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 18,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En la actualidad el concepto de infección relacionada con la asistencia sanitaria (IRAS) ha traspasado claramente el marco del hospital. Según Friedman se considera IRAS a todas las infecciones que puede desarrollar el paciente como consecuencia de la asistencia o atención recibida en:",
+    "opciones": [
+      "El hospital, centros de media o larga estancia y hospital de día.",
+      "El hospital, centros de diálisis, centros de media o larga estancia, hospital de día o en asistencia domiciliaria.",
+      "El hospital, en centros de especialidades, centros de diálisis, centros de media o larga estancia, rehabilitación, hospital de día o en asistencia domiciliaria.",
+      "El hospital, centros de diálisis, centros de media o larga estancia, rehabilitación, hospital de día o en asistencia domiciliaria"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 19,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Un paciente con una escala de Braden de 13 tiene:",
+    "opciones": [
+      "Bajo riesgo de padecer úlceras por presión.",
+      "Moderado riesgo de padecer úlceras por presión.",
+      "Alto riesgo de padecer úlceras por presión.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 20,
+    "temaId": "esp_33",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Entre los diversos factores de riesgo que se relacionan con la Enfermedad de Alzheimer se encuentran:",
+    "opciones": [
+      "La edad.",
+      "Nivel educativo.",
+      "Genética.",
+      "Todas son correctas."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 21,
+    "temaId": "esp_33",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El comportamiento suicida es complejo. Marque cuales son los factores de riesgo.",
+    "opciones": [
+      "Depresión.",
+      "Dolor crónico.",
+      "Exposición a violencia familiar o abuso.",
+      "Todos son factores de riesgo."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 22,
+    "temaId": "esp_25",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La escala de valoración que se utiliza para valorar el sistema socio-familiar de una persona, principalmente en el anciano es:",
+    "opciones": [
+      "Cuestionario de Apgar familiar.",
+      "Escala Zarit.",
+      "Escala de Gijón.",
+      "Cuestionario DUKE."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 23,
+    "temaId": "esp_25",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Para la valoración del área funcional del paciente geriátrico se utilizan distintas escalas. Si nos centramos en la valoración de las actividades instrumentales de la vida diaria utilizaremos:",
+    "opciones": [
+      "Índice de Katz.",
+      "Índice de Lawton y Brody.",
+      "Índice de Hirschberg.",
+      "Ninguna valora las actividades instrumentales."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 24,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de estas afirmaciones no es correcta acerca de la Tuberculosis?",
+    "opciones": [
+      "Las personas con infección tuberculosa latente no se sienten enfermas pero pueden transmitir el bacilo.",
+      "En algunos países se administra la vacuna antituberculosa BCG a los bebés y los niños pequeños.",
+      "La tuberculosis es una de las principales causas de muerte entre los pacientes con VIH ya que la combinación de la infección por el VIH y la tuberculosis es letal.",
+      "La vacuna previene la tuberculosis fuera de los pulmones, pero no dentro de estos."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 25,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál pertenecen a los cinco momentos ante un paciente según las buenas prácticas de higiene?",
+    "opciones": [
+      "Antes de entrar en la habitación, antes de realizar una tarea aséptica, después del riesgo de exposición a fluidos corporales, después del contacto con el entorno del paciente, después del contacto con el paciente",
+      "Antes de entrar en la habitación, antes de realizar una tarea aséptica, después del contacto con el paciente, antes de manipular instrumental",
+      "Antes del contacto con el paciente, antes de realizar una tarea aséptica, después del riesgo de exposición a fluidos corporales, después del contacto con el entorno del paciente, después del contacto con el paciente.",
+      "Antes de entrar en la habitación del paciente, antes de realizar una tarea aséptica, después del riesgo de exposición a fluidos corporales."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 26,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En una visita domiciliaria a un paciente con insuficiencia cardiaca, diabetes tipo 2 y dislipemia, al realizar la revisión del botiquín del paciente, usted encuentra una serie de fármacos que el paciente consume habitualmente, ¿cuál de ellos supone un riesgo de empeoramiento de la insuficiencia cardiaca?",
+    "opciones": [
+      "Metformina.",
+      "Dexketoprofeno.",
+      "Furosemida.",
+      "Carvedilol."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 27,
+    "temaId": "esp_5",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Según la Estrategia para la Nutrición, Actividad Física y Prevención de la Obesidad (NAOS), en el desarrollo de hábitos alimentarios saludables, señale la respuesta correcta:",
+    "opciones": [
+      "Los cereales (pan, pasta, arroz, etc.), las patatas y legumbres deben constituir la base de la alimentación, de manera que los hidratos de carbono representen entre el 70% y el 80% de las calorías de la dieta.",
+      "Se recomienda que las grasas no superen el 30% de la ingesta diaria, debiendo reducirse el consumo de grasas saturadas y ácidos grasos trans.",
+      "Suprimir el consumo de sal, de toda procedencia.",
+      "Beber más de tres litros de agua al día."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 28,
+    "temaId": "esp_20",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Avisa un paciente por palpitaciones y disnea, tras realizar un electrocardiograma, observa en el trazado un ritmo rápido, irregular y ausencia de ondas P. Nos encontramos ante:",
+    "opciones": [
+      "Bloqueo auriculo-ventricular.",
+      "Taquicardia ventricular.",
+      "Fibrilación auricular.",
+      "Taquicardia sinusal."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 29,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Los fármacos que no están clasificados farmacológicamente como analgésicos, pero que se usan solos o asociados a fármacos de la escalera analgésica de la OMS (Organización Mundial de la Salud) para el control del dolor, se conocen como:",
+    "opciones": [
+      "Antagonistas.",
+      "Coadyuvantes.",
+      "Placebos.",
+      "Secundarios."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 30,
+    "temaId": "esp_20",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de las siguientes medidas considera más prioritaria en un paciente diagnosticado de EPOC?",
+    "opciones": [
+      "Vacunación antigripal.",
+      "Vacunación neumococo.",
+      "Mejorar el estado nutricional.",
+      "Dejar de fumar."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 31,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Las manifestaciones clínicas más características de la intoxicación por opiáceos son:",
+    "opciones": [
+      "Taquicardia, taquipnea y miosis.",
+      "Hipoventilación, cianosis, miosis puntiforme y coma.",
+      "Midriasis, coma y taquipnea.",
+      "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 32,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Cuando hablamos de la respuesta a los fármacos, es cierto que:",
+    "opciones": [
+      "El metabolismo de los fármacos en ancianos y niños es más rápido que en adultos y jóvenes.",
+      "La eliminación de los fármacos es independiente de las enfermedades que podamos padecer.",
+      "Cada persona responde de forma diferente a los fármacos.",
+      "No importa el peso para ajustar una dosis."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 33,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Antes de administrar un medicamento, tendremos en cuenta la regla denominada de los cinco correctos. ¿Cuál de las siguientes opciones no se incluye en esta regla?",
+    "opciones": [
+      "Fármaco correcto.",
+      "Paciente correcto.",
+      "Vía correcta.",
+      "Frecuencia correcta."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 34,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La capacidad de un fármaco de producir el efecto deseado en condiciones habituales se denomina:",
+    "opciones": [
+      "Efectividad.",
+      "Eficacia.",
+      "Dosis mínima eficaz.",
+      "Eficiencia."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 35,
+    "temaId": "esp_5",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La diferencia fundamental entre alimentación y nutrición es:",
+    "opciones": [
+      "La alimentación incluye la digestión, el transporte y la excreción.",
+      "La alimentación es un acto voluntario y la nutrición es involuntario.",
+      "La alimentación es un acto involuntario y la nutrición es voluntario.",
+      "Son términos equivalentes."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 36,
+    "temaId": "esp_20",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Al valorar el patrón respiratorio de un paciente, identifica un ciclo regular con aumento en la frecuencia y profundidad de las respiraciones alcanzando un nivel máximo y descendiendo después de forma gradual hasta llegar a la apnea. Este patrón respiratorio se denomina:",
+    "opciones": [
+      "Hiperventilación.",
+      "Kussmaul.",
+      "Cheyne –Stokes.",
+      "Biot."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 37,
+    "temaId": "esp_25",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Las etapas del desarrollo según Piaget son:",
+    "opciones": [
+      "Sensorial, muscular, locomotriz, latencia, adolescencia, joven, adulto y madurez.",
+      "Oral, anal, fálica, latencia, genital.",
+      "Infancia, niñez, juventud, preadolescencia, adolescencia temprana, última adolescencia.",
+      "Sensoriomotriz, preoperacional, operacional concreto, operacional formal."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 38,
+    "temaId": "esp_33",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El origen de la motivación, entre otros, puede entenderse:",
+    "opciones": [
+      "En función de las necesidades.",
+      "En función del estado de ánimo.",
+      "En función de propósitos ajenos.",
+      "En función de posibles acontecimientos futuros."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 39,
+    "temaId": "esp_25",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Señale los signos de alerta que deben hacer sospechar la existencia de una situación de maltrato en el niño:",
+    "opciones": [
+      "Dermatitis del pañal que no remite al tratamiento.",
+      "Lesiones cutáneas múltiples.",
+      "No asistencia a un control de salud previamente citado.",
+      "Intoxicación por ansiolíticos o antidepresivos."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 40,
+    "temaId": "esp_25",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Es un indicador temprano de la presencia de anorexia nerviosa en el adolescente la:",
+    "opciones": [
+      "Disminución de la actividad física.",
+      "Disminución de las horas de sueño.",
+      "Ingesta excesiva de alimentos recurrentes e incontroladas.",
+      "Mayor integración social."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 41,
+    "temaId": "esp_25",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El nivel de desarrollo sexual desde el periodo prepuberal al estado adulto, fue descrito en el año 1962 por:",
+    "opciones": [
+      "Jacobson.",
+      "Tanner.",
+      "Clements.",
+      "Brazelton."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 42,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El objetivo principal de los cuidados paliativos es:",
+    "opciones": [
+      "Controlar el dolor.",
+      "Controlar el insomnio.",
+      "Mejorar la calidad de vida.",
+      "Control del confort."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 43,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Los fármacos que se incluyen en los distintos escalones de la escalera propuesta por la OMS como analgésicos para el tratamiento del dolor en las personas en la fase final de vida son:",
+    "opciones": [
+      "Primer escalón: AINE, paracetamol, tramadol.",
+      "Segundo escalón: paracetamol, codeína, tramadol.",
+      "Tercer escalón: morfina, fentanilo, buprenorfina.",
+      "Ninguna es correcta."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 44,
+    "temaId": "esp_40",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El modelo de atención domiciliaria es parte de un proceso de atención:",
+    "opciones": [
+      "Continuado, integral y multidisciplinario.",
+      "Específico de una patología concreta.",
+      "Específico para pacientes de una edad avanzada.",
+      "Exclusivo para el paciente, ya que no se interviene con los elementos familiares y del entorno comunitario."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 45,
+    "temaId": "esp_24",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La insuficiencia renal caracterizada por el aumento de la permeabilidad glomerular y manifestado por una proteinuria masiva se denomina:",
+    "opciones": [
+      "Síndrome nefrítico.",
+      "Síndrome nefrótico.",
+      "Síndrome de marfan.",
+      "Síndrome urémico."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 46,
+    "temaId": "esp_24",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Durante la hemodiálisis pueden surgir una serie de complicaciones como, señale la incorrecta:",
+    "opciones": [
+      "Fiebre.",
+      "Ritmos cardiacos anormales.",
+      "Hipertensión arterial",
+      "Émbolos de aire."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 47,
+    "temaId": "esp_24",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de las siguientes no es una complicación tardía del sondaje vesical?",
+    "opciones": [
+      "Hematuria ex vacuo.",
+      "Estenosis.",
+      "Litiasis vesical.",
+      "Lesiones pseudotumorales de vejiga."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 48,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El margen máximo recomendado, para tomar la píldora del día después o anticonceptivo de urgencia, después de una relación sexual sin protección es:",
+    "opciones": [
+      "24 horas.",
+      "48 horas.",
+      "72 horas.",
+      "Hasta 1 semana."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 49,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En qué estructura anatómica de las Trompas de Falopio, ocurre la fecundación en una gestación normal:",
+    "opciones": [
+      "Infundíbulo o Pabellón.",
+      "Ampolla o región Ampular.",
+      "Istmo.",
+      "Fimbrias."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 50,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Señala la causa más frecuente de hemorragia postparto:",
+    "opciones": [
+      "Traumatismo en el canal del parto.",
+      "Retención de restos.",
+      "Alteraciones en la coagulación.",
+      "Atonía uterina."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 51,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué hormonas propician la secreción láctea en la mujer?",
+    "opciones": [
+      "Prolactina y oxitocina.",
+      "Estrógenos y prolactina.",
+      "Progesterona y prolactina.",
+      "Estrógenos y progesterona."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 52,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Los cambios dermatológicos que se producen durante el embarazo, ¿con qué síntomas se manifiestan?",
+    "opciones": [
+      "Cloasma o Melasma.",
+      "Estrías.",
+      "Arañas vasculares.",
+      "Todas son correctas."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 53,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La menopausia supone un cese de la función ovárica ¿Cuándo se confirma esta situación?",
+    "opciones": [
+      "Tras 6 meses sin regla.",
+      "Tras un año sin regla.",
+      "Tras dos años sin regla.",
+      "Ninguna es correcta."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 54,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Después de la menopausia una mujer presenta más riesgo de padecer:",
+    "opciones": [
+      "Osteoporosis.",
+      "Enfermedad cardiovascular.",
+      "Las respuestas A y B son correctas.",
+      "A y B son incorrectas."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 55,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué determinación se realiza al recién nacido en las primeras 48 horas de vida, mediante punción del talón?",
+    "opciones": [
+      "Hipotiroidismo congénito primario",
+      "Fenilcetonuria",
+      "Hiperplasia suprarrenal congénita",
+      "Todas forman parte de la cartera común básica del SNS."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 56,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Las recomendaciones para los cuidados del cordón umbilical en el recién nacido son aplicar:",
+    "opciones": [
+      "Soluciones acidas.",
+      "Soluciones alcohólicas.",
+      "Agua y jabón.",
+      "Soluciones iodadas en gel."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 57,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Cuál de estos tipos de drenajes es pasivo?:",
+    "opciones": [
+      "Jackson-Pratt.",
+      "Saratoga.",
+      "Kher.",
+      "Blake."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 58,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Para valorar la dificultad respiratoria del recién nacido, se utiliza la escala de Silverman- Anderson, de los siguientes ¿qué parámetro evalúa?",
+    "opciones": [
+      "Aleteo nasal",
+      "Coloración de la piel",
+      "Frecuencia cardiaca",
+      "Respiración"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 59,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Uno de los problemas digestivos durante la gestación, es la aparición de pirosis. Qué recomendación higiénico- dietética, no darías para mejorar este problema.",
+    "opciones": [
+      "Ingerir comidas frecuentes y de poco volumen",
+      "Evitar alientos grasos o muy condimentados",
+      "Tumbarse después de las comidas",
+      "Las comidas se cocinaran de forma sencilla: vapor, hervida, salteados, etc."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 60,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Dentro de la trazabilidad hospitalaria en la central de esterilización, ¿qué actividad no está incluida?",
+    "opciones": [
+      "La localización de lotes y equipos esterilizadores.",
+      "Las fechas de creación, registro de movimientos y caducidad de material.",
+      "La codificación de imágenes.",
+      "La situación del instrumental o de lotes: precarga-proceso-validado-uso."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 61,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Dentro de la esterilización a baja temperatura, ¿en qué método no podemos envasar el material a esterilizar?",
+    "opciones": [
+      "Ácido Peracético.",
+      "Peróxido de Hidrogeno.",
+      "Óxido de Etileno.",
+      "Vapor a baja temperatura con Formaldehido."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 62,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Recientemente, el Ministerio de Defensa, ha adquirido un sistema de robótica para cirugía Da Vinci X, en la cirugía de prostatectomía deberemos comprobar el correcto funcionamiento de los siguientes componentes excepto uno:",
+    "opciones": [
+      "Brazos robóticos.",
+      "Mesa de paciente acoplada a los brazos robóticas.",
+      "Consola para el cirujano.",
+      "Torre de pantallas de laparoscopia."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 63,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "La posición quirúrgica en silla de playa es:",
+    "opciones": [
+      "Una variante de la posición fowler, estando indicada para la cirugía de hombro.",
+      "Una variante de la posición decúbito supino y es indicada para la cirugía de rodilla.",
+      "Una variante de la posición decúbito prono y siendo indicada para la cirugía de la columna vertebral.",
+      "Ni existe esta posición ni está indicada en ninguna cirugía ortopédica."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 64,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué material debemos tener preparado para realizar la capsulorrexis, en la cirugía de catarata, de forma habitual?",
+    "opciones": [
+      "Cistitomo y pinza westcott.",
+      "Pinza Kelman-Mcpherson y pinza colibrí.",
+      "Cistitomo y pinza utrata.",
+      "Cistitomo y pinza adson."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 65,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Según la Vía Clínica de Recuperación Intensificada en Cirugía del Adulto (RICA); ¿cuál de las siguientes afirmaciones no está incluida?",
+    "opciones": [
+      "En el preoperatorio se recomienda administrar profilaxis antibiótica durante los 120 minutos previos a la incisión quirúrgica.",
+      "Se debe eliminar el vello en el preoperatorio con rasurado convencional.",
+      "Los fármacos coadyuvantes descritos para la reducción del uso de opiáceos son: sulfato de magnesio, lidocaína, ketamina y dexmetomidina.",
+      "La ingesta oral de bebidas ricas en hidratos de carbono dos horas antes de la cirugía es segura y no se asocia con mayor riesgo de aspiración."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 66,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Según el Real Decreto 1591/2009, de 16 de octubre, por el que se regulan los productos sanitarios, el marcado de conformidad “CE”, será:",
+    "opciones": [
+      "Recomendable en caso de fabricantes de la Unión Europea.",
+      "Obligatorio para todos los productos sanitarios fabricados fuera de la Unión Europea.",
+      "Obligatorio para todos los productos sanitarios, excepto los productos a medida y los destinados a investigaciones científicas.",
+      "Obligatorio para los productos destinados a investigaciones científicas."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva.",
+    "explicacion": "Actualización normativa: el Real Decreto 1591/2009 citado literalmente en el examen fue derogado, con excepciones y regímenes transitorios, por el Real Decreto 192/2023, de 21 de marzo (disposición derogatoria única). Marco vigente: Reglamento (UE) 2017/745 y Real Decreto 192/2023. Se mantiene la respuesta C de la plantilla oficial. La conformidad CE y sus excepciones deben interpretarse conforme al artículo 20 del Reglamento (UE) 2017/745 y a las reglas aplicables a productos a medida y en investigación. BOE-A-2023-7416."
+  },
+  {
+    "numero": 67,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "El óxido nitroso es el analgésico inhalatorio que se emplea de forma más habitual durante el parto a nivel mundial, usándose una concentración de este gas al:",
+    "opciones": [
+      "100%.",
+      "75%.",
+      "50%.",
+      "25%."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 68,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué reacción adversa se asocia al empleo de isoflurano inhalado durante la inducción anestésica?",
+    "opciones": [
+      "Laringoespasmo.",
+      "Hipertensión.",
+      "Hipopotasemia.",
+      "Experiencia extracorpórea."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 69,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Indique cuál de las siguientes medidas se encuentra recogida entre las “no hacer” dentro del protocolo ITU-Zero:",
+    "opciones": [
+      "Toma de cultivos si se sospecha infección.",
+      "Cambio de sonda urinaria si se sospecha infección.",
+      "Realizar lavados vesicales.",
+      "Fijar la sonda vesical al muslo del paciente."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 70,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Indique cuál de las siguientes recomendaciones se encuentra incluida en el protocolo Resistencia Zero:",
+    "opciones": [
+      "Se recomienda realizar una búsqueda activa de la presencia de bacterias multirresistentes en todos los pacientes desde el momento de ingreso en UCI y por lo menos una vez a la semana durante todo su ingreso.",
+      "Ante un paciente con sospecha de colonización por una bacteria multirresistente, se recomienda realizar una vez por semana higiene con productos que contengan clorhexidina.",
+      "Se administrarán antibióticos durante las 24 horas siguientes a la intubación de pacientes con disminución del nivel de consciencia previo a la intubación.",
+      "Insertar los catéteres urinarios sólo cuando sea necesario para el cuidado del paciente y dejarlos colocados mientras permanezcan las indicaciones."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 71,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Según el protocolo de Bacteriemia Zero, se debe considerar el uso de apósitos impregnados en clorhexidina en todos los casos siguientes, excepto:",
+    "opciones": [
+      "En el caso de accesos venosos cercanos a traqueotomía.",
+      "Personas con accesos con mayor riesgo de bacteriemia relacionada con catéter.",
+      "Pacientes que han tenido bacteriemia relacionada con catéter en ocasiones anteriores.",
+      "Personas con implantación reciente de prótesis aórticas."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 72,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Qué periodo de ayuno preoperatorio máximo se recomienda en el protocolo Infección Quirúrgica Zero (IQZ)?",
+    "opciones": [
+      "4 horas para líquidos y 12 horas para alimentos sólidos.",
+      "2 horas para líquidos y 12 horas para alimentos sólidos.",
+      "2 horas para líquidos claros y 6 horas para alimentos sólidos.",
+      "6 horas para cualquier tipo de alimentos."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 73,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "¿Con qué frecuencia recomienda el proyecto ITU Zero que deben revisarse y actualizarse los protocolos de inserción y mantenimiento de la sonda uretral, con el fin de garantizar la calidad de los cuidados?",
+    "opciones": [
+      "Cada 2 años y/o cuando se publique nueva evidencia.",
+      "Cada 3 años y/o cuando se publique nueva evidencia.",
+      "Cada 4 años y/o cuando se publique nueva evidencia.",
+      "Cada 5 años y/o cuando se publique nueva evidencia."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 74,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "En el caso de que el canal de aspiración subglótica no esté permeable, ¿qué acción recomienda el protocolo de Neumonía Zero?",
+    "opciones": [
+      "Desobstrucción con 5 ml de suero fisiológico.",
+      "Inyección a través del canal de 2 ml de agua destilada estéril.",
+      "Inyección a través del canal de 2 ml de aire.",
+      "Lavado del canal con 10 ml de agua destilada estéril."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 75,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "enunciado": "Con respecto al uso del parche hemático epidural (PSE), indique la respuesta correcta:",
+    "opciones": [
+      "Se emplea para el tratamiento de la cefalea postpunción de menos de 24 horas de duración, que no mejora con medicación, e impide una actividad normal.",
+      "No precisa de una técnica estéril.",
+      "Consiste en extraer sangre del paciente y se inyecta como máximo 5 ml en el espacio epidural.",
+      "Una de las contraindicaciones para su realización es la sepsis."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 76,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "Señale la opción incorrecta en relación con las anestesias epidural y raquídea:",
+    "opciones": [
+      "En la anestesia epidural se inyecta el anestésico a través de un catéter y en la anestesia raquídea se hace a través de una aguja.",
+      "La anestesia raquídea se puede usar para el control del dolor postoperatorio al igual que la anestesia epidural.",
+      "La cantidad de anestésico inyectado es menor en la anestesia raquídea que en la epidural.",
+      "Entre las complicaciones de ambas se encuentran: cefaleas, retención urinaria e hipotensión."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 77,
+    "temaId": "esp_26",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "A una persona embarazada ¿qué vacuna no hay que administrarle?:",
+    "opciones": [
+      "Tétanos.",
+      "Gripe.",
+      "Triple vírica.",
+      "Ninguna de las anteriores."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 78,
+    "temaId": "esp_37",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "La inmunidad obtenida por medio de la administración de vacunas, se denomina:",
+    "opciones": [
+      "Inmunidad artificial pasiva.",
+      "Inmunidad artificial activa.",
+      "Inmunidad natural activa.",
+      "Inmunidad natural pasiva."
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 79,
+    "temaId": "esp_20",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "Cuando nos encontramos a un paciente con vasodilatación, hipotensión y bradicardia ¿a qué tipo de shock nos estamos refiriendo?",
+    "opciones": [
+      "Shock anafiláctico.",
+      "Shock séptico.",
+      "Shock hipovolémico.",
+      "Shock neurogénico."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 80,
+    "temaId": "esp_38",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "En las intoxicaciones por B-bloqueantes, ¿cuál es el antídoto que administramos?",
+    "opciones": [
+      "Glucagón.",
+      "Bicarbonato sódico.",
+      "Flumazenilo.",
+      "N-acetilcisteína."
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 81,
+    "temaId": "esp_14",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "Que regla se utiliza para calcular el porcentaje de la superficie total corporal quemada:",
+    "opciones": [
+      "Regla de Lyell.",
+      "Regla de los 6 de Hurton.",
+      "Regla de Lund y Browder.",
+      "Regla de Barthel."
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  },
+  {
+    "numero": 82,
+    "temaId": "esp_43",
+    "examenId": "defensa_promocion_interna_2024_03_20",
+    "examenNombre": "Defensa Promoción interna (20/03/2024)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "enunciado": "¿Cuál es la posición empleada en una tiroidectomía?",
+    "opciones": [
+      "Posición de Jackknife.",
+      "Posición de Morestin.",
+      "Posición de Sims.",
+      "Posición de Proetz."
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Ministerio de Defensa. Promoción interna Enfermería, 20/03/2024. Plantilla definitiva."
+  }
+]
