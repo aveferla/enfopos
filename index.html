@@ -159,12 +159,7 @@
                     <span class="text-[10px] block text-indigo-300 uppercase">Preguntas Totales Únicas</span>
                 </div>
             </div>
-
-            <div class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-xs text-slate-700 space-y-1" aria-live="polite">
-                <p id="desglose-banco-preguntas" class="font-bold">Calculando distribución de preguntas...</p>
-                <p id="detalle-temas-no-reconocidos" class="text-slate-600"></p>
-            </div>
-            <!-- AVISO EXAMEN GUARDADO -->
+              <!-- AVISO EXAMEN GUARDADO -->
             <div id="banner-examen-guardado" class="hidden bg-amber-50 border border-amber-300 text-amber-950 p-4 rounded-2xl shadow-2xs flex flex-col sm:flex-row justify-between items-center gap-3">
                 <div class="text-xs sm:text-sm">
                     <p class="font-extrabold">💾 Tienes un test guardado en curso</p>
@@ -184,7 +179,11 @@
                         <h3 class="text-xl font-bold mt-2.5 mb-1.5 text-white">Examen de Oposición</h3>
                         <p class="text-xs sm:text-sm text-indigo-200 mb-3 leading-relaxed">Selecciona un examen concreto o inicia el simulacro para que se elija automáticamente.</p>
 
-                        <label for="select-examen-oficial" class="block text-[11px] font-bold uppercase text-indigo-200 mb-1">Selector de exámenes</label>
+                        <label for="select-grupo-examen" class="block text-[11px] font-bold uppercase text-indigo-200 mb-1">Organismo</label>
+                        <select id="select-grupo-examen" onchange="filtrarExamenesPorOrganismo('menu')" class="w-full bg-white text-slate-900 border border-indigo-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold mb-3">
+                            <option value="sacyl">SACYL</option><option value="defensa">Defensa</option>
+                        </select>
+                        <label for="select-examen-oficial" class="block text-[11px] font-bold uppercase text-indigo-200 mb-1">Examen</label>
                         <select id="select-examen-oficial" class="w-full bg-white text-slate-900 border border-indigo-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold">
                             <option value="">-- Selección automática --</option>
                         </select>
@@ -222,7 +221,8 @@
                             <span class="text-xs font-extrabold bg-indigo-700 text-white px-2.5 py-0.5 rounded-lg uppercase">Bloque 1</span>
                             <h3 class="text-base font-extrabold text-indigo-950 mt-1">Parte General (Temas 1 a 9)</h3>
                         </div>
-                        <span id="icon-bloque-gen" class="text-xl font-bold text-indigo-800 transition transform rotate-180">▼</span>
+                        <span id="contador-bloque-gen" class="text-xs font-bold bg-white text-slate-800 border border-slate-200 px-3 py-1 rounded-full mr-3" aria-live="polite">0 preguntas</span>
+                          <span id="icon-bloque-gen" class="text-xl font-bold text-indigo-800 transition transform rotate-180">▼</span>
                     </button>
                     <div id="content-bloque-gen" class="p-5 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
                 </div>
@@ -233,7 +233,8 @@
                             <span class="text-xs font-extrabold bg-emerald-700 text-white px-2.5 py-0.5 rounded-lg uppercase">Bloque 2</span>
                             <h3 class="text-base font-extrabold text-emerald-950 mt-1">Parte Específica - Bloque I (Temas 1 a 15)</h3>
                         </div>
-                        <span id="icon-bloque-esp-1" class="text-xl font-bold text-emerald-800 transition">▼</span>
+                        <span id="contador-bloque-esp-1" class="text-xs font-bold bg-white text-slate-800 border border-slate-200 px-3 py-1 rounded-full mr-3" aria-live="polite">0 preguntas</span>
+                          <span id="icon-bloque-esp-1" class="text-xl font-bold text-emerald-800 transition">▼</span>
                     </button>
                     <div id="content-bloque-esp-1" class="p-5 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3.5 hidden"></div>
                 </div>
@@ -244,7 +245,8 @@
                             <span class="text-xs font-extrabold bg-amber-700 text-white px-2.5 py-0.5 rounded-lg uppercase">Bloque 3</span>
                             <h3 class="text-base font-extrabold text-amber-950 mt-1">Parte Específica - Bloque II (Temas 16 a 29)</h3>
                         </div>
-                        <span id="icon-bloque-esp-2" class="text-xl font-bold text-amber-800 transition">▼</span>
+                        <span id="contador-bloque-esp-2" class="text-xs font-bold bg-white text-slate-800 border border-slate-200 px-3 py-1 rounded-full mr-3" aria-live="polite">0 preguntas</span>
+                          <span id="icon-bloque-esp-2" class="text-xl font-bold text-amber-800 transition">▼</span>
                     </button>
                     <div id="content-bloque-esp-2" class="p-5 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3.5 hidden"></div>
                 </div>
@@ -255,7 +257,8 @@
                             <span class="text-xs font-extrabold bg-violet-700 text-white px-2.5 py-0.5 rounded-lg uppercase">Bloque 4</span>
                             <h3 class="text-base font-extrabold text-violet-950 mt-1">Parte Específica - Bloque III (Temas 30 a 45)</h3>
                         </div>
-                        <span id="icon-bloque-esp-3" class="text-xl font-bold text-violet-800 transition">▼</span>
+                        <span id="contador-bloque-esp-3" class="text-xs font-bold bg-white text-slate-800 border border-slate-200 px-3 py-1 rounded-full mr-3" aria-live="polite">0 preguntas</span>
+                          <span id="icon-bloque-esp-3" class="text-xl font-bold text-violet-800 transition">▼</span>
                     </button>
                     <div id="content-bloque-esp-3" class="p-5 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3.5 hidden"></div>
                 </div>
@@ -314,6 +317,11 @@
 
                     <div id="box-print-examen-real" class="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-3">
                         <h3 class="font-bold text-slate-900 text-sm">2. Elegir Examen</h3>
+                        <label for="select-grupo-print" class="block text-xs font-bold text-slate-700">Organismo</label>
+                        <select id="select-grupo-print" onchange="filtrarExamenesPorOrganismo('print')" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold">
+                            <option value="sacyl">SACYL</option><option value="defensa">Defensa</option>
+                        </select>
+                        <label for="select-print-examen-real" class="block text-xs font-bold text-slate-700">Examen</label>
                         <select id="select-print-examen-real" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold"></select>
                     </div>
 
@@ -1151,18 +1159,6 @@ let modalidadActual = 'libre';
         function obtenerTotalPreguntasExamenesYTemas() {
             return obtenerResumenBancoPreguntas().total;
         }
-        function actualizarDesgloseBanco() {
-            const resumen = obtenerResumenBancoPreguntas();
-            const el = document.getElementById('desglose-banco-preguntas');
-            if (!el) return;
-            el.textContent = `${resumen.asignadas} distribuidas por temas + ${resumen.noAsignadas} sin tema reconocido = ${resumen.total} en el banco`;
-            const detalle = document.getElementById('detalle-temas-no-reconocidos');
-            if (detalle) {
-                detalle.textContent = resumen.sinTema.length
-                    ? 'Pendientes de clasificación: ' + resumen.sinTema.map(x => `${x.tema}: ${x.cantidad}`).join(' · ')
-                    : 'Todas las preguntas tienen un tema reconocido.';
-            }
-        }
         function consolidarBancoUnico() {
             const raw = [
                 ...examenesRealesCargados.flatMap(e => e.preguntas || []),
@@ -1214,44 +1210,31 @@ let modalidadActual = 'libre';
             cargaInicialPromesa = ejecutarCargaInicial();
         });
 
-        function poblarSelectorExamenesOficiales() {
-            const selMenu = document.getElementById('select-examen-oficial');
-            const selPrint = document.getElementById('select-print-examen-real');
-
-            const valorPrevioMenu = selMenu ? selMenu.value : '';
-            const valorPrevioPrint = selPrint ? selPrint.value : '';
-
-            selMenu.innerHTML = '<option value="">-- Selección automática --</option>';
-            selPrint.innerHTML = '';
-
-            examenesRealesCargados.forEach(ex => {
-                const st = estadisticasExamenes[ex.id] || { veces: 0, fallosTotales: 0 };
-                const opt = document.createElement('option');
-                opt.value = ex.id;
-                opt.textContent = `${ex.nombre} (${ex.preguntas.length} pgs · ${st.veces}x)`;
-                selMenu.appendChild(opt);
-
-                const optP = document.createElement('option');
-                optP.value = ex.id;
-                optP.textContent = `${ex.nombre} (${ex.preguntas.length} preguntas)`;
-                selPrint.appendChild(optP);
-            });
-
-            if (examenesRealesCargados.length === 0) {
-                const optEmpty = document.createElement('option');
-                optEmpty.value = "";
-                optEmpty.textContent = "Sin exámenes disponibles";
-                selPrint.appendChild(optEmpty);
-            }
-
-            if (valorPrevioMenu && Array.from(selMenu.options).some(o => o.value === valorPrevioMenu)) {
-                selMenu.value = valorPrevioMenu;
-            }
-            if (valorPrevioPrint && Array.from(selPrint.options).some(o => o.value === valorPrevioPrint)) {
-                selPrint.value = valorPrevioPrint;
-            }
+        function organismoDeExamen(ex) {
+            const texto = `${ex.id || ''} ${ex.nombre || ''} ${ex.archivo || ''}`.toLowerCase();
+            return /defensa|estabilizaci[oó]n|promoci[oó]n.interna/.test(texto) ? 'defensa' : 'sacyl';
         }
-
+        function filtrarExamenesPorOrganismo(destino, conservarId = '') {
+            const menu = destino === 'menu';
+            const grupo = document.getElementById(menu ? 'select-grupo-examen' : 'select-grupo-print');
+            const selector = document.getElementById(menu ? 'select-examen-oficial' : 'select-print-examen-real');
+            if (!grupo || !selector) return;
+            const previo = conservarId || selector.value;
+            selector.replaceChildren();
+            if (menu) selector.add(new Option('-- Selección automática del organismo --', ''));
+            const disponibles = examenesRealesCargados.filter(ex => organismoDeExamen(ex) === grupo.value);
+            disponibles.forEach(ex => {
+                const st = estadisticasExamenes[ex.id] || { veces: 0 };
+                const titulo = menu ? `${ex.nombre} (${ex.preguntas.length} pgs · ${st.veces}x)` : `${ex.nombre} (${ex.preguntas.length} preguntas)`;
+                selector.add(new Option(titulo, ex.id));
+            });
+            if (!disponibles.length) selector.add(new Option('No hay exámenes cargados de este organismo', ''));
+            if (previo && disponibles.some(ex => ex.id === previo)) selector.value = previo;
+        }
+        function poblarSelectorExamenesOficiales() {
+            filtrarExamenesPorOrganismo('menu');
+            filtrarExamenesPorOrganismo('print');
+        }
         function elegirExamenAutomatico(candidatos) {
             const sinHacer = candidatos.filter(e => (estadisticasExamenes[e.id]?.veces || 0) === 0);
             if (sinHacer.length > 0) {
@@ -1279,7 +1262,8 @@ let modalidadActual = 'libre';
             if (seleccionadoId) {
                 examenElegido = examenesRealesCargados.find(e => String(e.id) === String(seleccionadoId));
             } else {
-                const candidatos = examenesRealesCargados.filter(e => e.preguntas && e.preguntas.length > 0);
+                const grupo = document.getElementById('select-grupo-examen')?.value || 'sacyl';
+                const candidatos = examenesRealesCargados.filter(e => organismoDeExamen(e) === grupo && e.preguntas && e.preguntas.length > 0);
                 if (candidatos.length === 0) {
                     return alert("No hay exámenes disponibles con preguntas.");
                 }
@@ -1443,6 +1427,16 @@ let modalidadActual = 'libre';
                     </div>
                 `;
                 contenedores[info.bloque].appendChild(card);
+            });
+            const totalesBloque = { 'bloque-gen': 0, 'bloque-esp-1': 0, 'bloque-esp-2': 0, 'bloque-esp-3': 0 };
+            Object.entries(CATALOGO_TEMAS).forEach(([temaId, info]) => {
+                if (Object.prototype.hasOwnProperty.call(totalesBloque, info.bloque)) {
+                    totalesBloque[info.bloque] += obtenerPreguntasDeTemaCombinadas(temaId).length;
+                }
+            });
+            Object.entries(totalesBloque).forEach(([bloque, total]) => {
+                const badge = document.getElementById(`contador-${bloque}`);
+                if (badge) badge.textContent = `${total} preguntas`;
             });
             const elTotal = document.getElementById('contador-total-global');
             if (elTotal) {
