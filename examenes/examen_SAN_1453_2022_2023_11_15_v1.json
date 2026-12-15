@@ -14,7 +14,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "gen_6"
+      "temaId": "gen_6",
+      "explicacion": "Respuesta oficial B. La definición del examen se refiere a eutanasia activa y directa. La Ley Orgánica 3/2021, de 24 de marzo, regula la prestación de ayuda para morir y distingue esta actuación de la limitación del esfuerzo terapéutico y de los cuidados paliativos. La respuesta oficial B se conserva. Referencia: Ley Orgánica 3/2021, preámbulo y arts. 3 a 5. https://www.boe.es/buscar/act.php?id=BOE-A-2021-4628"
     },
     {
       "numero": 2,
@@ -92,7 +93,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_22"
+      "temaId": "esp_22",
+      "explicacion": "Respuesta oficial A. Pregunta histórica basada en la Estrategia de Atención al Paciente Crónico de Castilla y León. La respuesta oficial A se mantiene para el documento citado; no se ha acreditado aquí una sustitución documental concreta que cambie la opción correcta. Referencia: Estrategia de Atención al Paciente Crónico de Castilla y León, documento citado en el examen."
     },
     {
       "numero": 8,
@@ -118,7 +120,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "gen_7"
+      "temaId": "gen_7",
+      "explicacion": "Respuesta oficial B. La pregunta se refiere expresamente al modelo EFQM 2020; las características de esa edición deben contestarse conforme a su texto histórico. La respuesta oficial B no se sustituye por una edición posterior sin cotejo del modelo actualizado. Referencia: EFQM, Modelo EFQM 2020, edición expresamente citada en el cuestionario."
     },
     {
       "numero": 10,
@@ -174,7 +177,7 @@
     },
     {
       "numero": 14,
-      "pregunta": "Realizamos un electrocardiograma a un paciente que refiere un episodio de síncope; observamos una interrupción total de la conducción o bloqueo, por lo que las aurículas y los ventrículos se despolarizan independientemente el uno del otro, las aurículas son estimuladas por el nodo sinusal si no hay otra alteración, mientras que los ventrículos son estimulados por un marcapasos subsidiario desde algún punto distal al sitio del bloqueo, señale a qué tipo de bloqueo nos referimos:",
+      "pregunta": "Realizamos un electrocardiograma a un paciente que refiere un episodio de síncope; observamos una interrupción total de la conducción o bloqueo, por lo que las aurículas y los ventrículos se despolarizan independientemente el uno del otro, las aurículas son estimuladas por el nodo sinusal si no hay otra alteración, mientras que los ventrículos son estimulados por un marca pasos subsidiario desde algún punto distal al sitio del bloqueo, señale a qué tipo de bloqueo nos referimos:",
       "opciones": [
         "Bloqueo A-V de primer grado.",
         "Bloqueo A-V de segundo grado Mobitz 1 o fenómeno de Wenckebach.",
@@ -248,7 +251,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_28"
+      "temaId": "esp_28",
+      "explicacion": "Respuesta oficial A. Referencia documental histórica: Manual de Asistencia Sanitaria en Accidentes de Múltiples Víctimas de Castilla y León (PLANCAL). La respuesta oficial A corresponde al documento citado. Debe comprobarse cualquier protocolo operativo posterior antes de aplicar estos niveles a la práctica actual. Referencia: PLANCAL, manual citado en la pregunta."
     },
     {
       "numero": 20,
@@ -295,7 +299,7 @@
       "opciones": [
         "Fractura en tallo verde.",
         "Fractura espiroidea.",
-        "Fractura conminuta.",
+        "Fractura con minuta.",
         "Fractura en rodete."
       ],
       "correcta": 3,
@@ -417,7 +421,8 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_5"
+      "temaId": "esp_5",
+      "explicacion": "Respuesta oficial D. La pregunta se refiere a la Estrategia de Salud Pública 2022 y al enfoque Una sola salud (One Health). Se conserva la respuesta oficial D y la referencia temporal del examen. Referencia: Ministerio de Sanidad, Estrategia de Salud Pública 2022."
     },
     {
       "numero": 33,
@@ -430,7 +435,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_6"
+      "temaId": "esp_6",
+      "explicacion": "Respuesta oficial B. La pregunta reproduce el calendario 2023. En 2026, Castilla y León aplica la Orden SAN/209/2026 (vigente desde 1/4/2026), que incorpora cambios en gripe infantil, VPH en varones y neumococo en mayores. Para tétanos-difteria, el calendario común CISNS 2026 mantiene la dosis de Td alrededor de los 65 años en personas con cinco dosis previas. La respuesta B continúa siendo compatible con esta recomendación. Fuentes: https://www.saludcastillayleon.es/profesionales/es/vacunaciones/nuevo-calendario-vacunaciones-inmunizaciones-toda-vida-cast y https://www.saludcastillayleon.es/profesionales/en/vacunaciones/calendario-comun-vacunacion-inmunizacion-largo-toda-vida-re"
     },
     {
       "numero": 34,
@@ -515,7 +521,7 @@
       "pregunta": "Indique la afirmación correcta respecto a las diferentes formas de afrontar la enfermedad por parte del paciente:",
       "opciones": [
         "Cuando el paciente asume el rol de mal paciente puede experimentar una activación fisiológica que dificulte su recuperación, caracterizándose por ser un paciente que pregunta poco y no se queja.",
-        "Seligman describe en su teoría de indefensión aprendida, que el sujeto puede encontrarse indefenso y no tener control alguno sobre la situación en la que se encuentra.",
+        "Setinmer describe en su teoría de indefensión aprendida, que el sujeto puede encontrarse indefenso y no tener control alguno sobre la situación en la que se encuentra.",
         "Un paciente que asume el rol del buen paciente adopta una situación pasiva que podría generar mayor dificultad para asumir los cuidados al alta.",
         "La indefensión aprendida es una condición que genera que quien la sufre se muestre reactivo ante la enfermedad, intentando controlar la situación en todo momento, mostrando una actitud de defensa ante la enfermedad."
       ],
@@ -534,7 +540,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_25"
+      "temaId": "esp_25",
+      "explicacion": "Respuesta oficial A. El Plan de Acción sobre Adicciones 2021-2024 es un documento de periodo cerrado. La respuesta oficial A debe interpretarse según ese plan; no implica que sea el plan operativo vigente en 2026. Referencia: Plan de Acción sobre Adicciones 2021-2024, Ministerio de Sanidad / Plan Nacional sobre Drogas."
     },
     {
       "numero": 42,
@@ -542,7 +549,7 @@
       "opciones": [
         "Test de Glover-Nilson.",
         "Test de Richmond.",
-        "Test de Fagerstrom.",
+        "Test de Fagerström.",
         "Test de Malt."
       ],
       "correcta": 0,
@@ -560,7 +567,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_8"
+      "temaId": "gen_8",
+      "explicacion": "Respuesta oficial C. La pregunta se refiere al Plan de Prevención de la Violencia en el ámbito familiar en Castilla y León 2019-2023. Respuesta oficial C mantenida para el plan histórico; la vigencia de un plan sucesor no se ha verificado en esta revisión. Referencia: Plan de Prevención de la Violencia en el ámbito familiar en Castilla y León 2019-2023."
     },
     {
       "numero": 44,
@@ -573,7 +581,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_8"
+      "temaId": "gen_8",
+      "explicacion": "Respuesta oficial C. La pregunta evalúa líneas estratégicas del plan 2019-2023, no necesariamente las de un instrumento posterior. Se mantiene la respuesta oficial C. Referencia: Plan de Prevención de la Violencia en el ámbito familiar en Castilla y León 2019-2023."
     },
     {
       "numero": 45,
@@ -833,7 +842,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_19"
+      "temaId": "esp_19",
+      "explicacion": "Respuesta oficial C. La respuesta oficial C se refiere a los objetivos operativos de la guía SACYL citada. No debe atribuirse automáticamente vigencia clínica a todos los objetivos de la edición histórica sin verificar la versión actual. Referencia: SACYL, Guía para la atención de niños y adolescentes con asma, edición citada en el examen."
     },
     {
       "numero": 65,
@@ -898,7 +908,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_2"
+      "temaId": "gen_2",
+      "explicacion": "Respuesta oficial C. La Ley 2/2007, de 7 de marzo, artículo 24, regula el personal estatutario sustituto y sus causas de cese; la amortización de la plaza no figura como causa específica en el precepto invocado. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2007-7033"
     },
     {
       "numero": 70,
@@ -924,7 +935,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "gen_3"
+      "temaId": "gen_3",
+      "explicacion": "Respuesta oficial A (alternativa falsa). Ley 41/2002, artículo 5.2: el paciente será informado incluso en caso de incapacidad, de forma adecuada a sus posibilidades de comprensión, informando también a su representante legal. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
     },
     {
       "numero": 72,
@@ -1041,7 +1053,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_27"
+      "temaId": "esp_27",
+      "explicacion": "Respuesta oficial B. La pregunta cita expresamente las guías ERC 2021. Se conserva la respuesta oficial B de esa edición; las recomendaciones clínicas vigentes deben consultarse en la última edición oficial del ERC antes de extrapolarlas a la práctica. Referencia: European Resuscitation Council, Guidelines 2021, sección de soporte vital avanzado."
     },
     {
       "numero": 81,
@@ -1223,7 +1236,8 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_24"
+      "temaId": "esp_24",
+      "explicacion": "Respuesta oficial D. La Estrategia de Prevención de la Conducta Suicida de Castilla y León 2021-2025 ha completado el periodo indicado en su título. Se conserva la respuesta oficial D para la estrategia citada; no se ha acreditado en esta revisión cuál es el instrumento autonómico sucesor. Referencia: Estrategia de Prevención de la Conducta Suicida en Castilla y León 2021-2025."
     },
     {
       "numero": 95,
