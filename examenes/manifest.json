@@ -37,7 +37,7 @@
   },
   {
     "id": "defensa_estabilizacion_2024_01_15",
-    "nombre": "Defensa Estabilización (2024, fecha por confirmar)",
+    "nombre": "Defensa Estabilización (2024)",
     "archivo": "examen_defensa_estabilizacion_2024_01_15.json",
     "tipo": "real"
   },
@@ -51,6 +51,12 @@
     "id": "defensa_promocion_interna_2024_03_20",
     "nombre": "Defensa Promoción interna (20/03/2024)",
     "archivo": "examen_defensa_promocion_interna_2024_03_20.json",
+    "tipo": "real"
+  },
+  {
+    "id": "jcyl_2021_10_30",
+    "nombre": "JCYL Enfermería (30/10/2021)",
+    "archivo": "examen_jcyl_2021_10_30.json",
     "tipo": "real"
   }
 ]
