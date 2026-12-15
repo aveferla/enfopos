@@ -14,7 +14,8 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "gen_3"
+      "temaId": "gen_3",
+      "explicacion": "Respuesta oficial D. La Ley 41/2002, arts. 2, 8 y 9, exige consentimiento con excepciones tasadas, entre ellas riesgo para la salud pública por razones sanitarias establecidas por ley. La opción D oficial continúa siendo la que mejor responde al supuesto. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
     },
     {
       "numero": 2,
@@ -40,7 +41,8 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_7"
+      "temaId": "esp_7",
+      "explicacion": "Respuesta oficial D. El Proyecto Neumonía Zero fue actualizado en 2021-2022. La higiene oral con clorhexidina 0,12-0,2 % figura en el decálogo actualizado, pero debe aplicarse según el protocolo vigente de la UCI y su evaluación de riesgos. Respuesta oficial D conservada. Fuente: https://seguridaddelpaciente.sanidad.gob.es/en/proyectos/financiacionEstudios/colaboracionSSCC/semicyuc/docs/PROTOCOLO_NZ_V4_2.pdf"
     },
     {
       "numero": 4,
@@ -79,7 +81,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_7"
+      "temaId": "esp_7",
+      "explicacion": "Respuesta oficial B. El Proyecto Bacteriemia Zero y la prevención de infecciones asociadas a catéter recomiendan seleccionar el lugar de inserción ponderando riesgo infeccioso y complicaciones mecánicas; la preferencia subclavia del examen no equivale a indicación universal. Respuesta oficial B conservada. Fuente: https://seguridaddelpaciente.sanidad.gob.es/practicasSeguras/seguridadPacienteCritico/home.htm"
     },
     {
       "numero": 7,
@@ -222,7 +225,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_5"
+      "temaId": "esp_5",
+      "explicacion": "Respuesta oficial A. La clasificación de enfermedades de declaración obligatoria y la periodicidad de notificación dependen de la normativa y los protocolos de vigilancia vigentes. La respuesta A es histórica: no se ha acreditado aquí la vigencia actual del mismo circuito de notificación para hepatitis C. Fuente: Red Nacional de Vigilancia Epidemiológica; protocolos de vigilancia de Castilla y León. Revisión específica pendiente."
     },
     {
       "numero": 18,
@@ -235,7 +239,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_2"
+      "temaId": "gen_2",
+      "explicacion": "Respuesta oficial C. Ley 2/2007, art. 51: la suspensión de funciones no extingue por sí misma la condición de personal estatutario fijo; sí la separación del servicio por sanción firme. La opción C sigue siendo la falsa y se conserva como respuesta oficial. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2007-7033"
     },
     {
       "numero": 19,
@@ -261,7 +266,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_37"
+      "temaId": "esp_37",
+      "explicacion": "Respuesta oficial A. La oferta de prueba de VIH durante el embarazo sigue siendo una medida de prevención de la transmisión vertical. Se mantiene la opción A oficial; las ventanas diagnósticas dependen de la técnica utilizada y no debe aplicarse un plazo universal de seis meses. Fuente: Ministerio de Sanidad, recomendaciones de diagnóstico precoz de VIH y cribado prenatal; documento específico no cotejado."
     },
     {
       "numero": 21,
@@ -352,7 +358,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_13"
+      "temaId": "esp_13",
+      "explicacion": "Respuesta oficial B. La guía histórica de nutrición enteral domiciliaria del SNS identifica contraindicaciones ligadas a intestino no funcionante, obstrucción o intolerancia grave. La indicación actual exige valoración individual; se conserva la opción B de la plantilla. Fuente: Guía de Nutrición Enteral Domiciliaria del Sistema Nacional de Salud, edición citada en el examen."
     },
     {
       "numero": 28,
@@ -378,7 +385,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "gen_5"
+      "temaId": "gen_5",
+      "explicacion": "Respuesta oficial A. El PEA GRS SST 02 es un procedimiento específico de prevención de riesgos laborales para embarazo y lactancia. La respuesta A se mantiene como dato del documento citado; no se ha confirmado si existe una revisión posterior que modifique la tabla de agentes. Fuente: PEA GRS SST 02, Gerencia Regional de Salud de Castilla y León; versión vigente pendiente de cotejo."
     },
     {
       "numero": 30,
@@ -521,7 +529,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_6"
+      "temaId": "gen_6",
+      "explicacion": "Respuesta oficial C. CAMBIO NORMATIVO CONFIRMADO. El Decreto 23/2024, de 21 de noviembre, regula actualmente la formalización y el Registro de Instrucciones Previas en Castilla y León y deroga parcialmente el Decreto 30/2007. La opción C oficial (inclusión de objetivos vitales y valores) sigue siendo compatible; para la tramitación actual debe utilizarse el Decreto 23/2024. Fuente: https://www.saludcastillayleon.es/es/instrucciones-previas/informacion-instrucciones-previas.ficheros/2883185-Decreto%2023_2024%2Cde%2021%20de%20noviembre%20IIPP.pdf"
     },
     {
       "numero": 41,
@@ -638,7 +647,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_22"
+      "temaId": "esp_22",
+      "explicacion": "Respuesta oficial C. Ley 39/2006, art. 2: la dependencia se define como estado de carácter PERMANENTE, no temporal. La opción C oficial sigue siendo la incorrecta. El baremo se regula en el Real Decreto 174/2011. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990"
     },
     {
       "numero": 50,
@@ -703,7 +713,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_6"
+      "temaId": "esp_6",
+      "explicacion": "Respuesta oficial C. CAMBIO DE CALENDARIO CONFIRMADO. La pregunta se refiere expresamente a 2023 y su respuesta oficial es C. Desde el 1 de abril de 2026 la Orden SAN/209/2026 establece VNC21 a los 65 años para personas no vacunadas previamente con conjugadas y rescate oportunista en mayores de 65, priorizando cohortes desde 1951; en población infantil se utiliza VNC20. Ninguna opción describe literalmente el calendario actual: no sustituir C por otra letra. Fuente: https://www.saludcastillayleon.es/profesionales/es/vacunaciones/nuevo-calendario-vacunaciones-inmunizaciones-toda-vida-cast"
     },
     {
       "numero": 55,
@@ -716,7 +727,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_6"
+      "temaId": "esp_6",
+      "explicacion": "Respuesta oficial B. El calendario de Castilla y León 2026 incluye vacunación sistemática frente a rotavirus, con pauta de dos o tres dosis según vacuna. En lactantes expuestos intraútero a tratamientos biológicos inmunosupresores se deben consultar las fichas técnicas y recomendaciones específicas antes de administrar vacunas vivas. Se conserva la respuesta B oficial de 2023; la indicación actual es individualizada. Fuente: https://www.saludcastillayleon.es/profesionales/es/vacunaciones/calendario-vacunaciones-inmunizaciones-toda-vida-cas-17a609.ficheros/3261828-calendario%20vacunal%20%28Portal%29%202026.pdf"
     },
     {
       "numero": 56,
@@ -781,7 +793,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_19"
+      "temaId": "esp_19",
+      "explicacion": "Respuesta oficial C. REFERENCIA TEMPORAL. El enunciado afirma que la Cartera de Servicios de Atención Primaria 2019 era vigente al celebrarse el examen. La opción C (2 controles) es la respuesta histórica oficial. No se ha acreditado que esta frecuencia sea la vigente en 2026; consultar la cartera operativa actual de SACYL antes de utilizar el dato. Fuente: Cartera de Servicios de Atención Primaria de SACYL 2019, edición citada en la pregunta."
     },
     {
       "numero": 61,
@@ -794,7 +807,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_19"
+      "temaId": "esp_19",
+      "explicacion": "Respuesta oficial C. El supuesto describe negligencia por omisión de necesidades básicas de la persona menor. La respuesta C se mantiene. La actuación asistencial debe seguir los protocolos de detección, notificación y protección del menor aplicables en Castilla y León. Fuente: Protocolo sanitario de actuación ante sospecha de maltrato intrafamiliar en infancia y adolescencia, GRS Castilla y León; revisión documental posterior no acreditada."
     },
     {
       "numero": 62,
@@ -846,7 +860,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_36"
+      "temaId": "esp_36",
+      "explicacion": "Respuesta oficial C. La quemadura química ocular requiere irrigación inmediata abundante y valoración oftalmológica urgente, no derivación programada. Se conserva la respuesta oficial C. La indicación de corticoides u oclusión no debe extrapolarse sin valoración especializada. Fuente: Guía de urgencias oftalmológicas en Atención Primaria de SACYL, edición citada."
     },
     {
       "numero": 66,
@@ -872,7 +887,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_1"
+      "temaId": "gen_1",
+      "explicacion": "Respuesta oficial C. Ley 8/2010, arts. 15 y 22: la atención continuada puede superar el ámbito de una Zona Básica de Salud por criterios funcionales y asistenciales. La opción C oficial continúa siendo falsa. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848"
     },
     {
       "numero": 68,
@@ -898,7 +914,8 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_5"
+      "temaId": "esp_5",
+      "explicacion": "Respuesta oficial A. DATOS HISTÓRICOS. La pregunta cita el SIAP 2021. La distribución demográfica cambia cada año; la respuesta A de la plantilla se conserva, pero no debe presentarse como una cifra poblacional actual. Fuente: Sistema de Información de Atención Primaria (SIAP) 2021, Ministerio de Sanidad."
     },
     {
       "numero": 70,
@@ -924,7 +941,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "gen_1"
+      "temaId": "gen_1",
+      "explicacion": "Respuesta oficial B. Ley 16/2003, art. 8: la cartera común se articula en básica asistencial, suplementaria y accesorios; no existe una modalidad denominada cartera común especializada. Se conserva B como respuesta oficial y actual. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
     },
     {
       "numero": 72,
@@ -1041,7 +1059,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_28"
+      "temaId": "esp_28",
+      "explicacion": "Respuesta oficial B. ALERTA DE CONTENIDO. La respuesta oficial del JSON es B (prioridad 2, amarilla). En múltiples sistemas de triaje, un paciente inconsciente o en coma puede clasificarse como prioridad inmediata roja, dependiendo de respiración y perfusión. Sin el algoritmo exacto del manual SACYL citado no es seguro sustituir la letra; mantener B como histórica y comprobar el protocolo original antes de utilizar esta respuesta en práctica clínica. Fuente: Manual de Asistencia Sanitaria en Accidentes de Múltiples Víctimas de SACYL, edición citada. Algoritmo concreto no verificado."
     },
     {
       "numero": 81,
@@ -1080,7 +1099,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_44"
+      "temaId": "esp_44",
+      "explicacion": "Respuesta oficial C. La prohibición absoluta de anestésicos locales con vasoconstrictor en dedos, nariz y orejas ha sido matizada por evidencia clínica moderna, especialmente con perfusión adecuada; requiere valoración individual. La respuesta C oficial se conserva. No utilizar como regla universal las contraindicaciones tradicionales sin considerar la ficha técnica. Fuente: Literatura de anestesia local y fichas técnicas AEMPS; referencia clínica concreta no contrastada."
     },
     {
       "numero": 84,
@@ -1132,7 +1152,8 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "gen_5"
+      "temaId": "gen_5",
+      "explicacion": "Respuesta oficial D. La pregunta depende del procedimiento interno PEA GRS SST 11 de agresiones externas. La respuesta D se conserva como respuesta oficial, pero no se ha confirmado si el destinatario de la denuncia ha cambiado en una versión posterior del procedimiento. Fuente: PEA GRS SST 11, Gerencia Regional de Salud; versión actual pendiente de cotejo."
     },
     {
       "numero": 88,
@@ -1184,7 +1205,8 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_5"
+      "temaId": "gen_5",
+      "explicacion": "Respuesta oficial C. Ley 2/2007, art. 87: los instrumentos esenciales para gestionar la prevención son la evaluación de riesgos y la planificación preventiva. La opción C sigue siendo falsa; la respuesta oficial se conserva. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2007-7033"
     },
     {
       "numero": 92,
@@ -1197,7 +1219,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "gen_3"
+      "temaId": "gen_3",
+      "explicacion": "Respuesta oficial B. Ley 41/2002, art. 17.1: la documentación clínica debe conservarse en condiciones de seguridad, aunque NO necesariamente en soporte original, durante al menos cinco años desde el alta de cada proceso. La opción B sigue siendo falsa y se conserva. Fuente: https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
     },
     {
       "numero": 93,
@@ -1210,7 +1233,8 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_6"
+      "temaId": "esp_6",
+      "explicacion": "Respuesta oficial B. El calendario común de vacunación 2026 en grupos de riesgo incluye Hib para asplenia, déficits del complemento o tratamiento con inhibidores del complemento, independientemente de dosis previas según condiciones. Se conserva B como respuesta oficial y compatible con el criterio actual; consultar el documento por edad y condición. Fuente: https://www.saludcastillayleon.es/profesionales/es/vacunaciones/calendario-comun-vacunacion-inmunizacion-largo-toda-vida-re"
     },
     {
       "numero": 94,
@@ -1288,8 +1312,10 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_27"
+      "temaId": "esp_27",
+      "explicacion": "Respuesta oficial B. ACTUALIZACIÓN CONFIRMADA. El examen pregunta por la cadena pediátrica extrahospitalaria de la AHA 2020, cuya primera fase era prevención (B). Las guías AHA/AAP 2025 introducen una cadena de supervivencia universal para adultos y pediatría, dentro y fuera del hospital, que enfatiza prevención y preparación. La respuesta B queda como histórica, pero la estructura de la cadena de 2020 no debe enseñarse como esquema vigente sin la revisión 2025. Fuente: https://professional.heart.org/en/science-news/2025-aha-guidelines-for-cpr-and-ecc/top-things-to-know"
     }
   ],
   "version": 2
 }
+
