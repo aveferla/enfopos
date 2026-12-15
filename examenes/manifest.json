@@ -37,7 +37,7 @@
   },
   {
     "id": "defensa_estabilizacion_2024_01_15",
-    "nombre": "Defensa Estabilización (2024)",
+    "nombre": "Defensa Estabilización (2024, fecha por confirmar)",
     "archivo": "examen_defensa_estabilizacion_2024_01_15.json",
     "tipo": "real"
   },
@@ -58,6 +58,13 @@
     "nombre": "JCYL Enfermería (30/10/2021)",
     "archivo": "examen_jcyl_2021_10_30.json",
     "tipo": "real"
+  },
+  {
+    "id": "sacyl_enfermeria_2019",
+    "nombre": "SACYL Enfermería (2019)",
+    "archivo": "examen_sacyl_enfermeria_2019.json",
+    "tipo": "real"
   }
 ]
+
 
