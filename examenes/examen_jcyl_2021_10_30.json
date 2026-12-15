@@ -1,0 +1,1892 @@
+[
+  {
+    "numero": 1,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Según la Constitución Española, el sistema tributario se inspira en:",
+    "opciones": [
+      "En el principio confiscatorio",
+      "En los principios de eficacia y eficiencia",
+      "En los principios de igualdad y progresividad",
+      "En los principios de economía y asignación equitativa de los recursos públicos"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 2,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "El Tribunal de Cuentas depende directamente:",
+    "opciones": [
+      "Del Congreso de los Diputados",
+      "Del Gobierno",
+      "De las Cortes Generales",
+      "Del Consejo General del Poder Judicial"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 3,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuándo es posible la federación de Comunidades Autónomas?:",
+    "opciones": [
+      "Cuando lo acuerden las Comunidades Autónomas que se quieran federar",
+      "Cuando lo acuerde el Gobierno",
+      "Nunca, no se admite la federación de Comunidades Autónomas",
+      "Cuando la acuerden las Cortes Generales, como representante de la voluntad popular"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 4,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Según el Estatuto de Autonomía de Castilla y León, no se considera símbolo de identidad de dicha Comunidad:",
+    "opciones": [
+      "El blasón",
+      "El pendón",
+      "La fiesta oficial de la Comunidad",
+      "La bandera"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 5,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "La Junta de Castilla y León podrá dictar disposiciones legislativas provisionales que tomarán la forma de Decretos-leyes:",
+    "opciones": [
+      "En caso de utilidad pública",
+      "En caso de interés social",
+      "En caso de extraordinaria y urgente necesidad",
+      "Siempre que lo considere oportuno el Presidente de la Junta de Castilla y León"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 6,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "El nombramiento de los Consejeros de la Junta de Castilla y León, se comunicará a:",
+    "opciones": [
+      "El Presidente de la Junta de Castilla y León",
+      "El Procurador del Común",
+      "La Junta de Castilla y León",
+      "Las Cortes de Castilla y León"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 7,
+    "temaId": "gen_2",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Indique cuál de estas funciones no corresponde al Consejo de la Función Pública de Castilla y León:",
+    "opciones": [
+      "Informar los anteproyectos de ley y los proyectos de disposiciones generales o acuerdos en materia de personal",
+      "Informar las decisiones en materia de personal que le sean consultadas por la Junta de Castilla y León o por el consejero competente en materia de función pública",
+      "Informar los planes de empleo antes de su aprobación por la Junta de Castilla y León",
+      "Informar y someter a la aprobación de la Junta las relaciones de puestos de trabajo, análisis, clasificación y valoración de los mismos, así como la determinación de los requisitos necesarios para ocuparlos"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 8,
+    "temaId": "gen_2",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuál de las siguientes no es un complemento salarial del personal laboral de la Administración General de la Comunidad de Castilla y León y Organismos Autónomos dependientes de ésta?",
+    "opciones": [
+      "Nocturnidad",
+      "Turnicidad",
+      "De disponibilidad",
+      "Dietas"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 9,
+    "temaId": "gen_5",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale la respuesta falsa en relación a la Ley 31/1995 de Prevención de Riesgos Laborales.",
+    "opciones": [
+      "La Ley 31/1995 de Prevención de Riesgos Laborales establece en su artículo 18 que el empresario deberá consultar a los trabajadores, y permitir su participación, en el marco de todas las cuestiones que afecten a la seguridad y a la salud en el trabajo",
+      "Cuando los trabajadores estén o puedan estar expuestos a un riesgo grave e inminente con ocasión de su trabajo, el empresario estará obligado a adoptar las medidas y dar las instrucciones necesarias para que, en caso de peligro grave, inminente e inevitable, los trabajadores puedan interrumpir su actividad y, si fuera necesario, abandonar de inmediato el lugar de trabajo",
+      "El Comité de Seguridad y Salud es el órgano paritario y colegiado de participación destinado a la consulta del Área de Salud en materia de prevención de riesgos laborales. Está constituido por los Delegados de Prevención y, en igual número, representantes de las gerencias",
+      "Dentro de las funciones en Prevención de Riesgos laborales de nivel superior existen las siguientes especialidades y disciplinas preventivas: Seguridad en el Trabajo, Medicina Preventiva y Salud Pública, Higiene Industrial y Ergonomía/Psicología Aplicada, para cuyo desempeño se requiere titulación universitaria oficial"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 10,
+    "temaId": "gen_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Qué Ley regula la violencia de género en Castilla y León?",
+    "opciones": [
+      "Ley 13/2010, de 9 de diciembre",
+      "Ley 23/2013, de 9 de diciembre",
+      "Ley 15/2011, de 9 de diciembre",
+      "Ley 16/2012, de 9 de diciembre"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 11,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Quién puede designar a un trabajador para el desempeño de funciones de «Coordinador de Enfermeros/as y Auxiliares de Enfermería» de entre el personal que ostente la categoría de enfermero/a en los centros de la Gerencia de Servicios Sociales de Castilla y León?",
+    "opciones": [
+      "La Dirección de Empresa",
+      "El Responsable de Área Asistencial Residencial",
+      "El Jefe de Personal de la Gerencia Territorial de Servicios Sociales",
+      "El Coordinador de Área Residencial"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 12,
+    "temaId": "esp_40",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Qué actividad no es propia del personal de enfermería dentro de los centros de la Gerencia de Servicios Sociales de Castilla y León?",
+    "opciones": [
+      "Procurar que se proporcione a los pacientes un ambiente confortable, ordenado, limpio y seguro",
+      "Preparar la habitación y cama para la recepción del paciente y su estancia",
+      "Vigilar la distribución de los regímenes alimenticios",
+      "Anotar cuidadosamente todo lo relacionado con la dieta y alimentación de los enfermos"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 13,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuál es el órgano de participación de la Gerencia Regional de Salud de Castilla y León?",
+    "opciones": [
+      "La Comisión Permanente del Consejo Castellano Leonés de Salud",
+      "El Consejo Regional de Salud",
+      "Los Consejos de Salud de Área",
+      "Los Consejos de Salud de Zona"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 14,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Es un órgano periférico de la Gerencia Regional de Salud de Castilla y León:",
+    "opciones": [
+      "Dirección General de Asistencia Sanitaria",
+      "El Director Gerente",
+      "La Gerencia de Emergencias Sanitarias",
+      "La Comisión Permanente del Consejo Castellano Leonés de Salud"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 15,
+    "temaId": "gen_3",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": true,
+    "noPuntuable": false,
+    "enunciado": "¿A través de qué documento, según la Ley 41/2020,de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, una persona mayor de edad, capaz y libre, puede manifestar anticipadamente su voluntad, con objeto de que ésta se cumpla en el momento en que llegue a situaciones en cuyas circunstancias no sea capaz de expresarlos personalmente, sobre los cuidados y el tratamiento de su salud o, una vez llegado el fallecimiento, sobre el destino de su cuerpo o de los órganos del mismo?",
+    "opciones": [
+      "Testamento vital",
+      "Instrucciones previas",
+      "Últimas voluntades",
+      "Consentimiento vital"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "ANULADA en la plantilla definitiva oficial. El documento de respuestas no indica el motivo concreto de la anulación; no se atribuye una causa sin resolución justificativa."
+  },
+  {
+    "numero": 16,
+    "temaId": "gen_3",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En relación a la conservación de la historia clínica, indique qué documento deberá conservarse de forma indefinida según indica el Decreto 101/2005, de 22 de diciembre, por el que se regula la historia clínica en Castilla y León:",
+    "opciones": [
+      "El informe de urgencia",
+      "El consentimiento informado",
+      "Las hojas de órdenes médicas",
+      "La solicitud y autorización de ingreso"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 17,
+    "temaId": "esp_5",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale la respuesta falsa:",
+    "opciones": [
+      "Los casos declarados de infección gonocócica y de sífilis en España han presentado una tendencia descendente hasta el inicio del siglo XXI y, a partir de entonces, se observa un continuado ascenso hasta 2017",
+      "La mayor parte de las defunciones en España, al igual que en los países de su entorno socioeconómico, se producen como consecuencia de enfermedades no trasmisibles",
+      "El cáncer de pulmón es el segundo tumor maligno más frecuente en la mayoría de países occidentales, después del cáncer de próstata en el varón y del cáncer de cérvix en la mujer",
+      "El índice de masa corporal (IMC) es, a pesar de sus limitaciones para diferenciar unos componentes corporales de otros, un método para estimar el porcentaje de población obesa"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 18,
+    "temaId": "esp_6",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "De las siguientes vacunas señale cuál no estaría incluida en el calendario vacunal infantil en España, según el acuerdo del Consejo Interterritorial del Sistema Nacional de Salud:",
+    "opciones": [
+      "Sarampión, rubéola, parotiditis",
+      "Varicela",
+      "Difteria y tétanos",
+      "Hepatitis C"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 19,
+    "temaId": "esp_21",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "No es una modificación biológica en el anciano:",
+    "opciones": [
+      "El aumento de tejido adiposo",
+      "El aumento de la función respiratoria",
+      "La disminución de la respuesta inmune",
+      "La disminución de las proteínas plasmáticas"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 20,
+    "temaId": "esp_21",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Todos son efectos beneficiosos del ejercicio en el anciano menos uno, señálelo:",
+    "opciones": [
+      "Disminuye la oxidación de los ácidos grasos",
+      "Disminuye la presión arterial",
+      "Disminuye el riesgo de caídas",
+      "Mejora la flexibilidad articular"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 21,
+    "temaId": "gen_5",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "La vigilancia de la salud de los trabajadores en relación con los riesgos por exposición a agentes biológicos debe estar garantizada por el empresario. Dicha vigilancia deberá ofrecerse a los trabajadores en las siguientes ocasiones, salvo en una, señálela:",
+    "opciones": [
+      "Antes de la exposición",
+      "A intervalos regulares, con la periodicidad que los conocimientos médicos aconsejen, considerando el agente biológico, el tipo de exposición y la existencia de pruebas eficaces de detección precoz",
+      "Cuando sea necesario por haberse detectado en algún trabajador, con exposición similar, una infección o enfermedad que pueda deberse a la exposición a agentes biológicos",
+      "Cuando lo estime el empresario, salvo que existan vacunas eficaces"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 22,
+    "temaId": "gen_5",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En caso de accidente biológico con material punzante y/o cortante en la atención a un paciente, ¿cuál de las siguientes actuaciones es falsa?",
+    "opciones": [
+      "Acudir tras el accidente a la mutua, con el volante de solicitud de asistencia correspondiente, para recibir la atención sanitaria precisa y efectuar el control y seguimiento del proceso",
+      "Administrar una dosis de vacuna de Hepatitis B a la persona accidentada inmunocompetente cuando presenta títulos de anticuerpos Anti-HBs superior a 100 UI/mL",
+      "Si puede identificarse a la persona (procedencia de la contaminación), se informará a la mutua de cuál es su situación como fuente de infección respecto al virus de la hepatitis B y C, y el virus VIH, si se dispone de esta información",
+      "Actuar según el tipo de exposición (percutánea, salpicaduras a mucosas,…) como corresponda (limpieza y desinfección de la herida, enjuagues, lavados, etc.)"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 23,
+    "temaId": "esp_40",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En la entrevista clínica, señale la respuesta incorrecta:",
+    "opciones": [
+      "Debemos tener la capacidad personal para escuchar con objetividad y responder adecuadamente",
+      "No debemos dejarnos influir por nuestros valores personales",
+      "No debemos presuponer lo que el paciente siente sino descubrir su significado",
+      "No debemos tener en cuenta la comunicación no verbal"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 24,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "La persona, familiar o no, que proporciona la mayor parte de los cuidados y apoyo diario a quien padece algún grado de discapacidad o dependencia y requiere ayuda para el desarrollo de las actividades de la vida diaria, sin formar parte de alguno de los sistemas formales de cuidados o percibir remuneración económica por ello, define al:",
+    "opciones": [
+      "Cuidador profesional",
+      "Atención enfermera",
+      "Cuidador formal",
+      "Cuidador informal"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 25,
+    "temaId": "esp_33",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Indique la afirmación correcta respecto a la escala EAT-10:",
+    "opciones": [
+      "La puntuación máxima total es de 50 puntos",
+      "Es un cuestionario de 10 preguntas",
+      "Incluye una fórmula para el cálculo de la puntuación final",
+      "Contiene subescalas"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 26,
+    "temaId": "esp_33",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "La pelagra está causada principalmente por una deficiencia de la vitamina:",
+    "opciones": [
+      "Tiamina",
+      "Niacina",
+      "Riboflavina",
+      "Ácido Pantoténico"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 27,
+    "temaId": "esp_33",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Indique cuál no es una complicación metabólica de la nutrición enteral:",
+    "opciones": [
+      "Hiperglucemia",
+      "Hipoglucemia",
+      "Estreñimiento",
+      "Deshidratación"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 28,
+    "temaId": "esp_33",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Para que los tratamientos con productos dietéticos sean financiados por el Sistema Nacional de Salud se precisa el cumplimiento de los requisitos siguientes excepto uno, indíquelo:",
+    "opciones": [
+      "Las necesidades nutricionales del paciente no pueden ser cubiertas con alimentos de consumo ordinario",
+      "La administración de estos productos permite lograr una mejora en la calidad de vida del paciente o una posible recuperación de una patología clínica",
+      "La indicación se debe basar en criterios sanitarios y sociales",
+      "El tratamiento se ha de valorar periódicamente con el fin de asegurar su seguridad y eficacia"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 29,
+    "temaId": "esp_11",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": true,
+    "noPuntuable": false,
+    "enunciado": "Señale cuál de los siguientes no es un factor de riesgo coronario:",
+    "opciones": [
+      "Hipertrofia auricular izquierda",
+      "Alteraciones electrocardiográficas inespecíficas",
+      "Obesidad",
+      "Tabaquismo"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "ANULADA en la plantilla definitiva oficial. El documento de respuestas no indica el motivo concreto de la anulación; no se atribuye una causa sin resolución justificativa."
+  },
+  {
+    "numero": 30,
+    "temaId": "esp_20",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Qué fármacos antihipertensivos se suelen emplear en el embarazo?",
+    "opciones": [
+      "Diuréticos",
+      "IECAS",
+      "Nitroprusiato",
+      "Hidralazina"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 31,
+    "temaId": "esp_12",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Son manifestaciones extrapulmonares de padecer EPOC las siguientes, excepto:",
+    "opciones": [
+      "Desnutrición",
+      "Ansiedad, depresión",
+      "Miopatías",
+      "Expectoración"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 32,
+    "temaId": "esp_12",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Son contraindicaciones del drenaje postural para eliminar secreciones, todas, excepto:",
+    "opciones": [
+      "Distress respiratorio",
+      "Edema agudo de pulmón",
+      "Cardiopatías graves",
+      "Hipersecreción bronquial"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 33,
+    "temaId": "esp_16",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Según la escala de Glasgow, un señor que abre los ojos a estímulos dolorosos, hace sonidos incomprensibles y presenta decorticación, ¿qué puntuación obtendría en esta escala?",
+    "opciones": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 34,
+    "temaId": "esp_11",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": true,
+    "noPuntuable": false,
+    "enunciado": "De los siguientes factores de riesgo de la ateroesclerosis, ¿cuál es el de mayor importancia?",
+    "opciones": [
+      "Hipertensión",
+      "Diabetes mellitus",
+      "Hipercolesterolemia",
+      "Tabaquismo"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "ANULADA en la plantilla definitiva oficial. El documento de respuestas no indica el motivo concreto de la anulación; no se atribuye una causa sin resolución justificativa."
+  },
+  {
+    "numero": 35,
+    "temaId": "esp_14",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Respecto al bocio nodular, indique la afirmación correcta:",
+    "opciones": [
+      "Aunque el nódulo sea de pequeño tamaño habitualmente produce molestias al tragar, opresión en el cuello y afonía",
+      "Los nódulos suelen ser elásticos a la palpación",
+      "En el bocio nodular no tóxico predominan los trastornos de la función tiroidea",
+      "Los nódulos o el bocio pueden aparecer si se produce una disminución de la hormona TSH"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 36,
+    "temaId": "esp_14",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale los signos de la clínica de la cetoacidosis diabética que no tienen en común con los del estado hiperosmolar no cetósico:",
+    "opciones": [
+      "Somnolencia, coma",
+      "Hiperventilación",
+      "Fatiga",
+      "Poliuria"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 37,
+    "temaId": "esp_43",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En relación a los vendajes, elija la opción correcta:",
+    "opciones": [
+      "La inmovilización de una articulación se realiza para favorecer el retorno venoso",
+      "El síndrome compartimental no es una complicación grave producida por un vendaje",
+      "El vendaje funcional cuyo objetivo es preventivo se aplica habitualmente en posición neutra",
+      "El vendaje funcional cuyo objetivo es terapéutico se realiza habitualmente en posición neutra"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 38,
+    "temaId": "esp_17",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Con respecto a la artrosis, señale lo que no es correcto:",
+    "opciones": [
+      "La artrosis primaria es la más habitual",
+      "Un traumatismo previo no es una causa que produzca la enfermedad",
+      "Las personas diabéticas son particularmente susceptibles de padecer artrosis",
+      "No hay pruebas específicas de laboratorio para la artrosis"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 39,
+    "temaId": "esp_15",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Indicaciones de la diálisis ante un fracaso renal agudo, señale la que no es correcta:",
+    "opciones": [
+      "Cuando existe sobrecarga de volumen e insuficiencia cardiaca congestiva o hipertensión arterial grave refractaria al tratamiento",
+      "Cuando la creatinina plasmática es > de 4mg/dl",
+      "En pericarditis urémica",
+      "En uremia sintomática (complicaciones hemorrágicas, alteraciones neurológicas o hemorragia digestiva)"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 40,
+    "temaId": "esp_15",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Respecto a la prostatitis, indique lo que no es correcto:",
+    "opciones": [
+      "En todos los tipos de prostatitis sintomática, la mayoría de los síntomas son causados por espasmos musculares en la vejiga y la pelvis",
+      "El dolor se localiza en el perineo, la parte inferior de la espalda y, a menudo, también en los genitales",
+      "En la prostatitis bacteriana aguda, los síntomas son más leves",
+      "Si en la analítica no se revela infección, la prostatitis suele ser difícil de curar"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 41,
+    "temaId": "esp_13",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "La Clasificación de Montreal de la Enfermedad de Crohn, define el patrón de la enfermedad según:",
+    "opciones": [
+      "La edad de comienzo, localización y comportamiento",
+      "El tratamiento de mantenimiento y su duración",
+      "El número de brotes leves o moderados",
+      "Las terapias de rescate"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 42,
+    "temaId": "esp_13",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Respecto a las medidas higiénico-dietéticas en relación con el reflujo gastroesofágico, señale la respuesta incorrecta:",
+    "opciones": [
+      "Evitar dormir hasta 2-4 horas después de las comidas",
+      "Elevar el cabecero de la cama a 15º",
+      "Realizar comidas poco copiosas y bajas en grasa",
+      "Evitar tabaco, teína y cafeína"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 43,
+    "temaId": "esp_31",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale la afirmación correcta:",
+    "opciones": [
+      "En relación al síndrome hemorrágico, la persona que lo padece tiene la potencialidad de sangrar más que otra persona en situación clínica comparable",
+      "La fisiología de la hemostasia primaria se da en el siguiente orden: 1º formación del tapón hemostásico y 2º vasoconstricción local",
+      "Las coagulopatías por déficit de factores de coagulación producen una hemorragia tardía que se manifiesta en piel y mucosas",
+      "La hemorragia producida por trastornos plaquetarios no afecta a músculos ni articulaciones"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 44,
+    "temaId": "esp_31",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Respecto a la sobrecarga circulatoria asociada a una transfusión sanguínea, es cierto que:",
+    "opciones": [
+      "Se produce porque la carga osmótica de los hemoderivados, arrastra volumen hacia el espacio intravascular",
+      "Si al realizar una transfusión, se observaran signos de insuficiencia cardiaca, no sería necesario detener la transfusión, sino que sería suficiente la administración de diuréticos",
+      "No son susceptibles de padecer sobrecarga circulatoria los pacientes con insuficiencia cardiaca o renal",
+      "La sobrecarga circulatoria asociada a la transfusión no pasa nunca inadvertida"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 45,
+    "temaId": "esp_37",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Tras la infección por virus de la hepatitis B, el primer marcador viral detectable en el suero es:",
+    "opciones": [
+      "HBcAg",
+      "HBsAg",
+      "HBeAg",
+      "HBmAg"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 46,
+    "temaId": "esp_16",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Dónde se produce el líquido cefalorraquídeo?",
+    "opciones": [
+      "Hipotálamo",
+      "Plexo coroideo",
+      "Tálamo",
+      "Área preóptica del hipotálamo"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 47,
+    "temaId": "esp_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Una de las siguientes afirmaciones contiene un signo que no es típico de la intoxicación o sobredosis por etanol, señálela:",
+    "opciones": [
+      "Convulsiones",
+      "Piel azulada o pálida",
+      "Disminución de la temperatura corporal",
+      "Aumento de la frecuencia respiratoria"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 48,
+    "temaId": "esp_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuál de las siguientes afirmaciones en la intoxicación por consumo de setas con toxinas es la falsa?",
+    "opciones": [
+      "El síndrome ciclopeptídico es una intoxicación grave",
+      "En las intoxicaciones de latencia breve la forma de presentación más frecuente es la gastroenteritis",
+      "Las intoxicaciones de latencia breve suelen tener una evolución espontánea hacia la curación en el curso de uno o dos días",
+      "El síndrome muscarínico o colinérgico aparece habitualmente pasadas las 24 horas tras la ingesta"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 49,
+    "temaId": "esp_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Sobre el Midazolam en perfusión continúa, señale la afirmación falsa:",
+    "opciones": [
+      "Se recomienda monitorizar la función respiratoria",
+      "Es compatible con el bicarbonato sódico intravenoso",
+      "Se recomienda monitorizar la función cardiaca",
+      "Su utilización en una sedación prolongada puede producir tolerancia"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 50,
+    "temaId": "esp_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuál de los posibles efectos adversos enumerados a continuación no corresponde a la fenitoína?",
+    "opciones": [
+      "Problemas de alopecia en la mujer",
+      "Deficiencia de ácido fólico",
+      "Inflamación de los ganglios linfáticos",
+      "Hipertrofia dental de las encías"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 51,
+    "temaId": "esp_27",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En la reanimación cardiopulmonar, ¿cuál sería la vía alternativa para la administración de fármacos, si no es posible establecer una vía intravenosa periférica?",
+    "opciones": [
+      "Intradérmica",
+      "Intramuscular",
+      "Ósea",
+      "Sublingual"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 52,
+    "temaId": "esp_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Respecto a las interacciones del consumo de tabaco con determinados medicamentos, ¿cuál es la afirmación errónea?",
+    "opciones": [
+      "Disminuye el metabolismo de la fenilbutazona",
+      "Disminuye la semivida de la eliminación de la heparina",
+      "Disminuye los niveles plasmáticos de la warfarina",
+      "Disminuye el efecto diurético de la furosemida"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 53,
+    "temaId": "esp_21",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿En cuál de las siguientes circunstancias resulta inadmisible el uso de sujeciones?",
+    "opciones": [
+      "Instauración y aseguramiento de medidas o cualquier otro procedimiento terapéutico necesarios para la supervivencia, como uso de sondajes, necesidad de utilizar sueroterapia por vía parenteral, etc, argumentando el riesgo de desinserciones, arrancamientos…",
+      "Para garantizar la inmovilización o descarga prescrita en determinados procesos traumatológicos que así lo requieren (fractura de fémur)",
+      "Déficit de personal cuidador para la supervisión y el control",
+      "Intentos autolíticos y conductas suicidas"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 54,
+    "temaId": "esp_21",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale un indicador de malos tratos al anciano que detectamos durante la entrevista clínica:",
+    "opciones": [
+      "Heridas y contusiones en zonas cubiertas de cuerpo y cara",
+      "Fractura sin explicación",
+      "Disonancia entre la historia que explica el cuidador y la víctima",
+      "Intoxicaciones o incumplimiento de la medicación"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 55,
+    "temaId": "esp_32",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": true,
+    "noPuntuable": false,
+    "enunciado": "En la escala de Norton Modificada:",
+    "opciones": [
+      "Detectamos si existe nutrición inadecuada",
+      "Los pacientes con una puntuación de 5 puntos tienen riesgo alto de desarrollar úlceras por presión",
+      "Evaluamos cuatro parámetros con cinco puntos de valoración cada uno",
+      "La micción es uno de los parámetros que se evalúan"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "ANULADA en la plantilla definitiva oficial. El documento de respuestas no indica el motivo concreto de la anulación; no se atribuye una causa sin resolución justificativa."
+  },
+  {
+    "numero": 56,
+    "temaId": "esp_32",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Los apósitos de alginato:",
+    "opciones": [
+      "Absorben hasta 20 veces su peso en exudado",
+      "Producen un gel maloliente",
+      "Se presentan en forma de tul graso",
+      "Son útiles como apósitos secundarios"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 57,
+    "temaId": "esp_21",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Los ejercicios del suelo pélvico o de Kegel consisten en:",
+    "opciones": [
+      "Mantener al anciano de pie durante unos minutos después de la micción si es varón y sentada si es mujer, para después animarle a que intente una nueva micción",
+      "Una técnica aprendida de contracciones y relajaciones simultáneas de los músculos perivaginales, periuretrales y perianales con el objetivo de fortalecerlos y aumentar la resistencia uretral",
+      "La utilización de instrumentos electrónicos o mecánicos para que el paciente tenga información neuromuscular",
+      "Técnicas quirúrgicas que se centran en la elevación, tensión y recuperación de la contractilidad del suelo pélvico"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 58,
+    "temaId": "esp_33",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En la escala de valoración nutricional MNA (Mini Nutritional Assessment) ¿qué puntuación indicaría malnutrición?",
+    "opciones": [
+      "25 puntos",
+      "30 puntos",
+      "18 puntos",
+      "15 puntos"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 59,
+    "temaId": "esp_38",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "De acuerdo con la OMS y la Sociedad Española de Cuidados Paliativos, la definición: “es aquella que no responde a tratamientos específicos instaurados para curar o estabilizar la enfermedad, que por ello conlleva a la muerte en un tiempo variable (generalmente inferior a 6 meses) y que el proceso está caracterizado por provocar un alto grado de sufrimiento físico, psicológico y familiar”, corresponde a:",
+    "opciones": [
+      "Enfermedad crónica",
+      "Enfermedad terminal",
+      "Situación de agonía",
+      "Enfermedad incurable"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 60,
+    "temaId": "esp_38",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale qué escala utilizaría para medir la intensidad del dolor:",
+    "opciones": [
+      "Escala EVA",
+      "ABA",
+      "Índice de Katz",
+      "Escala de Zarit"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 61,
+    "temaId": "esp_38",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale cuál no es una medida terapéutica general en la compresión medular:",
+    "opciones": [
+      "Analgesia",
+      "Deambular",
+      "Profilaxis trombo-embólica",
+      "Prevenir el estreñimiento"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 62,
+    "temaId": "esp_30",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En el abordaje terapéutico de las metástasis cerebrales, ¿no es una terapia definitiva?",
+    "opciones": [
+      "El tratamiento de radioterapia holocraneal",
+      "El tratamiento con anticomiciales",
+      "El tratamiento con quimioterapia",
+      "El tratamiento de radiocirugía"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 63,
+    "temaId": "esp_29",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿En qué tipo de Shock aumenta el gasto cardiaco?",
+    "opciones": [
+      "Cardiogénico",
+      "Distributivo",
+      "Obstructivo",
+      "Hipovolémico"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 64,
+    "temaId": "esp_16",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "El reflejo oculocefálico, estando el troncoencéfalo indemne, consiste en:",
+    "opciones": [
+      "La desviación de la mirada en sentido contrario a la rotación de la cabeza",
+      "Instilando 50 ml de agua fría en el oído con el tronco elevado 30º respecto a la horizontal, la desviación de la mirada es hacia el lado irrigado",
+      "La desviación de la mirada en el mismo sentido a la rotación de la cabeza",
+      "Instilando 50 ml de agua fría en el oído con el tronco elevado 30º respecto a la horizontal, la desviación de la mirada es al lado contrario al irrigado"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 65,
+    "temaId": "esp_37",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Son de declaración urgente e individualizada con datos epidemiológicos básicos las siguientes enfermedades de declaración obligatoria, salvo una. Señálela:",
+    "opciones": [
+      "Botulismo",
+      "Difteria",
+      "Rabia",
+      "Infección gonocócica"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 66,
+    "temaId": "esp_37",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Ninguna de las siguientes enfermedades se transmite habitualmente desde un animal a una persona, salvo una, señálela:",
+    "opciones": [
+      "Sarampión",
+      "Malaria",
+      "Difteria",
+      "Hepatitis B"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 67,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En relación a los niveles organizativos funcionales que establece La ley 16/2010, de 20 de diciembre, de Servicios Sociales de Castilla y León, señale lo falso:",
+    "opciones": [
+      "Establece que cada centro de acción social defina su ámbito territorial",
+      "Contempla la posibilidad de que existan otras estructuras organizativas funcionales",
+      "Coloca en el segundo nivel a los equipos multidisciplinares específicos",
+      "Sitúa a los centros de acción social (Ceas) en el primer nivel de atención"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 68,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Según el régimen sancionador de la Ley 16/2010, de 20 de diciembre, de Servicios Sociales de Castilla y León, ¿cuál de las siguientes infracciones no está catalogada como leve?",
+    "opciones": [
+      "Incumplir la normativa correspondiente sobre inscripción y registro de entidades, servicios y centros de carácter social",
+      "Realizar un cambio de titularidad sin autorización administrativa",
+      "Realizar ofertas o publicidad de servicios que no se correspondan con los prestados efectivamente",
+      "Carecer de lista actualizada de precios"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 69,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "A efectos de lo dispuesto en el Catálogo de Servicios Sociales de Castilla y León, ¿cuál de las siguientes no está categorizada como una prestación “esencial” del sistema de servicios sociales de responsabilidad pública?",
+    "opciones": [
+      "Prestación económica para productos de apoyo y la eliminación de barreras en el domicilio para la accesibilidad",
+      "Servicio de apoyo psicológico a víctimas de violencia de género",
+      "Renta garantizada de ciudadanía",
+      "Servicio de protección jurídica y ejercicio de la tutela de las personas mayores de edad incapacitadas legalmente y en situación de desamparo"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 70,
+    "temaId": "gen_3",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En relación a la Historia Social Única, regulada para Castilla y León, indique la afirmación falsa:",
+    "opciones": [
+      "La información que se incorpora a la Historia Social única deberá estar fechada",
+      "Deberá poderse identificar al profesional que incorpora información",
+      "La Historia Social se actualizará anualmente",
+      "Se podrán incorporar datos obtenidos a través de personas distintas del titular de la Historia Social"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 71,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuál de éstos no es un criterio de exclusión en el acceso a una unidad de convalecencia sociosanitaria en Castilla y León?",
+    "opciones": [
+      "Personas con patologías agudas, subagudas o complejas que precisan asistencia sanitaria en un hospital de agudos o de subagudos",
+      "Personas con necesidades exclusivamente de carácter social",
+      "Personas que precisen medidas especiales de aislamiento o control",
+      "Personas con deterioro cognitivo con alteraciones leves de conducta"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 72,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Sobre las unidades de convalecencia sociosanitaria de Castilla y León, señale el enunciado falso:",
+    "opciones": [
+      "Tienen como objetivo prestar cuidados sanitarios y sociales con una duración determinada",
+      "Las plazas de esas unidades se gestionan de forma conjunta entre el sistema sanitario y el social",
+      "Necesitan una autorización sanitaria de funcionamiento",
+      "El seguimiento y evaluación de la actividad sanitaria le corresponde a la Gerencia de Servicios Sociales"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 73,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "A efectos de lo dispuesto en la normativa de regulación de la atención a la dependencia, el GRADO I de dependencia significa:",
+    "opciones": [
+      "Puntuación final del Baremo de Valoración de la Dependencia (BVD) de 25-49 puntos",
+      "Puntuación final del Baremo de Valoración de la Dependencia (BVD) de 30-75 puntos",
+      "Puntuación final del Baremo de Valoración de la Dependencia (BVD) de 75-100 puntos",
+      "Puntuación final del Baremo de Valoración de la Dependencia (BVD) superior a 100 puntos"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 74,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "A efectos de la normativa de la dependencia, ¿cuál de las siguientes no tiene la consideración de “actividad básica de la vida diaria”?",
+    "opciones": [
+      "Reconocimiento de personas",
+      "Orientación",
+      "Utilización de dinero",
+      "Cuidado personal"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 75,
+    "temaId": "esp_5",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En demografía, el porcentaje de defunciones de personas de 50 años y más respecto del total de defunciones, se conoce como:",
+    "opciones": [
+      "Índice de Friz",
+      "Índice de Sundborg",
+      "Índice de Swaroop",
+      "Índice de Burgdofer"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 76,
+    "temaId": "esp_5",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En relación con la Tasa de Dependencia, señalar el enunciado falso:",
+    "opciones": [
+      "Se define como el porcentaje que representa la población mayor de 64 años sobre la población menor de 16 años",
+      "Se define como el cociente entre la suma de población menor de 16 años y mayor de 64, y la población de 16 a 64 años, expresado en tanto por cien",
+      "Se trata de un indicador con un marcado significado económico",
+      "Representa la medida relativa de la población potencialmente inactiva sobre la potencialmente activa"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 77,
+    "temaId": "esp_21",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "El Acuerdo 28/2017 de 15 de junio, de la Junta de Castilla y León aprueba la Estrategia de prevención de la dependencia para las personas mayores y de promoción del envejecimiento activo en Castilla y León 2017-2021. En relación a dicha Estrategia señale el enunciado falso:",
+    "opciones": [
+      "Tiene como marco conceptual la atención centrada en la persona",
+      "Considera superado el paradigma del envejecimiento activo tal como es promovido por la Organización Mundial de la Salud",
+      "Las medidas que recoge implican a diferentes Consejerías de la Junta de Castilla y León",
+      "Establece que las experiencias innovadoras que incluye cuenten con evaluaciones específicas"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 78,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "El Baremo de Valoración de la situación de Dependencia (BVD), desarrollado de acuerdo a lo establecido en normativa, sitúa la puntuación mínima exigible para poder ser reconocido un grado de dependencia en:",
+    "opciones": [
+      "25 puntos",
+      "10 puntos",
+      "30 puntos",
+      "15 puntos"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 79,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuál de las siguientes escalas se utiliza para medir de forma específica la calidad de vida de las personas?",
+    "opciones": [
+      "Escala Lawton y Brody",
+      "Escala Yesavage",
+      "Escala Fumat",
+      "Escala Tinetti"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 80,
+    "temaId": "esp_21",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Sobre los modelos basados en la organización de los centros residenciales para personas mayores en “unidades de convivencia”, señale la afirmación correcta:",
+    "opciones": [
+      "Los signos convencionales propios de la institución se consideran claves para que la persona mayor no se desoriente",
+      "Son entornos cerrados que protegen a la persona mayor de los riesgos potenciales del exterior",
+      "Recomiendan habitaciones a ser posible compartidas para asegurar la compañía entre las personas mayores",
+      "La cocina se considera un espacio muy útil como determinante del ambiente propio de hogar"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 81,
+    "temaId": "gen_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "La Ley 2/2013 de 15 de Mayo, de Igualdad de Oportunidades para las Personas con Discapacidad de Castilla y León, en su artículo 4º recoge como principios rectores los siguientes, excepto:",
+    "opciones": [
+      "Respeto a la dignidad inherente a la persona y de su autonomía individual",
+      "Promoción de la autonomía personal, participación y desarrollo en el entorno familiar y comunitario",
+      "Calidad de vida, consistente en el bienestar, felicidad y satisfacción de acuerdo con sus objetivos, expectativas e inquietudes, en las diversas dimensiones que la componen",
+      "Sostenibilidad financiera, el tercer sector garantizará una financiación suficiente que asegure la estabilidad y la continuidad en el tiempo de los servicios para las personas con discapacidad"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 82,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Respecto al Reglamento de Accesibilidad y Supresión de Barreras de la Junta de Castilla y León. Señale la respuesta incorrecta:",
+    "opciones": [
+      "Determina las características que han de reunir las viviendas reservadas a personas con discapacidad",
+      "Regula en materia de urbanismo la configuración del espacio urbano independientemente de los distintos elementos de mobiliario y constructivos presentes en el mismo",
+      "Regula la reserva de aparcamientos para vehículos con personas de movilidad reducida",
+      "Regula determinadas cuestiones específicas relativas a las barreras en la comunicación sensorial, tales como los teléfonos, carteles y otros elementos de señalización y perros-guía"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 83,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Según el modelo de Apoyos de la Asociación Americana de Discapacidades del Desarrollo e Intelectuales (antes la Asociación Americana de Retraso Mental) en cuanto a su intensidad pueden ser:",
+    "opciones": [
+      "Intermitentes, limitados, extensos y generalizados",
+      "Temporales, ocasionales, continuos, permanentes",
+      "Ocasionales, continuos, intensos y débiles",
+      "Temporales, permanentes, intensos y débiles"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 84,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En cuanto a las características del Apoyo Conductual Positivo, señale la respuesta correcta:",
+    "opciones": [
+      "Es específico e incluye intervenciones únicas",
+      "Trata de modificar las conductas disruptivas",
+      "Refleja los valores de la persona, respeta su dignidad y sus preferencias, y trata de mejorar su estilo de vida",
+      "Está diseñado para ser aplicado en contextos controlados"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 85,
+    "temaId": "esp_24",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En cuanto a la utilización de psicofármacos en las personas con Discapacidad Intelectual. Señale la respuesta incorrecta:",
+    "opciones": [
+      "La mayor utilización de psicofármacos se debe a que las personas con discapacidad intelectual presentan una mayor prevalencia de trastornos mentales y neurológicos",
+      "Históricamente los trastornos de conducta se han tratado casi exclusivamente con psicofármacos",
+      "Hasta hace unas décadas no existía el planteamiento de revisar de forma periódica las pautas de tratamiento, por lo que el psicofármaco prescrito pasaba a formar parte de la medicación crónica",
+      "El tratamiento con Psicofármacos se debe iniciar con dosis superiores a las habituales"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 86,
+    "temaId": "esp_22",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Teniendo en cuenta las necesidades de las personas mayores con discapacidad intelectual, los servicios sociosanitarios destinados a ellas deben de procurar una serie de objetivos. Señale la respuesta correcta",
+    "opciones": [
+      "Prestar una atención sanitaria curativa que reduzca al máximo posible el riesgo de deterioro y las situaciones de dependencia",
+      "Proporcionar los servicios necesarios, incluso trasladando a la persona de su medio habitual a otro nuevo",
+      "Asegurar una vida estable",
+      "Promover una oferta única y sencilla de prestaciones"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 87,
+    "temaId": "esp_39",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En la valoración de la audición, dependiendo de la edad y la colaboración de la persona, se emplean diferentes técnicas, ¿cuál de las siguientes se utiliza en caso de que el paciente no colabore?",
+    "opciones": [
+      "Test de Rinne",
+      "Test de Weber",
+      "Audiometría",
+      "Potenciales evocados auditivos del tronco cerebral"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 88,
+    "temaId": "esp_19",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En cuanto al “Programa de Detección Precoz de Enfermedades Congénitas” de Castilla y León, señale la respuesta correcta:",
+    "opciones": [
+      "Consiste en la realización de pruebas a todos los niños que nacen en la Comunidad Autónoma con carácter obligatorio",
+      "La prueba del talón se realiza, mediante la toma de una muestra de sangre, entre el 5º y 7º día de vida del niño",
+      "Tiene como finalidad la detección precoz de 12 enfermedades endocrino-metabólicas y ematológicas",
+      "Su objetivo es detectar enfermedades muy frecuentes y tratarlas a tiempo, para evitar o disminuir las deficiencias físicas y psíquicas que producen"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 89,
+    "temaId": "esp_19",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En cuanto a la desaparición de los reflejos arcaicos en un niño sano, señale la respuesta correcta:",
+    "opciones": [
+      "El reflejo de Moro desaparece entre los 4 y 6 meses",
+      "La marcha automática desaparece a partir de los 6 meses",
+      "La prensión palmar desaparece a partir de los 7 meses",
+      "La prensión plantar desaparece a partir de los 16 meses"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 90,
+    "temaId": "esp_24",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": false,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "En cuanto al Síndrome X frágil (SXF), señale la respuesta incorrecta:",
+    "opciones": [
+      "Es el síndrome genético más frecuente causante de deficiencia mental hereditaria en varones y una de las formas mejor caracterizadas del espectro del autismo",
+      "Es transmitido fundamentalmente por mujeres y afecta principalmente a varones",
+      "Presenta un fenotipo característico con cara alargada, frente amplia y mentón prominente, orejas grandes y despegadas, hiperlaxitud articular, pies planos y macroorquidismo tras la pubertad",
+      "Tienen una gran facilidad para cambiar de actividad y gran tolerancia a los estímulos externos, tanto visuales como auditivos"
+    ],
+    "correctaOriginal": 3,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 91,
+    "temaId": "esp_16",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale la respuesta correcta respecto a la Enfermedad de Bourneville o Esclerosis Tuberosa:",
+    "opciones": [
+      "Es un trastorno heredado de manera autosómica recesiva",
+      "Es muy frecuente la presencia de calcificaciones aisladas intracraneales en torno a los núcleos basales",
+      "Se caracteriza por asociar el crecimiento de tumores benignos (hamartomas), y malformaciones en uno o varios órganos, discapacidad intelectual y epilepsia",
+      "Las lesiones cutáneas suelen aparecer en la edad adulta"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 92,
+    "temaId": "gen_1",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "¿Cuál de los siguientes derechos no se recoge como derecho social en el Estatuto de Autonomía de Castilla y León?",
+    "opciones": [
+      "Derecho a la cultura y el patrimonio",
+      "Derecho a la educación",
+      "Derecho al acceso en condiciones de igualdad a los empleos públicos en la Administración autonómica",
+      "Derecho a una renta garantizada de ciudadanía"
+    ],
+    "correctaOriginal": 2,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 93,
+    "temaId": "gen_5",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Señale la respuesta falsa en relación al Real Decreto 664/1997, de 12 de mayo, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo:",
+    "opciones": [
+      "El Coronavirus del síndrome respiratorio agudo grave (SARS-CoV), el coronavirus del síndrome respiratorio agudo grave 2 (SARS-CoV-2) y el coronavirus del síndrome respiratorio de Oriente Medio (MERS-CoV) pertenecen al grupo 4",
+      "Agentes biológicos son microorganismos, con inclusión de los genéticamente modificados, cultivos celulares y endoparásitos humanos, susceptibles de originar cualquier tipo de infección, alergia o toxicidad",
+      "Agente biológico del grupo 2 es aquel que puede causar una enfermedad en el hombre y puede suponer un peligro para los trabajadores, siendo poco probable que se propague a la colectividad y existiendo generalmente profilaxis o tratamiento eficaz",
+      "Agente biológico del grupo 4 es aquel que causando una enfermedad grave en el hombre supone un serio peligro para los trabajadores, con muchas probabilidades de que se propague a la colectividad y sin que exista generalmente una profilaxis o un tratamiento eficaz"
+    ],
+    "correctaOriginal": 0,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 94,
+    "temaId": "gen_2",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": false,
+    "noPuntuable": false,
+    "enunciado": "Indique la clasificación de los empleados públicos que hace el Texto Refundido de la Ley del Estatuto Básico del Empleado Público en su artículo 8:",
+    "opciones": [
+      "Funcionarios de carrera, personal externo, personal laboral y personal eventual",
+      "Funcionarios de carrera, funcionarios interinos, personal laboral ya sea fijo, por tiempo indefinido o temporal, y personal eventual",
+      "Personal funcionario, personal laboral indefinido, personal laboral temporal y personal estatutario",
+      "Funcionarios de carrera, personal laboral y personal de los Cuerpos y Fuerzas de Seguridad del Estado"
+    ],
+    "correctaOriginal": 1,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas."
+  },
+  {
+    "numero": 95,
+    "temaId": "esp_12",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": true,
+    "noPuntuable": true,
+    "enunciado": "Respecto a la neumonía, señale qué afirmación no es verdadera:",
+    "opciones": [
+      "El agente etiológico más frecuente de la neumonía adquirida en la comunidad es el neumococo",
+      "La disminución del reflejo tusígeno y de deglución favorece la aspiración y ésta puede provocar neumonía",
+      "El agente causal más frecuente de la neumonía hospitalaria es el neumococo",
+      "La neumonía en el anciano se puede manifestar de modo insidioso"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "NO PUNTUABLE según la plantilla definitiva oficial. Pregunta de reserva conservada para impresión y consulta histórica; no computa en la calificación."
+  },
+  {
+    "numero": 96,
+    "temaId": "esp_32",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": true,
+    "noPuntuable": true,
+    "enunciado": "En el proceso de cicatrización de las úlceras por presión, señale la respuesta que corresponde con la fase anabólica:",
+    "opciones": [
+      "Aparece edema, calor, rubor y dolor en la zona de la lesión",
+      "Se produce un acercamiento de los bordes de la herida (tejido no dañado) hacia el nuevo tejido para reducir el tamaño de la lesión",
+      "Comienza al producirse la herida",
+      "El tejido de granulación adquiere un color rojizo por la angiogénesis que se está produciendo"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "NO PUNTUABLE según la plantilla definitiva oficial. Pregunta de reserva conservada para impresión y consulta histórica; no computa en la calificación."
+  },
+  {
+    "numero": 97,
+    "temaId": "esp_41",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": true,
+    "noPuntuable": true,
+    "enunciado": "Respecto a los principales conceptos en epidemiología, señale la respuesta correcta:",
+    "opciones": [
+      "Los estudios de prevalencia comparan el riesgo de enfermar del grupo de expuestos (IAi) con el riesgo de enfermar del grupo de no expuestos (IAo)",
+      "La letalidad es la proporción de casos de una enfermedad que resultan mortales con respecto al total de casos de esa enfermedad en un periodo especificado",
+      "El riesgo relativo refleja la prevalencia de un suceso o enfermedad en la población",
+      "Los valores del riesgo relativo oscilan entre 0 y 1, y su fórmula es incidencia acumulada de no expuestos dividido entre incidencia acumulada de expuestos"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "NO PUNTUABLE según la plantilla definitiva oficial. Pregunta de reserva conservada para impresión y consulta histórica; no computa en la calificación."
+  },
+  {
+    "numero": 98,
+    "temaId": "esp_13",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": true,
+    "noPuntuable": true,
+    "enunciado": "No es una característica común de la Trombosis Venosa Mesentérica Aguda y la Isquemia Mesentérica Aguda Embólica:",
+    "opciones": [
+      "La presencia de pulsaciones arteriales en el segmento afectado",
+      "Precisan tratamiento anticoagulante",
+      "Ambas tienen secuelas de intestino corto",
+      "La radiografía de abdomen es inespecífica"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "NO PUNTUABLE según la plantilla definitiva oficial. Pregunta de reserva conservada para impresión y consulta histórica; no computa en la calificación."
+  },
+  {
+    "numero": 99,
+    "temaId": "esp_8",
+    "examenId": "jcyl_2021_10_30",
+    "examenNombre": "JCYL Enfermería (30/10/2021)",
+    "origen": "Examen real",
+    "esReserva": true,
+    "anulada": true,
+    "noPuntuable": true,
+    "enunciado": "¿Qué es un fármaco vesicante?",
+    "opciones": [
+      "El que produce vasodilatación",
+      "El que al extravasarse produce necrosis",
+      "El que produce esterilidad",
+      "El que no produce efectos irritantes"
+    ],
+    "correctaOriginal": null,
+    "fuente": "Junta de Castilla y León. Orden PRE/1305/2019. Plantilla definitiva de respuestas.",
+    "explicacion": "NO PUNTUABLE según la plantilla definitiva oficial. Pregunta de reserva conservada para impresión y consulta histórica; no computa en la calificación."
+  }
+]
