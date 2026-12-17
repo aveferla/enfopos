@@ -445,245 +445,60 @@ let modalidadActual = 'libre';
         ];
 
         const CATALOGO_TEMAS = {
-            "gen_1": { bloque: "bloque-gen", label: "Tema 1", desc: "Estructura de la Consejería de Sanidad y Gerencia Regional de Salud de Castilla y León.", apuntesHTML: "", normativa: [
-                "Constitución Española de 1978 (arts. 43 y 148.1.21ª: derecho a la protección de la salud y asunción de competencias sanitarias por las CC.AA.)",
-                "Ley 14/1986, de 25 de abril, General de Sanidad (estructura del Sistema Nacional de Salud y coordinación con los servicios de salud autonómicos)",
-                "Ley 8/2010, de 30 de agosto, de ordenación del sistema de salud de Castilla y León (organización territorial, Áreas y Zonas Básicas de Salud)",
-                "Decreto 42/2016, de 10 de noviembre, por el que se establece la organización y funcionamiento de la Gerencia Regional de Salud de Castilla y León",
-                "Decreto 14/2022, de 5 de mayo, por el que se establece la estructura orgánica de la Consejería de Sanidad"
-            ] },
-            "gen_2": { bloque: "bloque-gen", label: "Tema 2", desc: "Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León (Ley 2/2007).", apuntesHTML: "", normativa: [
-                "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud (clasificación, derechos, deberes y régimen disciplinario)",
-                "Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León",
-                "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
-                "Ley 53/1984, de 26 de diciembre, de incompatibilidades del personal al servicio de las Administraciones Públicas"
-            ] },
-            "gen_3": { bloque: "bloque-gen", label: "Tema 3", desc: "Autonomía del paciente, derechos y obligaciones en materia de información y documentación clínica.", apuntesHTML: "", normativa: [
-                "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
-                "Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León (derechos y deberes de los usuarios)",
-                "Ley 3/2024, de 3 de mayo, de atención a la clientela y a las personas usuarias de los servicios públicos de Castilla y León",
-                "Convenio relativo a los derechos humanos y la biomedicina (Convenio de Oviedo, de 4 de abril de 1997)"
-            ] },
-            "gen_4": { bloque: "bloque-gen", label: "Tema 4", desc: "Protección de datos personales y garantía de los derechos digitales (LO 3/2018).", apuntesHTML: "", normativa: [
-                "Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016 (RGPD), especialmente arts. 9 (categorías especiales de datos de salud) y 32 (seguridad)",
-                "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
-                "Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad (ENS)",
-                "Ley 41/2002, de 14 de noviembre (custodia, confidencialidad y acceso a la historia clínica)"
-            ] },
-            "gen_5": { bloque: "bloque-gen", label: "Tema 5", desc: "Prevención de riesgos laborales y seguridad en el ámbito sanitario.", apuntesHTML: "", normativa: [
-                "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
-                "Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención",
-                "Real Decreto 664/1997, de 12 de mayo, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo",
-                "Orden ESS/1451/2013, de 29 de julio, por el que se establecen disposiciones para la prevención de lesiones causadas por instrumentos cortantes y punzantes en el sector sanitario y hospitalario",
-                "Real Decreto 487/1997, de 14 de abril, sobre manipulación manual de cargas y Real Decreto 665/1997 sobre agentes cancerígenos o mutágenos"
-            ] },
-            "gen_6": { bloque: "bloque-gen", label: "Tema 6", desc: "Bioética, consentimiento informado e instrucciones previas en Castilla y León.", apuntesHTML: "", normativa: [
-                "Ley 41/2002, de 14 de noviembre (arts. 8 a 10: consentimiento informado; art. 11: instrucciones previas)",
-                "Ley 14/2007, de 3 de julio, de Investigación biomédica",
-                "Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia",
-                "Normativa autonómica de Castilla y León reguladora del Registro de Instrucciones Previas y de los Comités de Ética Asistencial"
-            ] },
-            "gen_7": { bloque: "bloque-gen", label: "Tema 7", desc: "Calidad asistencial, seguridad del paciente y gestión clínica.", apuntesHTML: "", normativa: [
-                "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
-                "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud y Estrategia de Seguridad del Paciente de Castilla y León",
-                "Normas ISO 9001 (sistemas de gestión de calidad) e ISO 31000 / gestión de riesgos clínicos, análisis causa-raíz (ACR) y notificadores de incidentes sin daño"
-            ] },
-            "gen_8": { bloque: "bloque-gen", label: "Tema 8", desc: "Igualdad efectiva de mujeres y hombres y prevención de la violencia de género.", apuntesHTML: "", normativa: [
-                "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
-                "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género",
-                "Ley 1/2011, de 1 de marzo, de mujeres de Castilla y León",
-                "Ley 2/2024, de 10 de mayo, de prevención y asistencia integral de la violencia de género en Castilla y León"
-            ] },
-            "gen_9": { bloque: "bloque-gen", label: "Tema 9", desc: "Transparencia, buen gobierno y participación ciudadana en el sistema sanitario.", apuntesHTML: "", normativa: [
-                "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
-                "Ley 3/2015, de 4 de marzo, de Transparencia y Participación Ciudadana de Castilla y León",
-                "Ley 8/2010, de 30 de agosto, de ordenación del sistema de salud de Castilla y León (órganos de participación comunitaria: Consejos de Salud)"
-            ] },
-
-            "esp_1": { bloque: "bloque-esp-1", label: "Tema 1", desc: "Bases conceptuales y metodológicas de la enfermería.", apuntesHTML: "", normativa: [
-                "Modelos y teorías de enfermería (Virginia Henderson, Dorothea Orem, Callista Roy, Hildegard Peplau, Marjory Gordon)",
-                "Real Decreto 1837/2008 y Directiva 2005/36/CE (reconocimiento de cualificaciones profesionales y bases de la formación enfermera)",
-                "Código Deontológico de la Enfermería Española (Resolución 32/1989 del Consejo General de Enfermería)"
-            ] },
-            "esp_2": { bloque: "bloque-esp-1", label: "Tema 2", desc: "Proceso de atención de enfermería (PAE) y taxonomías diagnósticas.", apuntesHTML: "", normativa: [
-                "Metodología enfermera de cinco fases (valoración, diagnóstico enfermero, planificación, ejecución y evaluación)",
-                "Taxonomía diagnóstica NANDA-I (dominios y clases)",
-                "Clasificación de Resultados de Enfermería (NOC) y Clasificación de Intervenciones de Enfermería (NIC)"
-            ] },
-            "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Atención Primaria de Salud: organización, cartera de servicios y salud comunitaria.", apuntesHTML: "", pdfArchivo: "apuntes/enfermeria-familiar-comunitaria-resumen.pdf", normativa: [...NORMATIVA_ESP_3_BASE] },
-            "esp_4": { bloque: "bloque-esp-1", label: "Tema 4", desc: "Educación para la salud y promoción de hábitos saludables.", apuntesHTML: "", normativa: [
-                "Carta de Ottawa para el Fomento de la Salud (OMS, 1986) y Declaración de Adelaida / Yakarta sobre promoción de la salud",
-                "Estrategia de Promoción de la Salud y Prevención en el SNS y técnicas de educación sanitaria individual, grupal y entrevista motivacional"
-            ] },
-            "esp_5": { bloque: "bloque-esp-1", label: "Tema 5", desc: "Salud pública, epidemiología y vigilancia epidemiológica.", apuntesHTML: "", normativa: [
-                "Ley 33/2011, de 4 de octubre, General de Salud Pública",
-                "Real Decreto 2210/1995, de 28 de diciembre, por el que se crea la Red Nacional de Vigilancia Epidemiológica",
-                "Normativa de Castilla y León reguladora de la Red de Vigilancia Epidemiológica y sistemas de Enfermedades de Declaración Obligatoria (EDO)"
-            ] },
-            "esp_6": { bloque: "bloque-esp-1", label: "Tema 6", desc: "Inmunizaciones y calendario vacunal.", apuntesHTML: "", normativa: [
-                "Calendario oficial común de vacunación e inmunización a lo largo de toda la vida del Consejo Interterritorial del SNS y calendario oficial vigente en Castilla y León",
-                "Técnicas de conservación y cadena del frío vacunal (2 °C - 8 °C), vías y sitios de administración (IM, SC, VO), contraindicaciones y registro vacunal"
-            ] },
-            "esp_7": { bloque: "bloque-esp-1", label: "Tema 7", desc: "Prevención y control de infecciones relacionadas con la asistencia sanitaria.", apuntesHTML: "", normativa: [
-                "Recomendaciones de higiene de manos (OMS — los 5 momentos para la higiene de manos) y precauciones estándar y basadas en la transmisión (contacto, gotas, aérea)",
-                "Técnicas de limpieza, desinfección (bajo, intermedio y alto nivel según clasificación de Spaulding) y esterilización de productos sanitarios",
-                "Normativa de gestión de residuos sanitarios de Castilla y León (Decreto 204/1994 y normativa ambiental aplicable)"
-            ] },
-            "esp_8": { bloque: "bloque-esp-1", label: "Tema 8", desc: "Administración segura de fármacos y farmacología clínica.", apuntesHTML: "", normativa: [
-                "Real Decreto Legislativo 1/2015, de 24 de julio, por el que se aprueba el texto refundido de la Ley de garantías y uso racional de los medicamentos y productos sanitarios",
-                "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (modificado por RD 1302/2018)",
-                "Guías y protocolos de indicación enfermera de Castilla y León y prácticas seguras de conciliación y administración de medicación (reglas de seguridad y medicamentos de alto riesgo)"
-            ] },
-            "esp_9": { bloque: "bloque-esp-1", label: "Tema 9", desc: "Balance hídrico, fluidoterapia y trastornos hidroelectrolíticos.", apuntesHTML: "", normativa: [
-                "Protocolos clínicos de valoración del balance hídrico (ingresos y pérdidas insensibles y sensibles), osmolaridad plasmática y corrección de alteraciones hidroelectrolíticas (sodio, potasio, calcio, magnesio, equilibrio ácido-base)",
-                "Técnicas de canalización venosa periférica/central, cálculo de goteo y prevención de flebitis y sobrecarga hídrica"
-            ] },
-            "esp_10": { bloque: "bloque-esp-1", label: "Tema 10", desc: "Cuidados perioperatorios y atención en el bloque quirúrgico.", apuntesHTML: "", normativa: [
-                "Listado de Verificación de Seguridad Quirúrgica (Surgical Safety Checklist — OMS) y Estrategia de Seguridad del Paciente Quirúrgico del SNS",
-                "Técnicas de preparación preoperatoria del campo quirúrgico, antisepsia, vestimenta estéril, instrumentación, control de constantes y cuidados en la Unidad de Recuperación Postanestésica (URPA)"
-            ] },
-            "esp_11": { bloque: "bloque-esp-1", label: "Tema 11", desc: "Atención al paciente con patología cardiovascular.", apuntesHTML: "", normativa: [
-                "Guías de práctica clínica vigentes (ESC/AHA) sobre hipertensión arterial, cardiopatía isquémica, insuficiencia cardiaca, arritmias y prevención cardiovascular",
-                "Técnicas de registro e interpretación básica de electrocardiograma de 12 derivaciones, control de factores de riesgo y rehabilitación cardiaca"
-            ] },
-            "esp_12": { bloque: "bloque-esp-1", label: "Tema 12", desc: "Atención al paciente con patología respiratoria.", apuntesHTML: "", normativa: [
-                "Guías clínicas de manejo de EPOC (GOLD), asma (GINA), neumonía e insuficiencia respiratoria aguda/crónica",
-                "Técnicas de pulsioximetría, gasometría arterial, espirometría, fisioterapia respiratoria, terapia inhalatoria y drenaje torácico"
-            ] },
-            "esp_13": { bloque: "bloque-esp-1", label: "Tema 13", desc: "Atención al paciente con patología digestiva y nutricional.", apuntesHTML: "", normativa: [
-                "Guías clínicas de patología esofagogástrica, enfermedad inflamatoria intestinal, hepatopatías, pancreatitis y cribado nutricional (MUST, NRS-2002, VGS)",
-                "Cálculo de requerimientos energéticos y proteicos, control de balances y cuidados de enfermería en patología digestiva"
-            ] },
-            "esp_14": { bloque: "bloque-esp-1", label: "Tema 14", desc: "Atención al paciente con patología endocrino-metabólica.", apuntesHTML: "", normativa: [
-                "Guías clínicas de diabetes mellitus (ADA/SED), obesidad, dislipemias y patología tiroidea y suprarrenal",
-                "Técnicas de autocontrol glucémico, insulinoterapia, prevención de hipoglucemia, cetoacidosis, estado hiperosmolar y pie diabético"
-            ] },
-            "esp_15": { bloque: "bloque-esp-1", label: "Tema 15", desc: "Atención al paciente con patología nefrourológica.", apuntesHTML: "", normativa: [
-                "Guías clínicas de enfermedad renal crónica (KDIGO), lesión renal aguda, litiasis urinaria e infecciones del tracto urinario",
-                "Cuidados en hemodiálisis, diálisis peritoneal, accesos vasculares (FAV, catéteres) y sondaje vesical"
-            ] },
-
-            "esp_16": { bloque: "bloque-esp-2", label: "Tema 16", desc: "Atención al paciente con patología neurológica.", apuntesHTML: "", normativa: [
-                "Guías clínicas y protocolos de Código Ictus en Castilla y León, crisis epilépticas, traumatismo craneoencefálico, demencias y enfermedades neurodegenerativas",
-                "Escala de Coma de Glasgow (GCS), escala NIHSS, valoración pupilar y prevención de complicaciones neurológicas"
-            ] },
-            "esp_17": { bloque: "bloque-esp-2", label: "Tema 17", desc: "Atención al paciente con patología osteomuscular y traumatológica.", apuntesHTML: "", normativa: [
-                "Guías clínicas de fracturas, luxaciones, artroplastias de cadera y rodilla, osteoporosis y lumbalgias",
-                "Técnicas de inmovilización, tracciones, valoración neurovascular distal, prevención de tromboembolismo venoso y rehabilitación musculoesquelética"
-            ] },
-            "esp_18": { bloque: "bloque-esp-2", label: "Tema 18", desc: "Salud materno-infantil y cuidados neonatales.", apuntesHTML: "", normativa: [
-                "Estrategia de Atención al Parto y Salud Reproductiva del SNS y programas de seguimiento del embarazo, parto, puerperio y atención neonatal",
-                "Test de Apgar, test de Silverman-Anderson, termorregulación neonatal, lactancia materna (iniciativa IHAN) y cribado neonatal (prueba del talón y otoemisiones)"
-            ] },
-            "esp_19": { bloque: "bloque-esp-2", label: "Tema 19", desc: "Atención a la infancia y adolescencia y protección frente al maltrato.", apuntesHTML: "", normativa: [
-                "Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia",
-                "Programa de salud infantil y del adolescente de Castilla y León, curvas de crecimiento (OMS) y protocolos de detección y notificación de sospecha de maltrato infantil"
-            ] },
-            "esp_20": { bloque: "bloque-esp-2", label: "Tema 20", desc: "Salud sexual y reproductiva.", apuntesHTML: "", normativa: [
-                "Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo (modificada por Ley Orgánica 1/2023)",
-                "Programas de anticoncepción, consejo reproductivo, prevención y diagnóstico precoz de infecciones de transmisión sexual (ITS) y atención integral en salud sexual"
-            ] },
-            "esp_21": { bloque: "bloque-esp-2", label: "Tema 21", desc: "Atención enfermera al adulto mayor y geriatría.", apuntesHTML: "", normativa: [
-                "Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
-                "Valoración geriátrica integral (índices de Katz, Barthel, Lawton y Brody; escalas de fragilidad, caídas como Morse o Downton y estado cognitivo como Lobo/MEC)"
-            ] },
-            "esp_22": { bloque: "bloque-esp-2", label: "Tema 22", desc: "Atención a la cronicidad y paciente pluripatológico.", apuntesHTML: "", normativa: [
-                "Estrategia para el Abordaje de la Cronicidad en el Sistema Nacional de Salud y programas de atención a pacientes crónicos complejos y pluripatológicos de Sacyl",
-                "Gestión de casos, estratificación del riesgo poblacional, planes individualizados de cuidados y conciliación terapéutica"
-            ] },
-            "esp_23": { bloque: "bloque-esp-2", label: "Tema 23", desc: "Cuidados paliativos y atención al final de la vida.", apuntesHTML: "", normativa: [
-                "Estrategia en Cuidados Paliativos del Sistema Nacional de Salud y plan/estrategia de cuidados paliativos de Castilla y León",
-                "Control de síntomas refractarios, sedación paliativa, escalas de estado funcional (Karnofsky, PPS) y apoyo emocional y duelo a la familia"
-            ] },
-            "esp_24": { bloque: "bloque-esp-2", label: "Tema 24", desc: "Salud mental y cuidados psiquiátricos.", apuntesHTML: "", normativa: [
-                "Estrategia de Salud Mental del Sistema Nacional de Salud y planes de salud mental de Castilla y León",
-                "Real Decreto 766/1992 y normativa sobre internamiento no voluntario por trastorno psíquico (art. 763 de la Ley 1/2000 de Enjuiciamiento Civil), prevención del suicidio y cuidados psiquiátricos"
-            ] },
-            "esp_25": { bloque: "bloque-esp-2", label: "Tema 25", desc: "Atención a conductas adictivas y drogodependencias.", apuntesHTML: "", normativa: [
-                "Estrategia Nacional sobre Adicciones y normativa y planes autonómicos de Castilla y León sobre prevención y asistencia en drogodependencias y conductas adictivas",
-                "Abordaje de intoxicaciones, síndromes de abstinencia (alcohol, opiáceos, benzodiacepinas, estimulantes), desintoxicación, deshabituación y reducción de daños"
-            ] },
-            "esp_26": { bloque: "bloque-esp-2", label: "Tema 26", desc: "Cuidados en urgencias y emergencias extrahospitalarias.", apuntesHTML: "", normativa: [
-                "Real Decreto 836/2012, de 25 de mayo, por el que se establecen las características técnicas, el equipamiento sanitario y la dotación de personal de los vehículos de transporte sanitario por carretera",
-                "Normativa de transporte sanitario y coordinación de emergencias sanitarias (112/061) de Castilla y León y valoración primaria/secundaria (ABCDE) en emergencias extrahospitalarias"
-            ] },
-            "esp_27": { bloque: "bloque-esp-2", label: "Tema 27", desc: "Soporte vital básico y avanzado y reanimación cardiopulmonar.", apuntesHTML: "", normativa: [
-                "Guías y recomendaciones vigentes del European Resuscitation Council (ERC) / Consejo Español de Resucitación Cardiopulmonar (CERCP) sobre Soporte Vital Básico (SVB) y Avanzado (SVA)",
-                "Real Decreto 365/2009 y normativa autonómica de Castilla y León sobre instalación y uso de desfibriladores externos automatizados (DESA/DEA) fuera del ámbito sanitario"
-            ] },
-            "esp_28": { bloque: "bloque-esp-2", label: "Tema 28", desc: "Atención sanitaria ante catástrofes, incidentes con múltiples víctimas y triaje.", apuntesHTML: "", normativa: [
-                "Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil, y planes de emergencia sanitaria / protección civil de Castilla y León",
-                "Sistemas de triaje extrahospitalario e intrahospitalario (START, Short, Manchester, SET) y organización sectorial (noria de evacuación, Puesto Médico Avanzado) en incidentes con múltiples víctimas"
-            ] },
-            "esp_29": { bloque: "bloque-esp-2", label: "Tema 29", desc: "Cuidados en unidades de cuidados críticos.", apuntesHTML: "", normativa: [
-                "Estándares y recomendaciones de unidades de cuidados intensivos (UCI) y protocolos de prevención de infecciones asociadas a dispositivos invasivos (proyectos Bacteriemia Zero, Neumonía Zero, Resistencia Zero y ITU Zero)",
-                "Monitorización hemodinámica invasiva y no invasiva (PVC, presión arterial invasiva), soporte vasoactivo, ventilación mecánica y cuidados del paciente crítico"
-            ] },
-
-            "esp_30": { bloque: "bloque-esp-3", label: "Tema 30", desc: "Atención al paciente oncológico y tratamientos antineoplásicos.", apuntesHTML: "", normativa: [
-                "Guías de seguridad en la preparación, administración y eliminación de fármacos citostáticos y citotóxicos y prevención y manejo de extravasaciones",
-                "Manejo de toxicidades oncológicas (mucositis, neutropenia febril, náuseas y vómitos inducidos por quimioterapia, radiodermitis) y escalas de toxicidad (CTCAE)"
-            ] },
-            "esp_31": { bloque: "bloque-esp-3", label: "Tema 31", desc: "Cuidados en hematología y hemoterapia.", apuntesHTML: "", normativa: [
-                "Real Decreto 1088/2005, de 16 de septiembre, por el que se establecen los requisitos técnicos y condiciones mínimas de la hemodonación y de los centros y servicios de transfusión",
-                "Normativa de hemovigilancia y trazabilidad transfusional, pruebas pretransfusionales, administración segura de hemoderivados y detección y manejo de reacciones transfusionales"
-            ] },
-            "esp_32": { bloque: "bloque-esp-3", label: "Tema 32", desc: "Cuidados en dermatología y prevención/tratamiento de heridas y UPP.", apuntesHTML: "", normativa: [
-                "Guías y documentos técnicos del Grupo Nacional para el Estudio y Asesoramiento en Úlceras por Presión y Heridas Crónicas (GNEAUPP) y clasificación de lesiones cutáneas relacionadas con la dependencia",
-                "Escalas de valoración del riesgo (Braden, Norton, EMINA), cura en ambiente húmedo, desbridamiento, control de la biopelícula y prevención de lesiones por presión y humedad"
-            ] },
-            "esp_33": { bloque: "bloque-esp-3", label: "Tema 33", desc: "Sondajes, drenajes y nutrición enteral y parenteral.", apuntesHTML: "", normativa: [
-                "Guías de práctica clínica de nutrición enteral y parenteral (SENPE / ESPEN)",
-                "Protocolos de inserción, fijación, permeabilidad, mantenimiento y retirada de sondas nasogástricas/nasoyeyunales, gastrostomías, sondas vesicales y drenajes quirúrgicos"
-            ] },
-            "esp_34": { bloque: "bloque-esp-3", label: "Tema 34", desc: "Ostomías y cuidados de eliminación.", apuntesHTML: "", normativa: [
-                "Protocolos clínicos de marcaje preoperatorio del estoma, valoración del estoma y piel periestomal, selección de dispositivos y educación terapéutica en ostomías digestivas (colostomía, ileostomía) y urológicas (urostomía)",
-                "Abordaje de estreñimiento, incontinencia urinaria y fecal y técnicas de vaciado/irrigación"
-            ] },
-            "esp_35": { bloque: "bloque-esp-3", label: "Tema 35", desc: "Oxigenoterapia, ventilación y cuidados respiratorios.", apuntesHTML: "", normativa: [
-                "Guías clínicas de oxigenoterapia continua y domiciliaria, terapia de alto flujo, ventilación mecánica no invasiva (VMNI) e invasiva (VMI), traqueostomía y aspiración de secreciones",
-                "Sistemas de administración de oxígeno (gafas nasales, mascarilla Venturi, reservorio), humidificación, FiO2 y prevención de neumonía asociada a ventilación mecánica"
-            ] },
-            "esp_36": { bloque: "bloque-esp-3", label: "Tema 36", desc: "Cuidados al paciente con alteraciones sensoriales (visión y audición).", apuntesHTML: "", normativa: [
-                "Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social (accesibilidad universal y ajustes razonables)",
-                "Protocolos de comunicación adaptada, prevención de caídas y seguridad ambiental en pacientes con hipoacusia/sordera o baja visión/ceguera, glaucoma, cataratas, retinopatía y vértigo"
-            ] },
-            "esp_37": { bloque: "bloque-esp-3", label: "Tema 37", desc: "Atención al paciente con enfermedades infecciosas y transmisibles.", apuntesHTML: "", normativa: [
-                "Real Decreto 2210/1995 y protocolos de vigilancia y alerta epidemiológica y control de enfermedades transmisibles del SNS y de Castilla y León",
-                "Medidas de aislamiento según mecanismo de transmisión, quimioprofilaxis y profilaxis posexposición, vacunación dirigida y manejo clínico-epidemiológico de infecciones"
-            ] },
-            "esp_38": { bloque: "bloque-esp-3", label: "Tema 38", desc: "Dolor: valoración, escalas y manejo farmacológico y no farmacológico.", apuntesHTML: "", normativa: [
-                "Escalera analgésica de la OMS y guías de práctica clínica de valoración y manejo del dolor agudo, crónico, nociceptivo y neuropático",
-                "Escalas validadas de intensidad del dolor (EVA, Escala Numérica, Escala Verbal, escala de faces, PAINAD/ Abbey para deterioro cognitivo) y medidas farmacológicas y no farmacológicas"
-            ] },
-            "esp_39": { bloque: "bloque-esp-3", label: "Tema 39", desc: "Pruebas diagnósticas, toma de muestras y preparación del paciente.", apuntesHTML: "", normativa: [
-                "Procedimientos normalizados de trabajo (PNT) de obtención, identificación inequívoca, conservación, transporte y cadena de custodia de muestras biológicas (sangre, orina, esputo, heces, exudados, cultivos)",
-                "Preparación física, farmacológica y de ayuno del paciente para pruebas de imagen, endoscopia, punción lumbar, biopsia o pruebas funcionales"
-            ] },
-            "esp_40": { bloque: "bloque-esp-3", label: "Tema 40", desc: "Atención en consulta de enfermería y continuidad asistencial.", apuntesHTML: "", normativa: [
-                "Ley 16/2003, de 28 de mayo, de cohesión y calidad del SNS (continuidad asistencial y coordinación sociosanitaria) y normativa de organización de la consulta de enfermería en Sacyl",
-                "Informes de continuidad de cuidados al alta hospitalaria o derivación entre Atención Primaria y Atención Hospitalaria, agenda de consulta y seguimiento enfermero"
-            ] },
-            "esp_41": { bloque: "bloque-esp-3", label: "Tema 41", desc: "Metodología de investigación en enfermería y práctica basada en la evidencia.", apuntesHTML: "", normativa: [
-                "Ley 14/2007, de 3 de julio, de Investigación biomédica y normativa sobre comités de ética de la investigación con medicamentos (CEIm) y consentimiento en investigación",
-                "Diseños epidemiológicos y de investigación (observacionales, ensayos clínicos, revisiones sistemáticas y metaanálisis), metodología PICO, niveles de evidencia y grados de recomendación (GRADE/SIGN) y lectura crítica"
-            ] },
-            "esp_42": { bloque: "bloque-esp-3", label: "Tema 42", desc: "Exploración funcional, pruebas complementarias y registros clínicos.", apuntesHTML: "", normativa: [
-                "Ley 41/2002, de 14 de noviembre (arts. 14 a 19: requisitos, contenido, conservación y acceso a la historia clínica y registros sanitarios)",
-                "Técnicas de exploración física (inspección, palpación, percusión, auscultación), valoración de constantes vitales y parámetros funcionales e interpretación básica de pruebas complementarias (analítica, ECG, radiología)"
-            ] },
-            "esp_43": { bloque: "bloque-esp-3", label: "Tema 43", desc: "Inmovilizaciones, vendajes y técnicas de soporte musculoesquelético.", apuntesHTML: "", normativa: [
-                "Protocolos de enfermería traumatológica y de urgencias sobre vendajes (circular, espiral, en espiga, en ocho, compresivo, funcional), férulas de yeso/fibra y cabestrillos",
-                "Vigilancia de perfusión, sensibilidad, movilidad y síndrome compartimental en miembros inmovilizados y prevención de lesiones cutáneas por presión bajo vendaje/yeso"
-            ] },
-            "esp_44": { bloque: "bloque-esp-3", label: "Tema 44", desc: "Cirugía menor, suturas y curas en atención sanitaria.", apuntesHTML: "", normativa: [
-                "Protocolos de cirugía menor ambulatoria en Atención Primaria y urgencias, asepsia quirúrgica, anestesia local (lidocaína/mepivacaína, cálculo de dosis máxima y sin vasoconstrictor en zonas acras)",
-                "Técnicas de hemostasia, sutura cutánea (puntos simples, colchonero, sutura intradérmica, adhesivos tisulares), retirada de puntos según localización anatómica y profilaxis antitetánica"
-            ] },
-            "esp_45": { bloque: "bloque-esp-3", label: "Tema 45", desc: "Teleenfermería, sistemas de información sanitaria y salud digital.", apuntesHTML: "", normativa: [
-                "Reglamento (UE) 2016/679 (RGPD), Ley Orgánica 3/2018 (LOPDGDD) y Real Decreto 311/2022 (Esquema Nacional de Seguridad) aplicados a la salud digital y sistemas de información sanitaria",
-                "Historia clínica electrónica, receta electrónica, sistemas de información de Sacyl (Medora, Jimena), teleconsulta, telemonitorización/teleenfermería y ciberseguridad en entornos sanitarios"
-            ] }
+            "gen_1": { bloque: "bloque-gen", label: "Tema 1", desc: "Estructura de la Consejería de Sanidad. Reglamento de la Gerencia Regional de Salud de Castilla y León. Estructura orgánica de los Servicios Centrales y Periféricos de la Gerencia Regional de Salud.", apuntesHTML: "", normativa: [] },
+            "gen_2": { bloque: "bloque-gen", label: "Tema 2", desc: "Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del personal estatuario del Servicio de Salud de Castilla y León: Clasificación del personal estatutario. Provisión de plazas, selección y promoción interna. Adquisición y pérdida de la condición de personal estatutario fijo. Derechos y deberes. Ley 8/2010, de 30 de agosto de Ordenación del Sistema de Salud de Castilla y León.", apuntesHTML: "", normativa: [] },
+            "gen_3": { bloque: "bloque-gen", label: "Tema 3", desc: "Ley 41/2002, de 14 de noviembre, básica reguladora de la Autonomía del Paciente y de derechos y obligaciones en materia de información y documentación clínica: Autonomía de decisión. Intimidad y confidencialidad, protección de datos, secreto profesional. Derecho a la información. Derechos relativos a la documentación sanitaria.", apuntesHTML: "", normativa: [] },
+            "gen_4": { bloque: "bloque-gen", label: "Tema 4", desc: "Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud. Ley Orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales. Decreto 101/2005, de 22 de diciembre por el que se regula la Historia Clínica en Castilla y León.", apuntesHTML: "", normativa: [] },
+            "gen_5": { bloque: "bloque-gen", label: "Tema 5", desc: "El Plan en gestión de la calidad y seguridad del paciente de la Gerencia Regional de Salud de Castilla y León. Dimensiones de la calidad asistencial. El ciclo de evaluación y mejora continua. La gestión de la calidad a través de la gestión por procesos. La seguridad de los pacientes. Eventos adversos más frecuentes. Prácticas seguras de evidencia demostrada en la prevención de eventos adversos asociados a los cuidados. Sistemas de notificación.", apuntesHTML: "", normativa: [] },
+            "gen_6": { bloque: "bloque-gen", label: "Tema 6", desc: "La responsabilidad profesional. Código deontológico. Principios fundamentales de la Bioética: Dilemas éticos. Normas legales de ámbito profesional. Ausencia de capacidad en el paciente. Instrucciones previas: normativa y procedimiento en Castilla y León. Comités de ética asistencial: normativa y procedimiento en Castilla y León. Comités de ética en la investigación clínica y ética de la investigación.", apuntesHTML: "", normativa: [] },
+            "gen_7": { bloque: "bloque-gen", label: "Tema 7", desc: "Programas de Salud y Guías de Práctica Clínica de la Gerencia Regional de Salud de Castilla y León. Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos laborales: Objeto, ámbito de aplicación y definiciones. Derechos y obligaciones.", apuntesHTML: "", normativa: [] },
+            "gen_8": { bloque: "bloque-gen", label: "Tema 8", desc: "Sistemas de información utilizados en Atención Especializada y Atención Primaria: historia clínica. Registros específicos de Actividad de Enfermería. Clasificaciones Internacionales de Problemas de Salud (CIAP-2, CIE-11 y NANDA). Características generales.", apuntesHTML: "", normativa: [] },
+            "gen_9": { bloque: "bloque-gen", label: "Tema 9", desc: "Marco normativo estatal para la no discriminación por razón de orientación sexual e identidad de género. Las políticas de igualdad y no discriminación en Castilla y León. Igualdad de género: Medidas contra la violencia de género; especial referencia respecto de la función pública. Discapacidad y dependencia.", apuntesHTML: "", normativa: [] },
+            "esp_1": { bloque: "bloque-esp-1", label: "Tema 1", desc: "Metodología de Enfermería: Fases del Proceso de Enfermería. Valoración diagnóstica según Patrones Funcionales de Marjory Gordon. Diagnósticos de Enfermería: Concepto y tipos según taxonomía NANDA. Planificación de los cuidados enfermeros: Resultados e Intervenciones (NOC y NIC).", apuntesHTML: "", normativa: [] },
+            "esp_2": { bloque: "bloque-esp-1", label: "Tema 2", desc: "Metodología de Investigación: Diseño, recogida y análisis. Técnicas cuantitativas y cualitativas. Estructura metodológica de un trabajo científico y sus fases: conceptual, de diseño y planificación, empírica, analítica y de difusión.", apuntesHTML: "", normativa: [] },
+            "esp_3": { bloque: "bloque-esp-1", label: "Tema 3", desc: "Investigación básica en enfermería: Estudios de identificación y priorización de problemas. Investigación enfermería aplicada: Estudios descriptivos y diseños de investigación en el campo del diagnóstico de enfermería.", apuntesHTML: "", normativa: [] },
+            "esp_4": { bloque: "bloque-esp-1", label: "Tema 4", desc: "Estadística Descriptiva. Tipos de distribución y parámetros que la definen. Estadística inferencial: Intervalos de confianza. Los tests de hipótesis.", apuntesHTML: "", normativa: [] },
+            "esp_5": { bloque: "bloque-esp-1", label: "Tema 5", desc: "Epidemiología: Concepto. El método epidemiológico. Diseños epidemiológicos. Situación epidemiológica actual de las enfermedades de la gripe, del sida y de la infección nosocomial en la población española. Sistema Nacional de Vigilancia Epidemiológica. Enfermedades de declaración obligatoria.", apuntesHTML: "", normativa: [] },
+            "esp_6": { bloque: "bloque-esp-1", label: "Tema 6", desc: "Demografía Sanitaria: Concepto y tendencias de la población española. Indicadores demográficos y su utilidad para el trabajo enfermero: Natalidad, fecundidad, mortalidad, migraciones, crecimiento vegetativo.", apuntesHTML: "", normativa: [] },
+            "esp_7": { bloque: "bloque-esp-1", label: "Tema 7", desc: "Salud Pública: Concepto. Salud y Enfermedad: Concepto. Determinantes de la salud. Indicadores de salud por edad y sexo: Morbilidad, mortalidad, letalidad y esperanza de vida. Situación epidemiológica actual en la población española de los siguientes problemas de salud: tabaquismo, obesidad, consumo de alcohol, hipertensión arterial y colesterol elevado. Elementos de priorización: Magnitud, trascendencia, vulnerabilidad y coste.", apuntesHTML: "", normativa: [] },
+            "esp_8": { bloque: "bloque-esp-1", label: "Tema 8", desc: "Prevención y promoción de la salud: Concepto. Detección precoz de problemas de salud: Concepto. Factores de riesgo para la salud en las distintas etapas de la vida (infancia, adolescencia, adulto y anciano): Identificación de factores de riesgo y cuidados enfermeros.", apuntesHTML: "", normativa: [] },
+            "esp_9": { bloque: "bloque-esp-1", label: "Tema 9", desc: "Inmunizaciones: Concepto. Clasificación y tipos de vacunas. Contraindicaciones. Complicaciones. Conservación, administración y pautas de vacunación. Calendario de vacunaciones en Castilla y León.", apuntesHTML: "", normativa: [] },
+            "esp_10": { bloque: "bloque-esp-1", label: "Tema 10", desc: "Educación para la Salud individual, grupal y comunitaria: Concepto, metodología y técnicas didácticas. Técnicas de Educación para la Salud para el fomento del autocuidado y promoción de la salud del paciente, cuidador principal y familia.", apuntesHTML: "", normativa: [] },
+            "esp_11": { bloque: "bloque-esp-1", label: "Tema 11", desc: "Estrategia de promoción de la salud y de prevención en el Sistema nacional de Salud. Criterios para la elaboración de Programas de Educación para la Salud. Grupos de autoayuda: Concepto. Formación de Agentes de Salud. Participación comunitaria.", apuntesHTML: "", normativa: [] },
+            "esp_12": { bloque: "bloque-esp-1", label: "Tema 12", desc: "Técnicas y habilidades de comunicación y relación interpersonal. Trabajo en equipo. Entrevista clínica: Concepto y características. Identificación de necesidades de apoyo emocional y psicológico al paciente, cuidador principal y familia.", apuntesHTML: "", normativa: [] },
+            "esp_13": { bloque: "bloque-esp-1", label: "Tema 13", desc: "Higiene en centros sanitarios: Conceptos generales. Antisépticos. Desinfectantes. Esterilización. Preparación y tipos de material a esterilizar, métodos de esterilización. Manipulación y conservación del material a esterilizar, métodos de esterilización. Manipulación y conservación del material estéril. Infección nosocomial. Medidas preventivas. Aislamiento hospitalario: Concepto, tipos y descripción. Gestión de residuos sanitarios.", apuntesHTML: "", normativa: [] },
+            "esp_14": { bloque: "bloque-esp-1", label: "Tema 14", desc: "Desarrollo de la conducta humana: Etapas del desarrollo. Tipos de personalidad. Hábitos. Motivación. Factores socioculturales: Su incidencia en la salud.", apuntesHTML: "", normativa: [] },
+            "esp_15": { bloque: "bloque-esp-1", label: "Tema 15", desc: "Valoración y cuidados de enfermería en los problemas psicosociales y de adaptación del paciente hospitalizado.", apuntesHTML: "", normativa: [] },
+            "esp_16": { bloque: "bloque-esp-2", label: "Tema 16", desc: "Sexualidad. Reproducción. Métodos anticonceptivos. Prevención de enfermedades de transmisión sexual.", apuntesHTML: "", normativa: [] },
+            "esp_17": { bloque: "bloque-esp-2", label: "Tema 17", desc: "Valoración y cuidados de enfermería en la mujer gestante: Alimentación, higiene y cambios fisiológicos. Educación maternal. Problemas más frecuentes durante la gestación: Aborto, placenta previa, desprendimiento prematuro de placenta, diabetes gestacional, incompatibilidad de Rh. Valoración y cuidados de enfermería en la puérpera: Cambios fisiológicos y psicológicos. Lactancia natural. Atención de enfermería a las urgencias obstétrico-ginecológicas.", apuntesHTML: "", normativa: [] },
+            "esp_18": { bloque: "bloque-esp-2", label: "Tema 18", desc: "Valoración y cuidados de enfermería del niño sano de cero a catorce años. Pruebas metabólicas. Etapas del desarrollo infantil. Parámetros de desarrollo y crecimiento. Respuesta evolutiva. Medidas para el fomento de la salud en las diferentes etapas: Higiene, alimentación y nutrición, dentición. Higiene y Salud Bucodental: Prevención de caries. Prevención de accidentes infantiles. Atención de enfermería a las urgencias pediátricas: Valoración inicial, RCP infantil, niño politraumatizado.", apuntesHTML: "", normativa: [] },
+            "esp_19": { bloque: "bloque-esp-2", label: "Tema 19", desc: "Valoración y cuidados de enfermería del niño enfermo. Recién nacido de bajo peso y prematuro. Crisis convulsivas en los niños. Insuficiencia respiratoria aguda. Problemas gastrointestinales agudos: gastroenteritis aguda (GEA). Deshidratación. Procedimientos y técnicas de enfermería. Problemas derivados del ingreso del niño en el hospital.", apuntesHTML: "", normativa: [] },
+            "esp_20": { bloque: "bloque-esp-2", label: "Tema 20", desc: "Valoración y cuidados de enfermería en pacientes con procesos infectocontagiosos: Hepatitis, tuberculosis, SIDA, meningitis. Procedimientos y técnicas de enfermería. Medidas de prevención y control.", apuntesHTML: "", normativa: [] },
+            "esp_21": { bloque: "bloque-esp-2", label: "Tema 21", desc: "Valoración y cuidados de enfermería en el anciano. Principales cambios en el proceso de envejecimiento: Fisiológicos, psicológicos y sociales y patológicos. Valoración geriátrica integral: Clínica, funcional, mental y social. Plan Gerontológico Nacional: Generalidades.", apuntesHTML: "", normativa: [] },
+            "esp_22": { bloque: "bloque-esp-2", label: "Tema 22", desc: "Grandes síndromes geriátricas: Caídas, inmovilismo, incontinencia. Prevención de accidentes y deterioro cognitivo en el anciano. Hábitos dietéticos. Orientación para el autocuidado. El apoyo al cuidador principal y familia.", apuntesHTML: "", normativa: [] },
+            "esp_23": { bloque: "bloque-esp-2", label: "Tema 23", desc: "Valoración y cuidados de enfermería en el enfermo terminal. Cuidados de enfermería en los principales problemas. Dolor: Características y escalas de medida. Duelo: Tipo y manifestaciones. Apoyo al cuidador principal y familia.", apuntesHTML: "", normativa: [] },
+            "esp_24": { bloque: "bloque-esp-2", label: "Tema 24", desc: "Valoración y cuidados de enfermería a personas con problemas de salud mental: Alzheimer. Otras alteraciones psíquicas: cuadros de angustia/ansiedad, hipocondría y depresión. Prevención y control ante el riesgo del suicidio. Valoración de la situación familiar y social. El apoyo al cuidador principal y familia. Atención de enfermería a las urgencias psiquiátricas: Suicidio, agitación psicomotriz.", apuntesHTML: "", normativa: [] },
+            "esp_25": { bloque: "bloque-esp-2", label: "Tema 25", desc: "Plan Nacional de Drogas: Generalidades. Descripción de las principales drogodependencias: Tabaco, Alcohol, Cocaína, Heroína y Cannabis. Sintomatología y tratamiento en la urgencia.", apuntesHTML: "", normativa: [] },
+            "esp_26": { bloque: "bloque-esp-2", label: "Tema 26", desc: "Malos Tratos: Detección y prevención en el niño, la mujer y el anciano. Guía clínica de actuación sanitaria frente a la violencia de género.", apuntesHTML: "", normativa: [] },
+            "esp_27": { bloque: "bloque-esp-2", label: "Tema 27", desc: "Urgencias y emergencia: Concepto. Valoración y cuidados de enfermería ante situaciones críticas. Politraumatizados, quemados, shock, intoxicaciones agudas. Parada cardiorrespiratoria: Definición y medidas de actuación. Reanimación cardiopulmonar básica y avanzada. Cuidados postresucitación.", apuntesHTML: "", normativa: [] },
+            "esp_28": { bloque: "bloque-esp-2", label: "Tema 28", desc: "Priorización y triaje en situaciones de múltiples víctimas y catástrofes.", apuntesHTML: "", normativa: [] },
+            "esp_29": { bloque: "bloque-esp-2", label: "Tema 29", desc: "Proceso de Atención al Paciente Pluripatológico Complejo. Actividades de los subprocesos: Generalidades. Actuación e intervención de la Enfermería en cada una de las fases de los subprocesos.", apuntesHTML: "", normativa: [] },
+            "esp_30": { bloque: "bloque-esp-2", label: "Tema 30", desc: "Clasificación general de los medicamentos. Absorción y eliminación de los fármacos. Toxicidad y efectos colaterales. Farmacovigilancia. Condiciones de conservación de los medicamentos. Farmacología en urgencias.", apuntesHTML: "", normativa: [] },
+            "esp_31": { bloque: "bloque-esp-3", label: "Tema 31", desc: "Administración de medicamentos. Precauciones previas a la administración de un fármaco. Vías de administración: Definición y tipos. Puntos de elección, técnicas y problemas más frecuentes. Cálculo de dosis.", apuntesHTML: "", normativa: [] },
+            "esp_32": { bloque: "bloque-esp-3", label: "Tema 32", desc: "Alimentación y nutrición: Concepto y diferenciación. Clasificación de los alimentos. Elaboración de dietas. Dietas terapéuticas. Valoración y cuidados de enfermería a personas con problemas de desnutrición, deshidratación, anorexia, bulimia y obesidad.", apuntesHTML: "", normativa: [] },
+            "esp_33": { bloque: "bloque-esp-3", label: "Tema 33", desc: "Valoración y cuidados de enfermería en personas con nutrición enteral y parenteral. Técnicas de administración. Protocolos de actuación.", apuntesHTML: "", normativa: [] },
+            "esp_34": { bloque: "bloque-esp-3", label: "Tema 34", desc: "Valoración y cuidados de enfermería a personas con problemas neurológicos: Accidente cerebrovascular, epilepsia. Otros problemas del sistema nervioso: esclerosis múltiple y lateral amiotrófica, coma. Procedimientos y técnicas de enfermería. Atención de enfermería a las urgencias neurológicas: traumatismo craneoencefálico, síndromes medulares.", apuntesHTML: "", normativa: [] },
+            "esp_35": { bloque: "bloque-esp-3", label: "Tema 35", desc: "Valoración y cuidados de enfermería a personas con problemas respiratorios: Insuficiencia respiratoria aguda, enfermedad pulmonar obstructiva crónica. Otros problemas broncopulmonares: tromboembolismo pulmonar, asma. Procedimientos de enfermería: Oxigenoterapia, drenaje torácico, broncoscopia, aerosolterapia. Cuidados de enfermería a personas con vías aéreas artificiales: Intubación endotraqueal y traqueostomías. Atención de enfermería a las urgencias broncopulmonares: Disnea, crisis asmática, EPOC reagudizado, tromboembolismo pulmonar, hemóptisis.", apuntesHTML: "", normativa: [] },
+            "esp_36": { bloque: "bloque-esp-3", label: "Tema 36", desc: "Valoración y cuidados de enfermería a personas con problemas cardiovasculares: Insuficiencia cardiaca, síndrome coronario agudo, hipertensión arterial. Otros problemas cardiovasculares: pericarditis aguda, aneurisma aórtico y arterioesclerosis de las extremidades inferiores. Procedimientos y técnicas de enfermería. Atención de enfermería a las urgencias cardiovasculares: crisis hipertensiva.", apuntesHTML: "", normativa: [] },
+            "esp_37": { bloque: "bloque-esp-3", label: "Tema 37", desc: "Valoración y cuidados de enfermería a personas con problemas en el sistema renal: Insuficiencia renal aguda. Otros problemas renales y urológicos: infección urinaria, prostatitis, cáncer de próstata, litiasis renoureteral. Cateterismo vesical: Concepto, indicaciones y contraindicaciones del sondaje vesical. Tratamiento sustitutivo de la función renal: Diálisis peritoneal. Hemodiálisis. Trasplante. Cuidados de enfermería. Atención a las urgencias nefrourológicas: síndrome nefrótico, retención urinaria aguda, traumatismos renales.", apuntesHTML: "", normativa: [] },
+            "esp_38": { bloque: "bloque-esp-3", label: "Tema 38", desc: "Valoración y cuidados de enfermería a personas con problemas endocrinológicos: Diabetes y sus complicaciones, bocio, hipotiroidismo, hipertiroidismo. Procedimientos y técnicas de enfermería.", apuntesHTML: "", normativa: [] },
+            "esp_39": { bloque: "bloque-esp-3", label: "Tema 39", desc: "Valoración y cuidados de enfermería a personas con problemas en el sistema músculo-esquelético. Principales enfermedades del aparato locomotor: Osteoporosis, tumores óseos, artrosis y artritis reumatoide. Traumatismos músculo- esqueléticos: fractura, amputación, esguince y luxación. Procedimientos de enfermería: Vendajes, inmovilizaciones.", apuntesHTML: "", normativa: [] },
+            "esp_40": { bloque: "bloque-esp-3", label: "Tema 40", desc: "Valoración y cuidados de enfermería a personas con problemas gastrointestinales: Abdomen agudo, úlcera gastroduodenal. Otros problemas gastrointestinales: Gastritis, obstrucción intestinal, cáncer colorrectal. Procedimientos y técnicas de enfermería: Sondaje nasogástrico, lavado gástrico. Atención a las urgencias digestivas: apendicitis aguda y hemorragias digestivas.", apuntesHTML: "", normativa: [] },
+            "esp_41": { bloque: "bloque-esp-3", label: "Tema 41", desc: "Valoración de enfermería a personas con problemas hematológicos: Anemias, síndromes hemorrágicos, Insuficiencias medulares. Transfusiones.", apuntesHTML: "", normativa: [] },
+            "esp_42": { bloque: "bloque-esp-3", label: "Tema 42", desc: "Valoración y cuidados de enfermería en los principales problemas oftalmológicos: Miopía, hipermetropía, orzuelo, blefaritis, conjuntivitis, queratitis, glaucoma, retinopatía diabética, desprendimientos de retina y cataratas. Procedimientos y técnicas de enfermería: aplicación de gotas y pomadas oculares, irrigación del ojo, recogida de muestras conjuntivales. Valoración y cuidados de enfermería en los principales problemas otorrinolaringológicos: Otitis, presbiacusias, enfermedad de Meniere, sinusitis. Procedimientos y técnicas de enfermería: acumetría, audiometría, recogida de frotis nasal.", apuntesHTML: "", normativa: [] },
+            "esp_43": { bloque: "bloque-esp-3", label: "Tema 43", desc: "Valoración y cuidados de enfermería a personas con problemas oncológicos. La enfermedad neoplásica: generalidades. Métodos de tratamiento y sus cuidados: cirugía, radioterapia y quimioterapia. Medicamentos antineoplásicos: Clasificación y efectos secundarios. Medicamentos coadyuvantes. Manipulación de medicamentos citostáticos.", apuntesHTML: "", normativa: [] },
+            "esp_44": { bloque: "bloque-esp-3", label: "Tema 44", desc: "Valoración y cuidados de enfermería del paciente quirúrgico: Preoperatorio, intraoperatorio y posquirúrgico. Cirugía MayorAmbulatoria y Cirugía Menor. Procedimientos de enfermería: Drenajes, curas y suturas.", apuntesHTML: "", normativa: [] },
+            "esp_45": { bloque: "bloque-esp-3", label: "Tema 45", desc: "Valoración y cuidados de enfermería a personas con problemas en la piel. Cuidados generales de la piel. Valoración integral del deterioro de la integridad cutánea. Valoración y cuidados de enfermería en las úlceras por presión: Concepto, factores de riesgo, localización. Procesos de formación y estadios. Escalas Braden, Norton modificada y EMINA. Medidas de prevención y tratamiento: Tipos de apósitos y materiales más utilizados.", apuntesHTML: "", normativa: [] }
         };
 
         let examenesRealesCargados = [];
@@ -694,7 +509,7 @@ let modalidadActual = 'libre';
         let estadisticasExamenes = {};
         let historialPreguntas = {};
         let preguntasFalladasHistorial = [];
-        let registroDiario = { fecha: new Date().toISOString().slice(0, 10), total: 0 };
+        let registroDiario = { fecha: fechaLocalHoy(), total: 0 };
 
         let preguntasActivas = [];
         let indiceActual = 0;
@@ -1308,23 +1123,53 @@ let modalidadActual = 'libre';
             iniciarCronometrosQuiz();
         }
 
-        function solicitarPermisoNotificaciones() {
-            if ("Notification" in window) {
-                Notification.requestPermission().then(permission => {
-                    if (permission === "granted") new Notification("ENFOPOS - LAAF", { body: "Notificaciones activadas con éxito." });
-                });
+        function fechaLocalHoy() {
+            const d = new Date();
+            return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+        }
+        function actualizarDiaSiCambio() {
+            const hoy = fechaLocalHoy();
+            if (registroDiario.fecha !== hoy) {
+                registroDiario = { fecha: hoy, total: 0 };
+                localStorage.setItem(`enfopos_diario_${modalidadActual}`, JSON.stringify(registroDiario));
             }
         }
-
+        function solicitarPermisoNotificaciones() {
+            localStorage.setItem('enfopos_avisos_activados', '1');
+            if (!('Notification' in window) || !window.isSecureContext) {
+                alert('Recordatorio activado dentro de ENFOPOS. Para avisos del navegador, abre la web en HTTPS o localhost. Los avisos solo se muestran mientras la página está abierta.');
+                return;
+            }
+            Notification.requestPermission().then(permission => {
+                alert(permission === 'granted' ? 'Avisos activados mientras ENFOPOS esté abierta.' : 'Recordatorio dentro de ENFOPOS activado. El navegador no ha autorizado notificaciones.');
+                verificarMetaDiariaUI();
+            });
+        }
+        function comprobarAvisoDiario() {
+            actualizarDiaSiCambio();
+            verificarMetaDiariaUI();
+            if (localStorage.getItem('enfopos_avisos_activados') !== '1' || registroDiario.total >= 50) return;
+            const hoy = fechaLocalHoy();
+            if (localStorage.getItem('enfopos_ultimo_aviso') === hoy) return;
+            if (document.visibilityState !== 'visible') return;
+            localStorage.setItem('enfopos_ultimo_aviso', hoy);
+            if ('Notification' in window && window.isSecureContext && Notification.permission === 'granted') {
+                new Notification('ENFOPOS: objetivo diario', {body: `Te faltan ${50-registroDiario.total} preguntas para completar las 50 de hoy.`});
+            }
+        }
+        setInterval(comprobarAvisoDiario, 60000);
+        document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') comprobarAvisoDiario(); });
         function verificarMetaDiariaUI() {
             const banner = document.getElementById('banner-meta-diaria');
             const contadorResumen = document.getElementById('contador-hoy-resumen');
+            actualizarDiaSiCambio();
             if (contadorResumen) contadorResumen.textContent = registroDiario.total;
             if (registroDiario.total < 50) banner.classList.remove('hidden');
             else banner.classList.add('hidden');
         }
 
         function registrarPreguntaRespondidaDiaria() {
+            actualizarDiaSiCambio();
             registroDiario.total++;
             localStorage.setItem(`enfopos_diario_${modalidadActual}`, JSON.stringify(registroDiario));
             verificarMetaDiariaUI();
@@ -1336,7 +1181,7 @@ let modalidadActual = 'libre';
             historialPreguntas = JSON.parse(localStorage.getItem(`enfopos_historial_preguntas_${modalidadActual}`) || '{}');
             preguntasFalladasHistorial = JSON.parse(localStorage.getItem(`enfopos_falladas_${modalidadActual}`) || '[]');
 
-            let hoyStr = new Date().toISOString().slice(0, 10);
+            let hoyStr = fechaLocalHoy();
             registroDiario = JSON.parse(localStorage.getItem(`enfopos_diario_${modalidadActual}`) || `{"fecha": "${hoyStr}", "total": 0}`);
             if (registroDiario.fecha !== hoyStr) {
                 registroDiario = { fecha: hoyStr, total: 0 };
@@ -1353,7 +1198,7 @@ let modalidadActual = 'libre';
             estadisticasExamenes = {};
             historialPreguntas = {};
             preguntasFalladasHistorial = [];
-            const hoyStr = new Date().toISOString().slice(0, 10);
+            const hoyStr = fechaLocalHoy();
             registroDiario = { fecha: hoyStr, total: 0 };
 
             localStorage.removeItem(`enfopos_stats_${modalidadActual}`);
@@ -2127,3 +1972,4 @@ let modalidadActual = 'libre';
     </script>
 </body>
 </html>
+
