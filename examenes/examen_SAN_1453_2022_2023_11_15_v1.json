@@ -28,7 +28,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_5"
+      "temaId": "esp_6"
     },
     {
       "numero": 3,
@@ -54,7 +54,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_8"
+      "temaId": "esp_30"
     },
     {
       "numero": 5,
@@ -67,7 +67,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_5"
+      "temaId": "esp_8"
     },
     {
       "numero": 6,
@@ -80,7 +80,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_8"
+      "temaId": "esp_31"
     },
     {
       "numero": 7,
@@ -93,7 +93,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_22",
+      "temaId": "esp_29",
       "explicacion": "Respuesta oficial A. Pregunta histórica basada en la Estrategia de Atención al Paciente Crónico de Castilla y León. La respuesta oficial A se mantiene para el documento citado; no se ha acreditado aquí una sustitución documental concreta que cambie la opción correcta. Referencia: Estrategia de Atención al Paciente Crónico de Castilla y León, documento citado en el examen."
     },
     {
@@ -107,7 +107,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_41"
+      "temaId": "esp_5"
     },
     {
       "numero": 9,
@@ -120,7 +120,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "gen_7",
+      "temaId": "gen_5",
       "explicacion": "Respuesta oficial B. La pregunta se refiere expresamente al modelo EFQM 2020; las características de esa edición deben contestarse conforme a su texto histórico. La respuesta oficial B no se sustituye por una edición posterior sin cotejo del modelo actualizado. Referencia: EFQM, Modelo EFQM 2020, edición expresamente citada en el cuestionario."
     },
     {
@@ -134,7 +134,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_4"
+      "temaId": "esp_10"
     },
     {
       "numero": 11,
@@ -147,7 +147,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_16"
+      "temaId": "esp_34"
     },
     {
       "numero": 12,
@@ -160,7 +160,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_37"
+      "temaId": "esp_16"
     },
     {
       "numero": 13,
@@ -173,7 +173,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_9"
+      "temaId": "esp_35"
     },
     {
       "numero": 14,
@@ -186,7 +186,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_11"
+      "temaId": "esp_36"
     },
     {
       "numero": 15,
@@ -199,7 +199,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_15"
+      "temaId": "esp_37"
     },
     {
       "numero": 16,
@@ -212,7 +212,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_5"
+      "temaId": "esp_6"
     },
     {
       "numero": 17,
@@ -225,7 +225,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_41"
+      "temaId": "esp_5"
     },
     {
       "numero": 18,
@@ -238,7 +238,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_40"
+      "temaId": "esp_1"
     },
     {
       "numero": 19,
@@ -265,7 +265,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_37"
+      "temaId": "esp_16"
     },
     {
       "numero": 21,
@@ -278,7 +278,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_37"
+      "temaId": "esp_9"
     },
     {
       "numero": 22,
@@ -304,7 +304,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_17"
+      "temaId": "esp_39"
     },
     {
       "numero": 24,
@@ -317,7 +317,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_21"
+      "temaId": "esp_22"
     },
     {
       "numero": 25,
@@ -330,7 +330,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_5"
+      "temaId": "esp_8"
     },
     {
       "numero": 26,
@@ -343,7 +343,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_34"
+      "temaId": "esp_40"
     },
     {
       "numero": 27,
@@ -356,7 +356,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_22"
+      "temaId": "esp_29"
     },
     {
       "numero": 28,
@@ -369,7 +369,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_5"
+      "temaId": "esp_7"
     },
     {
       "numero": 29,
@@ -382,7 +382,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_5"
+      "temaId": "esp_6"
     },
     {
       "numero": 30,
@@ -395,7 +395,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_4"
+      "temaId": "esp_7"
     },
     {
       "numero": 31,
@@ -408,7 +408,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_4"
+      "temaId": "esp_7"
     },
     {
       "numero": 32,
@@ -421,7 +421,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_5",
+      "temaId": "esp_7",
       "explicacion": "Respuesta oficial D. La pregunta se refiere a la Estrategia de Salud Pública 2022 y al enfoque Una sola salud (One Health). Se conserva la respuesta oficial D y la referencia temporal del examen. Referencia: Ministerio de Sanidad, Estrategia de Salud Pública 2022."
     },
     {
@@ -435,7 +435,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_6",
+      "temaId": "esp_9",
       "explicacion": "Respuesta oficial B. La pregunta reproduce el calendario 2023. En 2026, Castilla y León aplica la Orden SAN/209/2026 (vigente desde 1/4/2026), que incorpora cambios en gripe infantil, VPH en varones y neumococo en mayores. Para tétanos-difteria, el calendario común CISNS 2026 mantiene la dosis de Td alrededor de los 65 años en personas con cinco dosis previas. La respuesta B continúa siendo compatible con esta recomendación. Fuentes: https://www.saludcastillayleon.es/profesionales/es/vacunaciones/nuevo-calendario-vacunaciones-inmunizaciones-toda-vida-cast y https://www.saludcastillayleon.es/profesionales/en/vacunaciones/calendario-comun-vacunacion-inmunizacion-largo-toda-vida-re"
     },
     {
@@ -449,7 +449,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_16"
+      "temaId": "esp_34"
     },
     {
       "numero": 35,
@@ -462,7 +462,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_15"
+      "temaId": "esp_37"
     },
     {
       "numero": 36,
@@ -475,7 +475,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_15"
+      "temaId": "esp_37"
     },
     {
       "numero": 37,
@@ -488,7 +488,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_2"
+      "temaId": "esp_1"
     },
     {
       "numero": 38,
@@ -501,7 +501,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_2"
+      "temaId": "esp_1"
     },
     {
       "numero": 39,
@@ -514,7 +514,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_4"
+      "temaId": "esp_10"
     },
     {
       "numero": 40,
@@ -540,7 +540,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_25",
+      "temaId": "esp_8",
       "explicacion": "Respuesta oficial A. El Plan de Acción sobre Adicciones 2021-2024 es un documento de periodo cerrado. La respuesta oficial A debe interpretarse según ese plan; no implica que sea el plan operativo vigente en 2026. Referencia: Plan de Acción sobre Adicciones 2021-2024, Ministerio de Sanidad / Plan Nacional sobre Drogas."
     },
     {
@@ -554,7 +554,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_25"
+      "temaId": "esp_8"
     },
     {
       "numero": 43,
@@ -567,7 +567,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_8",
+      "temaId": "gen_9",
       "explicacion": "Respuesta oficial C. La pregunta se refiere al Plan de Prevención de la Violencia en el ámbito familiar en Castilla y León 2019-2023. Respuesta oficial C mantenida para el plan histórico; la vigencia de un plan sucesor no se ha verificado en esta revisión. Referencia: Plan de Prevención de la Violencia en el ámbito familiar en Castilla y León 2019-2023."
     },
     {
@@ -581,7 +581,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_8",
+      "temaId": "gen_9",
       "explicacion": "Respuesta oficial C. La pregunta evalúa líneas estratégicas del plan 2019-2023, no necesariamente las de un instrumento posterior. Se mantiene la respuesta oficial C. Referencia: Plan de Prevención de la Violencia en el ámbito familiar en Castilla y León 2019-2023."
     },
     {
@@ -595,7 +595,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_22"
+      "temaId": "esp_29"
     },
     {
       "numero": 46,
@@ -608,7 +608,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_3"
+      "temaId": "esp_8"
     },
     {
       "numero": 47,
@@ -621,7 +621,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_14"
+      "temaId": "esp_38"
     },
     {
       "numero": 48,
@@ -634,7 +634,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_41"
+      "temaId": "esp_2"
     },
     {
       "numero": 49,
@@ -647,7 +647,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_41"
+      "temaId": "esp_5"
     },
     {
       "numero": 50,
@@ -660,7 +660,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_41"
+      "temaId": "esp_4"
     },
     {
       "numero": 51,
@@ -673,7 +673,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_21"
+      "temaId": "esp_22"
     },
     {
       "numero": 52,
@@ -699,7 +699,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "gen_7"
+      "temaId": "gen_5"
     },
     {
       "numero": 54,
@@ -712,7 +712,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_8"
+      "temaId": "esp_30"
     },
     {
       "numero": 55,
@@ -725,7 +725,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_31"
+      "temaId": "esp_41"
     },
     {
       "numero": 56,
@@ -751,7 +751,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_17"
+      "temaId": "esp_39"
     },
     {
       "numero": 58,
@@ -764,7 +764,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_6"
+      "temaId": "esp_9"
     },
     {
       "numero": 59,
@@ -777,7 +777,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_20"
+      "temaId": "esp_43"
     },
     {
       "numero": 60,
@@ -790,7 +790,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_18"
+      "temaId": "esp_26"
     },
     {
       "numero": 61,
@@ -803,7 +803,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_18"
+      "temaId": "esp_26"
     },
     {
       "numero": 62,
@@ -816,7 +816,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_19"
+      "temaId": "esp_26"
     },
     {
       "numero": 63,
@@ -829,7 +829,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_19"
+      "temaId": "esp_26"
     },
     {
       "numero": 64,
@@ -842,7 +842,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_19",
+      "temaId": "esp_26",
       "explicacion": "Respuesta oficial C. La respuesta oficial C se refiere a los objetivos operativos de la guía SACYL citada. No debe atribuirse automáticamente vigencia clínica a todos los objetivos de la edición histórica sin verificar la versión actual. Referencia: SACYL, Guía para la atención de niños y adolescentes con asma, edición citada en el examen."
     },
     {
@@ -856,7 +856,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_19"
+      "temaId": "esp_26"
     },
     {
       "numero": 66,
@@ -869,7 +869,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_13"
+      "temaId": "esp_32"
     },
     {
       "numero": 67,
@@ -882,7 +882,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_36"
+      "temaId": "esp_42"
     },
     {
       "numero": 68,
@@ -895,7 +895,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_9"
+      "temaId": "esp_31"
     },
     {
       "numero": 69,
@@ -922,7 +922,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_6"
+      "temaId": "esp_9"
     },
     {
       "numero": 71,
@@ -975,7 +975,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_7"
+      "temaId": "gen_5"
     },
     {
       "numero": 75,
@@ -988,7 +988,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_19"
+      "temaId": "esp_18"
     },
     {
       "numero": 76,
@@ -1001,7 +1001,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_25"
+      "temaId": "esp_8"
     },
     {
       "numero": 77,
@@ -1014,7 +1014,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_21"
+      "temaId": "esp_22"
     },
     {
       "numero": 78,
@@ -1027,7 +1027,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_22"
+      "temaId": "esp_29"
     },
     {
       "numero": 79,
@@ -1040,7 +1040,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_16"
+      "temaId": "esp_34"
     },
     {
       "numero": 80,
@@ -1067,7 +1067,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_40"
+      "temaId": "esp_10"
     },
     {
       "numero": 82,
@@ -1080,7 +1080,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_26"
+      "temaId": "esp_28"
     },
     {
       "numero": 83,
@@ -1093,7 +1093,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_7"
+      "temaId": "gen_5"
     },
     {
       "numero": 84,
@@ -1106,7 +1106,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_34"
+      "temaId": "esp_37"
     },
     {
       "numero": 85,
@@ -1119,7 +1119,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_10"
+      "temaId": "esp_44"
     },
     {
       "numero": 86,
@@ -1132,7 +1132,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_10"
+      "temaId": "esp_44"
     },
     {
       "numero": 87,
@@ -1145,7 +1145,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_32"
+      "temaId": "esp_45"
     },
     {
       "numero": 88,
@@ -1158,7 +1158,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "esp_32"
+      "temaId": "esp_45"
     },
     {
       "numero": 89,
@@ -1171,7 +1171,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_31"
+      "temaId": "esp_41"
     },
     {
       "numero": 90,
@@ -1184,7 +1184,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_40"
+      "temaId": "esp_10"
     },
     {
       "numero": 91,
@@ -1223,7 +1223,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_32"
+      "temaId": "esp_45"
     },
     {
       "numero": 94,
@@ -1263,7 +1263,7 @@
       ],
       "correcta": 0,
       "letraCorrecta": "a",
-      "temaId": "gen_8"
+      "temaId": "gen_9"
     },
     {
       "numero": 97,
@@ -1276,7 +1276,7 @@
       ],
       "correcta": 1,
       "letraCorrecta": "b",
-      "temaId": "esp_6"
+      "temaId": "esp_9"
     },
     {
       "numero": 98,
@@ -1289,7 +1289,7 @@
       ],
       "correcta": 3,
       "letraCorrecta": "d",
-      "temaId": "esp_30"
+      "temaId": "esp_41"
     },
     {
       "numero": 99,
@@ -1302,7 +1302,7 @@
       ],
       "correcta": 2,
       "letraCorrecta": "c",
-      "temaId": "esp_7"
+      "temaId": "gen_5"
     }
   ]
 }

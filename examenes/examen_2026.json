@@ -114,7 +114,7 @@
   {
     "id": "ex2026_08",
     "parte": "especifica",
-    "temaId": "esp_8",
+    "temaId": "gen_4",
     "temaNombre": "Tema 8. Historia Clínica y Registros",
     "enunciado": "8. Según lo establecido en el Decreto 101/2005, de 22 de diciembre, de la Consejería de Sanidad de la Junta de Castilla y León, ¿quién tiene derecho a acceder a la Historia Clínica?",
     "opciones": [
@@ -130,7 +130,7 @@
   {
     "id": "ex2026_09",
     "parte": "especifica",
-    "temaId": "esp_5",
+    "temaId": "gen_5",
     "temaNombre": "Tema 5. Calidad Asistencial",
     "enunciado": "9. El modelo orientado para la transformación y mejora continua en la calidad y la seguridad en la atención sanitaria a desarrollar en el ámbito de los centros de la Gerencia Regional de Salud de Castilla y León, recogido en el Plan de Gestión y Calidad y Seguridad del Paciente 2022-2026, es:",
     "opciones": [
@@ -194,7 +194,7 @@
   {
     "id": "ex2026_13",
     "parte": "especifica",
-    "temaId": "esp_1",
+    "temaId": "esp_10",
     "temaNombre": "Tema 1. Metodología de Enfermería",
     "enunciado": "13. Un paciente diagnosticado de diabetes mellitus tipo 2 se encuentra en la etapa de 'Contemplación' del Modelo Transteórico de Prochaska y DiClemente frente a la modificación de sus hábitos dietéticos. ¿Cuál debe ser el objetivo prioritario de la intervención enfermera en esta fase?",
     "opciones": [
@@ -1170,7 +1170,7 @@
   {
     "id": "ex2026_74",
     "parte": "especifica",
-    "temaId": "esp_31",
+    "temaId": "esp_30",
     "temaNombre": "Tema 31. Farmacocinética y Niveles Valle",
     "enunciado": "74. En la monitorización farmacocinética de un antimicrobiano de estrecho margen terapéutico (como vancomicina) con solicitud de 'niveles valle', ¿cuándo debe extraer la enfermera la muestra?",
     "opciones": [
@@ -1282,7 +1282,7 @@
   {
     "id": "ex2026_81",
     "parte": "especifica",
-    "temaId": "esp_32",
+    "temaId": "esp_33",
     "temaNombre": "Tema 32. Nutrición Enteral Domiciliaria",
     "enunciado": "81. Señale la indicación correcta para instaurar la Nutrición Enteral Domiciliaria (NED) en un paciente:",
     "opciones": [

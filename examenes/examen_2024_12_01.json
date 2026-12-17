@@ -103,7 +103,7 @@
   },
   {
     "numero": 7,
-    "temaId": "gen_4",
+    "temaId": "gen_2",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -205,7 +205,7 @@
   },
   {
     "numero": 13,
-    "temaId": "esp_18",
+    "temaId": "esp_19",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -239,7 +239,7 @@
   },
   {
     "numero": 15,
-    "temaId": "esp_30",
+    "temaId": "esp_25",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -528,7 +528,7 @@
   },
   {
     "numero": 32,
-    "temaId": "esp_3",
+    "temaId": "esp_2",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -562,7 +562,7 @@
   },
   {
     "numero": 34,
-    "temaId": "esp_22",
+    "temaId": "esp_24",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -579,7 +579,7 @@
   },
   {
     "numero": 35,
-    "temaId": "esp_40",
+    "temaId": "esp_20",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -783,7 +783,7 @@
   },
   {
     "numero": 47,
-    "temaId": "esp_20",
+    "temaId": "esp_13",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -1038,7 +1038,7 @@
   },
   {
     "numero": 62,
-    "temaId": "esp_22",
+    "temaId": "esp_24",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -1055,7 +1055,7 @@
   },
   {
     "numero": 63,
-    "temaId": "esp_22",
+    "temaId": "esp_24",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -1123,7 +1123,7 @@
   },
   {
     "numero": 67,
-    "temaId": "esp_29",
+    "temaId": "esp_21",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -1259,7 +1259,7 @@
   },
   {
     "numero": 75,
-    "temaId": "esp_29",
+    "temaId": "esp_21",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
@@ -1310,7 +1310,7 @@
   },
   {
     "numero": 78,
-    "temaId": "esp_7",
+    "temaId": "esp_3",
     "examenId": "examen_2024_12_01",
     "examenNombre": "Examen Oficial SACYL (01/12/2024 - ORDEN SAN/1918/2022)",
     "origen": "Examen real",
