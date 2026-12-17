@@ -1,7 +1,7 @@
 [
   {
     "id": "efyc_b1_01",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 1,
     "enunciado": "En relación con la organización y los atributos nucleares de la Atención Primaria de Salud (APS) en el Sistema Nacional de Salud y los marcos de Alma-Ata (1978) y Astaná (2018), ¿cuál de las siguientes afirmaciones resulta más precisa y ajustada a su definición operativa?",
     "opciones": [
@@ -19,7 +19,7 @@
   },
   {
     "id": "efyc_b1_02",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 2,
     "enunciado": "Respecto a los programas de cribado poblacional y el abordaje de VIH e ITS en la cartera de servicios de Atención Primaria, señale la afirmación correcta:",
     "opciones": [
@@ -37,7 +37,7 @@
   },
   {
     "id": "efyc_b1_03",
-    "temaId": "esp_3",
+    "temaId": "esp_10",
     "numero": 3,
     "enunciado": "En el marco de la especialidad de Enfermería Familiar y Comunitaria (Orden SAS/1729/2010), ¿qué combinación describe adecuadamente su desarrollo formativo, competencial y asociativo?",
     "opciones": [
@@ -55,7 +55,7 @@
   },
   {
     "id": "efyc_b1_04",
-    "temaId": "esp_3",
+    "temaId": "esp_22",
     "numero": 4,
     "enunciado": "¿Cuál de las siguientes asociaciones entre instrumento de valoración familiar/sociosanitaria y su finalidad principal es correcta?",
     "opciones": [
@@ -73,7 +73,7 @@
   },
   {
     "id": "efyc_b1_05",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 5,
     "enunciado": "Durante una visita domiciliaria en Atención Primaria y la coordinación con Unidades de Hospitalización a Domicilio (UHD), ¿qué secuencia y criterio de actuación son correctos?",
     "opciones": [
@@ -91,7 +91,7 @@
   },
   {
     "id": "efyc_b1_06",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 6,
     "enunciado": "En relación con los principios de la Atención Primaria de Salud y la Ley 14/1986 General de Sanidad, ¿qué aspecto caracteriza la organización territorial en Zonas Básicas de Salud?",
     "opciones": [
@@ -109,7 +109,7 @@
   },
   {
     "id": "efyc_b1_07",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 7,
     "enunciado": "Sobre los programas de cribado en Atención Primaria, ¿qué condición es indispensable para justificar su implantación poblacional?",
     "opciones": [
@@ -127,7 +127,7 @@
   },
   {
     "id": "efyc_b1_08",
-    "temaId": "esp_3",
+    "temaId": "esp_22",
     "numero": 8,
     "enunciado": "Al analizar la estructura y dinámica familiar mediante genograma y ecomapa en consulta comunitaria, ¿qué aporta cada herramienta?",
     "opciones": [
@@ -145,7 +145,7 @@
   },
   {
     "id": "efyc_b1_09",
-    "temaId": "esp_3",
+    "temaId": "esp_22",
     "numero": 9,
     "enunciado": "En el ciclo vital familiar descrito por Duvall, ¿qué utilidad clínica tiene identificar la etapa en la que se encuentra una familia?",
     "opciones": [
@@ -163,7 +163,7 @@
   },
   {
     "id": "efyc_b1_10",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 10,
     "enunciado": "En la visita domiciliaria, ¿qué caracteriza la fase de registro y planificación posterior al encuentro en el hogar?",
     "opciones": [
@@ -181,7 +181,7 @@
   },
   {
     "id": "efyc_b2_01",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 11,
     "enunciado": "Según la Carta de Ottawa para la Promoción de la Salud (1986), ¿cuál de los siguientes conjuntos corresponde íntegramente a sus cinco líneas de acción?",
     "opciones": [
@@ -199,7 +199,7 @@
   },
   {
     "id": "efyc_b2_02",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 12,
     "enunciado": "En relación con las conferencias mundiales de Promoción de la Salud, ¿qué correspondencia entre conferencia y enfoque destacado es correcta?",
     "opciones": [
@@ -217,7 +217,7 @@
   },
   {
     "id": "efyc_b2_03",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 13,
     "enunciado": "En las actividades preventivas y de promoción de estilos de vida en Atención Primaria (EPSP), ¿qué definen correctamente los METs y la Unidad de Bebida Estándar (UBE)?",
     "opciones": [
@@ -235,7 +235,7 @@
   },
   {
     "id": "efyc_b2_04",
-    "temaId": "esp_3",
+    "temaId": "esp_7",
     "numero": 14,
     "enunciado": "En el marco de la Agenda 2030 y los Objetivos de Desarrollo Sostenible (ODS), ¿qué implica el enfoque del ODS 3 en salud pública?",
     "opciones": [
@@ -253,7 +253,7 @@
   },
   {
     "id": "efyc_b2_05",
-    "temaId": "esp_3",
+    "temaId": "esp_11",
     "numero": 15,
     "enunciado": "¿Cuál es el papel principal de iniciativas como la Red Española de Ciudades Saludables (RECS) en la promoción de la salud?",
     "opciones": [
@@ -271,7 +271,7 @@
   },
   {
     "id": "efyc_b2_06",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 16,
     "enunciado": "En relación con los niveles de prevención, el modelo transteórico de Prochaska y DiClemente y el modelo PRECEDE-PROCEED, señale la afirmación correcta:",
     "opciones": [
@@ -289,7 +289,7 @@
   },
   {
     "id": "efyc_b2_07",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 17,
     "enunciado": "Según la Carta de Ottawa, ¿cuáles son prerrequisitos esenciales para la salud?",
     "opciones": [
@@ -307,7 +307,7 @@
   },
   {
     "id": "efyc_b2_08",
-    "temaId": "esp_3",
+    "temaId": "esp_10",
     "numero": 18,
     "enunciado": "Al aplicar el modelo transteórico de Prochaska y DiClemente en la consulta de Educación para la Salud, ¿qué es más adecuado?",
     "opciones": [
@@ -325,7 +325,7 @@
   },
   {
     "id": "efyc_b2_09",
-    "temaId": "esp_3",
+    "temaId": "esp_10",
     "numero": 19,
     "enunciado": "¿Qué caracteriza la fase PROCEED dentro del modelo PRECEDE-PROCEED?",
     "opciones": [
@@ -343,7 +343,7 @@
   },
   {
     "id": "efyc_b2_10",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 20,
     "enunciado": "En el abordaje de estilos de vida en Atención Primaria, ¿qué ventaja ofrece el consejo breve estructurado en consulta?",
     "opciones": [
@@ -361,7 +361,7 @@
   },
   {
     "id": "efyc_b3_01",
-    "temaId": "esp_3",
+    "temaId": "esp_11",
     "numero": 21,
     "enunciado": "En relación con el concepto de comunidad, redes sociales y participación comunitaria, señale la afirmación correcta:",
     "opciones": [
@@ -379,7 +379,7 @@
   },
   {
     "id": "efyc_b3_02",
-    "temaId": "esp_3",
+    "temaId": "esp_7",
     "numero": 22,
     "enunciado": "¿Cuál es la diferencia fundamental entre desigualdad e inequidad en salud en el estudio de los determinantes sociales?",
     "opciones": [
@@ -397,7 +397,7 @@
   },
   {
     "id": "efyc_b3_03",
-    "temaId": "esp_3",
+    "temaId": "esp_11",
     "numero": 23,
     "enunciado": "En el empoderamiento comunitario, ¿cuál es el rol más coherente de la enfermera comunitaria?",
     "opciones": [
@@ -415,7 +415,7 @@
   },
   {
     "id": "efyc_b3_04",
-    "temaId": "esp_3",
+    "temaId": "esp_11",
     "numero": 24,
     "enunciado": "En el mapeo de activos para la salud y estrategias como Localiza Salud, ¿qué es un 'activo para la salud'?",
     "opciones": [
@@ -433,7 +433,7 @@
   },
   {
     "id": "efyc_b3_05",
-    "temaId": "esp_3",
+    "temaId": "esp_13",
     "numero": 25,
     "enunciado": "Respecto a la salud ambiental y la gestión de residuos sanitarios, ¿qué práctica es fundamental?",
     "opciones": [
@@ -451,7 +451,7 @@
   },
   {
     "id": "efyc_b3_06",
-    "temaId": "esp_3",
+    "temaId": "esp_11",
     "numero": 26,
     "enunciado": "¿Qué define la orientación comunitaria en Atención Primaria?",
     "opciones": [
@@ -469,7 +469,7 @@
   },
   {
     "id": "efyc_b3_07",
-    "temaId": "esp_3",
+    "temaId": "esp_11",
     "numero": 27,
     "enunciado": "¿Qué ventaja aporta conectar el mapa de activos comunitarios con la consulta de Atención Primaria?",
     "opciones": [
@@ -487,7 +487,7 @@
   },
   {
     "id": "efyc_b3_08",
-    "temaId": "esp_3",
+    "temaId": "esp_7",
     "numero": 28,
     "enunciado": "Al analizar los determinantes sociales de la salud, ¿qué papel cumplen los determinantes estructurales?",
     "opciones": [
@@ -505,7 +505,7 @@
   },
   {
     "id": "efyc_b3_09",
-    "temaId": "esp_3",
+    "temaId": "esp_11",
     "numero": 29,
     "enunciado": "En la programación y diagnóstico comunitario en Atención Primaria, ¿qué elemento es indispensable?",
     "opciones": [
@@ -523,7 +523,7 @@
   },
   {
     "id": "efyc_b3_10",
-    "temaId": "esp_3",
+    "temaId": "esp_7",
     "numero": 30,
     "enunciado": "¿Cómo se relacionan el medio ambiente y la promoción de la salud en la comunidad?",
     "opciones": [
@@ -541,7 +541,7 @@
   },
   {
     "id": "efyc_b4_01",
-    "temaId": "esp_3",
+    "temaId": "esp_21",
     "numero": 31,
     "enunciado": "En relación con los modelos de atención a la cronicidad, ¿qué caracteriza respectivamente al Chronic Care Model (CCM) y a la Pirámide de Kaiser?",
     "opciones": [
@@ -559,7 +559,7 @@
   },
   {
     "id": "efyc_b4_02",
-    "temaId": "esp_3",
+    "temaId": "esp_8",
     "numero": 32,
     "enunciado": "¿Cuál es uno de los pilares esenciales de la consulta enfermera en el seguimiento de personas con enfermedades crónicas?",
     "opciones": [
@@ -577,7 +577,7 @@
   },
   {
     "id": "efyc_b4_03",
-    "temaId": "esp_3",
+    "temaId": "esp_36",
     "numero": 33,
     "enunciado": "En el abordaje del riesgo cardiovascular y la Hipertensión Arterial (HTA) en Atención Primaria, ¿qué principio es fundamental?",
     "opciones": [
@@ -595,7 +595,7 @@
   },
   {
     "id": "efyc_b4_04",
-    "temaId": "esp_3",
+    "temaId": "esp_38",
     "numero": 34,
     "enunciado": "En la atención a personas con Diabetes Mellitus, ¿cómo deben establecerse los objetivos metabólicos y el seguimiento?",
     "opciones": [
@@ -613,7 +613,7 @@
   },
   {
     "id": "efyc_b4_05",
-    "temaId": "esp_3",
+    "temaId": "esp_36",
     "numero": 35,
     "enunciado": "En el manejo de las dislipemias en Atención Primaria, ¿qué criterio orienta principalmente la intensidad de la intervención?",
     "opciones": [
@@ -631,7 +631,7 @@
   },
   {
     "id": "efyc_b4_06",
-    "temaId": "esp_3",
+    "temaId": "esp_22",
     "numero": 36,
     "enunciado": "En la prevención y abordaje de la fragilidad y las caídas en personas mayores, ¿qué intervención cuenta con mayor respaldo?",
     "opciones": [
@@ -649,7 +649,7 @@
   },
   {
     "id": "efyc_b4_07",
-    "temaId": "esp_3",
+    "temaId": "esp_35",
     "numero": 37,
     "enunciado": "¿Cuál es el criterio diagnóstico espirométrico clásico de obstrucción al flujo aéreo en la EPOC y qué debe revisarse en el seguimiento?",
     "opciones": [
@@ -667,7 +667,7 @@
   },
   {
     "id": "efyc_b4_08",
-    "temaId": "esp_3",
+    "temaId": "esp_25",
     "numero": 38,
     "enunciado": "En el abordaje del tabaquismo en Atención Primaria, ¿qué es adecuado evaluar e intervenir?",
     "opciones": [
@@ -685,7 +685,7 @@
   },
   {
     "id": "efyc_b4_09",
-    "temaId": "esp_3",
+    "temaId": "esp_21",
     "numero": 39,
     "enunciado": "En el seguimiento del paciente crónico complejo o pluripatológico, ¿qué medida resulta clave para evitar descompensaciones y yatrogenia?",
     "opciones": [
@@ -703,7 +703,7 @@
   },
   {
     "id": "efyc_b4_10",
-    "temaId": "esp_3",
+    "temaId": "esp_35",
     "numero": 40,
     "enunciado": "Al revisar la técnica inhalatoria en un paciente con EPOC o asma crónica en consulta de enfermería, ¿qué finalidad tiene?",
     "opciones": [

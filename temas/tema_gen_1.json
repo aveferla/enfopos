@@ -127,7 +127,7 @@
   },
   {
     "id": "gen_1_10",
-    "temaId": "gen_1",
+    "temaId": "gen_2",
     "enunciado": "Indique cuál de las siguientes funciones NO es competencia atribuida a la Dirección General de Personal y Desarrollo Profesional de la Gerencia Regional de Salud:",
     "opciones": [
       "La planificación, ordenación y gestión del personal estatutario del servicio de salud.",
@@ -239,7 +239,7 @@
   },
   {
     "id": "gen_1_18",
-    "temaId": "gen_1",
+    "temaId": "gen_5",
     "enunciado": "Indique cuál de las siguientes comisiones o comités asistenciales forma parte obligatoria de la estructura organizativa y de asesoramiento técnico en los centros hospitalarios dependientes de la Gerencia Regional de Salud:",
     "opciones": [
       "Comisión de Historias Clínicas y Calidad Asistencial.",
@@ -267,7 +267,7 @@
   },
   {
     "id": "gen_1_20",
-    "temaId": "gen_1",
+    "temaId": "gen_2",
     "enunciado": "Dentro de la Gerencia Regional de Salud, ¿a qué órgano directivo central le corresponde la instrucción y tramitación de los expedientes de responsabilidad patrimonial y disciplinarios del personal de la GRS?",
     "opciones": [
       "A la Dirección General de Personal y Desarrollo Profesional, en coordinación con los servicios jurídicos del organismo.",
@@ -505,7 +505,7 @@
   },
   {
     "id": "gen_1_37",
-    "temaId": "gen_1",
+    "temaId": "gen_5",
     "enunciado": "En la estructura de los hospitales públicos de SACYL, ¿qué órgano colegiado tiene como función específica analizar las infecciones nosocomiales y proponer medidas de prevención y control de la contaminación hospitalaria?",
     "opciones": [
       "La Comisión de Infecciones, Profilaxis y Política Antibiótica.",
@@ -547,7 +547,7 @@
   },
   {
     "id": "gen_1_40",
-    "temaId": "gen_1",
+    "temaId": "gen_2",
     "enunciado": "Conforme a las funciones de la Dirección General de Personal y Desarrollo Profesional de la GRS, ¿cómo se denominan los ámbitos formales de negociación colectiva y participación de los representantes sindicales con la administración sanitaria de Castilla y León?",
     "opciones": [
       "Mesa Sectorial de Sanidad y Mesas de Negociación correspondientes.",
@@ -603,7 +603,7 @@
   },
   {
     "id": "gen_1_44",
-    "temaId": "gen_1",
+    "temaId": "gen_5",
     "enunciado": "En el marco de la organización y funcionamiento de los centros asistenciales de la Gerencia Regional de Salud, ¿cómo se denomina el documento estratégico que plasma los objetivos asistenciales, de calidad, docentes y presupuestarios de un hospital o área para un periodo determinado?",
     "opciones": [
       "Contrato de Gestión (o Acuerdo de Gestión Anual).",
@@ -645,7 +645,7 @@
   },
   {
     "id": "gen_1_47",
-    "temaId": "gen_1",
+    "temaId": "gen_5",
     "enunciado": "Dentro de la estructura orgánica de la Gerencia Regional de Salud, ¿qué órgano es el encargado de velar por la seguridad de los pacientes, la implantación de prácticas clínicas seguras y el fomento de la calidad asistencial en los centros sanitarios?",
     "opciones": [
       "La Dirección General de Asistencia Sanitaria y Humanización (en coordinación con las gerencias de área y comisiones de calidad).",

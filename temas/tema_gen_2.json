@@ -99,7 +99,7 @@
   },
   {
     "id": "gen_2_8",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "De acuerdo con la Ley 1/1993, de Ordenación del Sistema Sanitario de Castilla y León, el órgano superior de dirección y gestión de la Gerencia Regional de Salud es:",
     "opciones": [
       "El Director Gerente",
@@ -113,7 +113,7 @@
   },
   {
     "id": "gen_2_9",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "¿Qué principio rector consagra la Ley General de Sanidad (Ley 14/1986) respecto a la atención sanitaria pública?",
     "opciones": [
       "La universalidad de la atención y la financiación pública",
@@ -141,7 +141,7 @@
   },
   {
     "id": "gen_2_11",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "¿Cuál es el órgano de participación comunitaria en los servicios de salud de Castilla y León a nivel de Área de Salud?",
     "opciones": [
       "El Consejo de Salud de Área",
@@ -197,7 +197,7 @@
   },
   {
     "id": "gen_2_15",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "Según la Ley 14/1986 General de Sanidad, las actuaciones sanitarias del sistema irán orientadas principalmente a:",
     "opciones": [
       "La curación exclusiva de las enfermedades agudas",
@@ -267,7 +267,7 @@
   },
   {
     "id": "gen_2_20",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "Según la Ley 1/1993 de Ordenación Sanitaria de Castilla y León, las Áreas de Salud son:",
     "opciones": [
       "Las demarcaciones geográficas y poblacionales que integran la atención primaria y especializada",
@@ -337,7 +337,7 @@
   },
   {
     "id": "gen_2_25",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "En la organización territorial de Sacyl, ¿cómo se denominan las estructuras asistenciales básicas que agrupan los equipos de atención primaria?",
     "opciones": [
       "Zonas Básicas de Salud",
@@ -365,7 +365,7 @@
   },
   {
     "id": "gen_2_27",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "¿Qué órgano de asesoramiento clínico y asistencial existe en los hospitales de Sacyl según la estructura organizativa general?",
     "opciones": [
       "La Junta Técnico-Asistencial",
@@ -407,7 +407,7 @@
   },
   {
     "id": "gen_2_30",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "¿Qué normativa autonómica regula de forma específica la creación y estructura de la Gerencia Regional de Salud de Castilla y León?",
     "opciones": [
       "La Ley 8/2003, sobre derechos y deberes de los pacientes, y la Ley 1/1993",
@@ -449,7 +449,7 @@
   },
   {
     "id": "gen_2_33",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "De conformidad con la Ley 14/1986 General de Sanidad, la estructura sanitaria pública se organiza en:",
     "opciones": [
       "Áreas de Salud y Zonas Básicas de Salud",
@@ -505,7 +505,7 @@
   },
   {
     "id": "gen_2_37",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "En la Gerencia Regional de Salud de Castilla y León, la atención especializada se presta fundamentalmente a través de:",
     "opciones": [
       "Hospitales y centros de especialidades dependientes",
@@ -533,7 +533,7 @@
   },
   {
     "id": "gen_2_39",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "¿Qué órgano colegiado coordina la política sanitaria general entre el Estado y las comunidades autónomas?",
     "opciones": [
       "El Consejo Interterritorial del Sistema Nacional de Salud",
@@ -589,7 +589,7 @@
   },
   {
     "id": "gen_2_43",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "Según la Ley 1/1993 de Ordenación Sanitaria de Castilla y León, el Plan de Salud de Castilla y León es formulado por:",
     "opciones": [
       "La Consejería competente en materia de sanidad y aprobado por la Junta de Castilla y León",
@@ -631,7 +631,7 @@
   },
   {
     "id": "gen_2_46",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "¿Qué se entiende por Área de Salud en la legislación sanitaria básica española (Ley 14/1986)?",
     "opciones": [
       "La demarcación geográfica fundamental del sistema sanitario, que gestiona de forma integral la atención primaria y especializada",
@@ -659,7 +659,7 @@
   },
   {
     "id": "gen_2_48",
-    "temaId": "gen_2",
+    "temaId": "gen_1",
     "enunciado": "En Sacyl, los órganos de dirección de las Áreas de Salud se estructuran jerárquicamente bajo la dependencia de:",
     "opciones": [
       "La Gerencia Regional de Salud",
