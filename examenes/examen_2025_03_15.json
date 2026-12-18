@@ -795,7 +795,7 @@
   {
     "examenId": "examen_2025_03_15",
     "numero": 62,
-    "temaId": "esp_27",
+    "temaId": "esp_28",
     "enunciado": "El Nivel III de priorización del SET (Sistema Español de Triaje) en un Servicio de Urgencias Hospitalario, lo constituyen aquellas situaciones:",
     "opciones": {
       "a": "De emergencia, riesgo vital inmediato y cuya intervención depende radicalmente del tiempo. Son situaciones de alto riesgo, con inestabilidad fisiológica y/o dolor severo.",
@@ -821,7 +821,7 @@
   {
     "examenId": "examen_2025_03_15",
     "numero": 64,
-    "temaId": "esp_28",
+    "temaId": "esp_30",
     "enunciado": "En el proceso de metabolismo de los fármacos, el conjunto de reacciones, mediadas por enzimas, que son responsables de la inactivación de los metabolitos activos o inactivos formados en la fase I, produciendo sustancias que puedan ser eliminadas fácilmente del organismo, se denominan reacciones de:",
     "opciones": {
       "a": "Oxidación.",
@@ -860,7 +860,7 @@
   {
     "examenId": "examen_2025_03_15",
     "numero": 67,
-    "temaId": "esp_28",
+    "temaId": "esp_30",
     "enunciado": "Entre los mecanismos de interacciones farmacológicas de dos fármacos, las aditivas o sinérgicas se consideran interacciones:",
     "opciones": {
       "a": "Farmacocinéticas relacionadas con la distribución.",
@@ -873,7 +873,7 @@
   {
     "examenId": "examen_2025_03_15",
     "numero": 68,
-    "temaId": "esp_28",
+    "temaId": "esp_30",
     "enunciado": "El término \"inestabilidad\" en la administración y seguridad de los medicamentos, se aplica a:",
     "opciones": {
       "a": "Aquellas reacciones químicas irreversibles e incontroladas (como la oxidación y la hidrólisis) que generan un nuevo producto que, en el mejor de los casos, es terapéuticamente inactivo.",
