@@ -27,12 +27,12 @@
     ]
   },
   {
-    "id": "gen_2",
-    "nombre": "Tema 2 - Parte General",
-    "archivo": "tema_gen_2.json",
+    "id": "esp_45_lrd_correcciones",
+    "nombre": "Tema 45 - LRD y Heridas Crónicas (Correcciones)",
+    "archivo": "esp_45_lrd_correcciones.json",
     "tipo": "tema",
     "temas": [
-      "gen_2"
-    ]  
+      "esp_45"
+    ]
   }
 ]
