@@ -41,6 +41,17 @@
   "nombre": "caso_clinico_mujer_lactancia_vacunacion",
   "archivo": "caso_clinico_mujer_lactancia_vacunacion.json"
 }, 
+    {
+    "id": "ucav_2_5",
+    "nombre": "Temas 2 a 5 - UCI (UCAV)",
+    "archivo": "tema_ucav_2_5.json",
+    "tipo": "tema",
+    "temas": [
+      "esp_30",
+      "esp_35",
+      "esp_36"
+    ]
+  },
   {
     "id": "esp_45_lrd_completo",
     "nombre": "Tema 45 - LRD y Heridas Crónicas (Caso clínico)",
