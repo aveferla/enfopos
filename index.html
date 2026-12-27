@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
@@ -1032,25 +1031,30 @@ let modalidadActual = 'libre';
             const fuente = [
                 ...examenesRealesCargados.flatMap(e => e.preguntas || []),
                 ...preguntasTemasCargadas,
+                ...casosClinicosCargados,
                 ...PREGUNTAS_INVENTADAS
             ];
             const porTema = new Map();
             const sinTema = new Map();
             const clavesTemaValidas = new Set(Object.keys(CATALOGO_TEMAS));
+            const vistasGlobales = new Set();
             let registrosValidos = 0;
             fuente.forEach((rawQ, idx) => {
                 const q = normalizarPregunta({ numero: rawQ?.numero ?? (idx + 1), ...rawQ });
                 if (!q.enunciado || !Array.isArray(q.opciones) || q.opciones.length === 0) return;
                 registrosValidos++;
                 const tema = String(q.temaId || '').trim();
-                const clave = clavePregunta(q);
+                const claveTexto = normalizarTextoClave(q.enunciado);
+                const claveUnica = q.examenId ? `${q.examenId}::${claveTexto}` : claveTexto;
+                if (vistasGlobales.has(claveUnica)) return;
+                vistasGlobales.add(claveUnica);
                 if (clavesTemaValidas.has(tema)) {
                     if (!porTema.has(tema)) porTema.set(tema, new Set());
-                    porTema.get(tema).add(clave);
+                    porTema.get(tema).add(claveUnica);
                 } else {
                     const grupo = tema || '(sin temaId)';
                     if (!sinTema.has(grupo)) sinTema.set(grupo, new Set());
-                    sinTema.get(grupo).add(clave);
+                    sinTema.get(grupo).add(claveUnica);
                 }
             });
             const asignadas = [...porTema.values()].reduce((n, grupo) => n + grupo.size, 0);
@@ -1335,7 +1339,7 @@ let modalidadActual = 'libre';
                   selectPrint.appendChild(opt);
               });
           }
-        function renderizarAcordeonesTemas() {
+                function renderizarAcordeonesTemas() {
             const totalesBloque = { 'bloque-gen': 0, 'bloque-esp-1': 0, 'bloque-esp-2': 0, 'bloque-esp-3': 0 };
             Object.entries(CATALOGO_TEMAS).forEach(([temaId, info]) => {
                 if (Object.prototype.hasOwnProperty.call(totalesBloque, info.bloque)) {
@@ -1391,7 +1395,7 @@ let modalidadActual = 'libre';
             if (elTotal) {
                 try {
                     elTotal.textContent = obtenerTotalPreguntasExamenesYTemas();
-                actualizarDesgloseBanco();
+                    actualizarDesgloseBanco();
                 } catch (_) {}
             }
         }
@@ -2078,7 +2082,6 @@ let modalidadActual = 'libre';
             window.print();
         }
 
-
         const ESCALAS_CATALOGO = [
             { cat: "Dependencia", nombre: "Índice de Barthel (0–100)", puntos: ["<20 total", "20–35 grave", "40–55 moderada", "60–95 leve", "100 independiente"] },
             { cat: "Dependencia", nombre: "Lawton y Brody (AIVD)", puntos: ["Valora teléfono, compras, medicación, finanzas, hogar", "Mayor puntuación = mayor autonomía"] },
@@ -2093,25 +2096,41 @@ let modalidadActual = 'libre';
 
         async function cargarCasosClinicos() {
             const respaldo = [
-                "caso_clinico_101_120_v2_explicaciones_argumentadas.json",
-                "esp_45_caso_clinico_lrd.json",
-                "cuestionario_temas_1_a_5_completo.json"
+                { archivo: "caso_clinico_101_120_v2_explicaciones_argumentadas.json", nombre: "Caso Clínico 101–120 (Anticoncepción, lactancia y vacunación)" },
+                { archivo: "caso_clinico_mujer_lactancia_vacunacion.json", nombre: "Mujer · Lactancia y vacunación" },
+                { archivo: "esp_45_caso_clinico_lrd.json", nombre: "Caso Clínico LRD (Tema 45)" },
+                { archivo: "cuestionario_temas_1_a_5_completo.json", nombre: "Cuestionario Temas 1 a 5" }
             ];
-            let archivos = respaldo;
+            let entradas = respaldo;
             try {
-                const r = await fetch(`casos_clinicos/manifest.json?v=${Date.now()}`, { cache: 'no-store' });
-                if (r.ok) {
+                for (const mRuta of [`casos_clinicos/manifest.json`, `manifest_casos_clinicos.json`]) {
+                    const r = await fetch(`${mRuta}?v=${Date.now()}`, { cache: 'no-store' });
+                    if (!r.ok) continue;
                     const m = await r.json();
                     const lista = Array.isArray(m) ? m : (Array.isArray(m.archivos) ? m.archivos : []);
                     if (lista.length) {
-                        archivos = lista.map(x => typeof x === 'string' ? x : (x.archivo || '')).filter(Boolean);
+                        entradas = lista.map((x, idx) => {
+                            if (typeof x === 'string') return { archivo: x, nombre: x.replace(/\.json$/i, '').replace(/[_-]+/g, ' ') };
+                            const arch = x.archivo || x.file || '';
+                            const nom = x.nombre || x.titulo || arch.replace(/\.json$/i, '').replace(/[_-]+/g, ' ');
+                            return { archivo: arch, nombre: nom || `Caso ${idx + 1}` };
+                        }).filter(e => e.archivo);
+                        break;
                     }
                 }
             } catch (_) {}
 
+            if (!entradas.some(e => e.archivo.includes('mujer_lactancia_vacunacion'))) {
+                entradas.splice(1, 0, {
+                    archivo: "caso_clinico_mujer_lactancia_vacunacion.json",
+                    nombre: "Mujer · Lactancia y vacunación"
+                });
+            }
+
             const acum = [];
-            for (const arch of archivos) {
-                const limpio = arch.replace(/^.*\//, '');
+            for (const entrada of entradas) {
+                const limpio = entrada.archivo.replace(/^.*\//, '');
+                const etiqueta = entrada.nombre || limpio;
                 for (const ruta of [`casos_clinicos/${limpio}`, limpio]) {
                     try {
                         const res = await fetch(`${ruta}?v=${Date.now()}`, { cache: 'no-store' });
@@ -2121,7 +2140,7 @@ let modalidadActual = 'libre';
                         arr.forEach((q, idx) => {
                             const normQ = normalizarPregunta(
                                 { numero: q?.numero ?? (idx + 1), ...q },
-                                { origen: 'Caso clínico', _archivoCaso: limpio, esCasoClinico: true }
+                                { origen: 'Caso clínico', _archivoCaso: limpio, _nombreCaso: etiqueta, esCasoClinico: true }
                             );
                             if (normQ.imagen) {
                                 const baseImg = String(normQ.imagen).split('/').pop().split('\\').pop();
@@ -2141,9 +2160,14 @@ let modalidadActual = 'libre';
             const selArch = document.getElementById('select-caso-archivo');
             const selTema = document.getElementById('select-caso-tema');
             if (!selArch || !selTema) return;
-            const archivos = [...new Set(casosClinicosCargados.map(q => q._archivoCaso).filter(Boolean))];
+            const mapaCasos = new Map();
+            casosClinicosCargados.forEach(q => {
+                if (q._archivoCaso && !mapaCasos.has(q._archivoCaso)) {
+                    mapaCasos.set(q._archivoCaso, q._nombreCaso || q._archivoCaso.replace(/\.json$/i, '').replace(/[_-]+/g, ' '));
+                }
+            });
             selArch.innerHTML = '<option value="ALL">Todos los casos</option>' +
-                archivos.map(a => `<option value="${a}">${a}</option>`).join('');
+                [...mapaCasos.entries()].map(([arch, nom]) => `<option value="${arch}">${nom}</option>`).join('');
             const temas = [...new Set(casosClinicosCargados.map(q => q.temaId).filter(Boolean))].sort();
             selTema.innerHTML = '<option value="ALL">Todos los temas</option>' +
                 temas.map(t => `<option value="${t}">${t}</option>`).join('');
@@ -2172,7 +2196,7 @@ let modalidadActual = 'libre';
                 <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2">
                     <div class="flex justify-between text-xs text-slate-600 font-bold">
                         <span>#${q.numero || i + 1} · ${q.temaId || 'general'}</span>
-                        <span>${q._archivoCaso || ''}</span>
+                        <span>${q._nombreCaso || q._archivoCaso || ''}</span>
                     </div>
                     <p class="text-sm font-bold text-slate-900">${q.enunciado}</p>
                     ${q.explicacion ? `<p class="text-xs text-slate-700 bg-white p-2.5 rounded-xl border">${q.explicacion}</p>` : ''}
@@ -2281,7 +2305,6 @@ let modalidadActual = 'libre';
     </script>
 </body>
 </html>
-
 
 
 
