@@ -1,0 +1,1685 @@
+[
+  {
+    "numero": 1,
+    "enunciado": "De conformidad con el Decreto 42/2016, de 10 de noviembre, por el que se establece la organización y funcionamiento de la Gerencia Regional de Salud, las Gerencias de Asistencia Sanitaria dependen:",
+    "opciones": [
+      "Orgánica y funcionalmente del Director Gerente.",
+      "Orgánicamente del Presidente y funcionalmente de los órganos centrales de la Gerencia Regional de Salud.",
+      "Del Delegado Territorial.",
+      "Del Consejero de Sanidad exclusivamente."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "gen_1",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Decreto 42/2016, de 10 de noviembre (BOCyL), sobre organización y funcionamiento de la Gerencia Regional de Salud de Castilla y León.",
+    "explicacion": "La opción correcta es la B. De conformidad con el Decreto 42/2016, de 10 de noviembre, por el que se establece la organización y funcionamiento de la Gerencia Regional de Salud de Castilla y León, las Gerencias de Asistencia Sanitaria (que integran la gestión de la atención primaria y especializada en su ámbito territorial) son órganos periféricos que dependen orgánicamente del Presidente de la Gerencia Regional de Salud —cargo que ostenta el titular de la Consejería de Sanidad— y funcionalmente de los distintos órganos centrales de la Gerencia Regional de Salud en el ámbito de sus respectivas competencias. Esta doble dependencia garantiza tanto la unidad de dirección política y administrativa superior como la coordinación técnica y funcional en materia asistencial, económica y de recursos humanos."
+  },
+  {
+    "numero": 2,
+    "enunciado": "De conformidad con el Decreto 42/2016, de 10 de noviembre, por el que se establece la organización y funcionamiento de la Gerencia Regional de Salud ¿Quién ostenta la condición de Presidente de la Gerencia Regional de Salud?",
+    "opciones": [
+      "El Director Gerente.",
+      "El titular de la Consejería competente en materia de Sanidad.",
+      "El Presidente de la Junta de Castilla y León",
+      "El Director Económico, Presupuestario y Financiero."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "gen_1",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Decreto 42/2016, de 10 de noviembre, de organización y funcionamiento de la Gerencia Regional de Salud.",
+    "explicacion": "La opción correcta es la B. El Decreto 42/2016, de 10 de noviembre, en consonancia con la Ley 8/2010, de 30 de agosto, de Ordenación del Sistema de Salud de Castilla y León, establece que el Presidente de la Gerencia Regional de Salud de Castilla y León (SACYL) es el titular de la Consejería competente en materia de Sanidad. Al Presidente le corresponden las funciones de alta dirección, representación institucional del organismo autónomo y aprobación de los instrumentos estratégicos superiores, mientras que el Director Gerente ejerce la dirección ejecutiva, gestión ordinaria y jefatura superior del personal y de los servicios centrales y periféricos bajo la dependencia del Presidente."
+  },
+  {
+    "numero": 3,
+    "enunciado": "Según el artículo 18.4 de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. ¿Quién puede acceder a la historia clínica de un paciente fallecido?",
+    "opciones": [
+      "Cualquier persona que lo solicite.",
+      "Solo el médico responsable.",
+      "Las personas vinculadas al paciente por razones familiares o de hecho, salvo prohibición expresa del fallecido.",
+      "El personal administrativo del centro sin restricciones."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "gen_3",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Ley 41/2002, de 14 de noviembre, artículo 18.4.",
+    "explicacion": "La opción correcta es la C. El artículo 18.4 de la Ley 41/2002, de 14 de noviembre, establece textualmente que los centros sanitarios y los facultativos de ejercicio individual solo facilitarán el acceso a la historia clínica de los pacientes fallecidos a las personas vinculadas a él, por razones familiares o de hecho, salvo que el fallecido lo hubiese prohibido expresamente y así se acredite. Además, en ningún caso se facilitará información que afecte a la intimidad del fallecido ni a las anotaciones subjetivas de los profesionales, ni que perjudique a terceros. Con esta regulación se protege la confidencialidad post mortem equilibrándola con el interés legítimo de los allegados (por ejemplo, para conocer antecedentes hereditarios o tramitar reclamaciones)."
+  },
+  {
+    "numero": 4,
+    "enunciado": "De conformidad con el artículo 9 de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, respecto a los menores de edad, el consentimiento por representación procede cuando:",
+    "opciones": [
+      "Tengan menos de 18 años.",
+      "Sean menores de 16 años en todo caso.",
+      "No sean capaces intelectual ni emocionalmente de comprender el alcance de la intervención.",
+      "Lo soliciten sus padres."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "gen_3",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Ley 41/2002, de 14 de noviembre, artículo 9.3.c.",
+    "explicacion": "La opción correcta es la C. De acuerdo con el artículo 9.3.c) de la Ley 41/2002, de 14 de noviembre (modificado por la Ley 26/2015), se otorgará el consentimiento por representación cuando el paciente menor de edad no sea capaz intelectual ni emocionalmente de comprender el alcance de la intervención. En ese caso, el consentimiento lo dará el representante legal del menor, después de haber escuchado su opinión conforme a lo dispuesto en la Ley Orgánica 1/1996 de Protección Jurídica del Menor. Por el contrario, a partir de los 16 años cumplidos (o emancipados) rige la mayoría de edad sanitaria general, salvo en actuaciones que supongan grave riesgo para la vida o salud del menor según criterio facultativo."
+  },
+  {
+    "numero": 5,
+    "enunciado": "El derecho regulado en el artículo 13 de la ley 8/2003 de 8 de abril, sobre derechos y deberes de las personas en relación con la salud, se relaciona directamente con:",
+    "opciones": [
+      "La libre elección de médico.",
+      "La segunda opinión médica.",
+      "La intimidad del cuerpo.",
+      "El consentimiento informado escrito."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "gen_4",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud (Castilla y León), artículo 13.",
+    "explicacion": "La opción correcta es la C. La Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud de Castilla y León, dedica su artículo 13 a garantizar el derecho a la intimidad del cuerpo y al respeto de la dignidad personal durante la asistencia sanitaria. Esto implica que las exploraciones, cuidados e intervenciones deben realizarse en condiciones de privacidad adecuadas, preservando el pudor del paciente y limitando la presencia de terceras personas a lo estrictamente necesario para la asistencia o con el consentimiento del propio usuario. Las otras opciones (libre elección, segunda opinión y consentimiento informado) se regulan en artículos distintos de la misma ley."
+  },
+  {
+    "numero": 6,
+    "enunciado": "Según el artículo 38 de la ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, el Comité de Seguridad y Salud se constituirá en empresas o centros de trabajo que cuenten con:",
+    "opciones": [
+      "30 o más trabajadores.",
+      "40 o más trabajadores.",
+      "50 o más trabajadores.",
+      "60 o más trabajadores."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "gen_7",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, artículo 38.2.",
+    "explicacion": "La opción correcta es la C. El artículo 38.2 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales (LPRL), establece que se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con 50 o más trabajadores. Este comité es el órgano paritario y colegiado de participación destinado a la consulta regular y periódica de las actuaciones de la empresa en materia de prevención de riesgos. Está formado por los Delegados de Prevención, por un lado, y por el empresario y/o sus representantes en igual número, por otro, y debe reunirse trimestralmente y siempre que lo solicite alguna de las representaciones."
+  },
+  {
+    "numero": 7,
+    "enunciado": "Los Comités de Ética Asistencial de Castilla y León, están regulados por el Decreto 108/2002 de 12 de septiembre debiendo:",
+    "opciones": [
+      "Estar formados por un número mínimo de 5 miembros y su pertenencia será siempre voluntaria.",
+      "Estar formados por un número mínimo de 7 miembros y su pertenencia será siempre voluntaria.",
+      "Estar formados por un número mínimo de 4 miembros y su pertenencia será siempre voluntaria debiendo ejercer uno de ellos la presidencia del Comité y cuyo voto será decisivo en caso de empate.",
+      "Estar formados por un número mínimo de 5 miembros y su pertenencia será preferiblemente voluntaria."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "gen_6",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Decreto 108/2002, de 12 de septiembre, por el que se regulan los Comités de Ética Asistencial en Castilla y León.",
+    "explicacion": "La opción correcta es la B. Según el Decreto 108/2002, de 12 de septiembre, que regula la composición y funcionamiento de los Comités de Ética Asistencial (CEA) en Castilla y León, estos órganos consultivos y multidisciplinares deben estar integrados por un número mínimo de 7 miembros, y la pertenencia a los mismos será siempre voluntaria. Su composición incluye profesionales sanitarios (médicos, enfermería, etc.), un miembro con formación en bioética, un licenciado en Derecho y personas ajenas a la institución sanitaria para aportar una perspectiva plural e independiente ante los conflictos éticos que surgen en la práctica clínica diaria."
+  },
+  {
+    "numero": 8,
+    "enunciado": "Según el Artículo 4 de la ley 15/2022, de 12 de julio Integral para la igualdad de trato y la no discriminación, ¿en qué caso una diferencia de trato basada en las causas de discriminación previstas legalmente no se consideraría discriminación?",
+    "opciones": [
+      "Cuando la diferencia de trato sea decidida por una autoridad administrativa de forma arbitraria para agilizar un proceso.",
+      "Siempre que se aplique a un grupo numeroso de personas para mantener la tradición de una institución.",
+      "Cuando se justifique objetivamente por una finalidad legítima y sea un medio adecuado, necesario y proporcionado para alcanzarla.",
+      "El texto establece que cualquier diferencia de trato basada en dichas causas es siempre discriminación, sin excepción alguna."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "gen_9",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación, artículo 4.2.",
+    "explicacion": "La opción correcta es la C. El artículo 4.2 de la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación, recoge el principio de justificación objetiva y razonable: no constituye discriminación la diferencia de trato derivada de una disposición, conducta, acto, criterio o práctica que pueda justificarse objetivamente por una finalidad legítima y como un medio adecuado, necesario y proporcionado para alcanzarla. De este modo, el ordenamiento jurídico permite diferenciaciones legítimas (como medidas de acción positiva o requisitos esenciales para un puesto) siempre que superen el triple test de idoneidad, necesidad y proporcionalidad."
+  },
+  {
+    "numero": 9,
+    "enunciado": "De acuerdo con lo establecido en la Ley 2/2007 de 7 de marzo, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León, indique cuál de las siguientes respuestas NO es correcta:",
+    "opciones": [
+      "Los procedimientos de provisión en el Servicio de Salud de Castilla y León son el concurso de traslados y la libre designación.",
+      "Con carácter general, se establece el concurso de traslados como procedimiento de provisión en el ámbito de los centros e instituciones sanitarias del Servicio de Salud de Castilla y León.",
+      "El procedimiento de libre designación no puede utilizarse para la provisión de puestos de trabajo en el ámbito del Servicio de Salud de Castilla y León.",
+      "El procedimiento de reasignación de efectivos es una forma de provisión en el caso de supresión de plazas de personal estatutario como consecuencia de un Plan de Ordenación de Recursos Humanos."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "gen_2",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León.",
+    "explicacion": "La opción correcta (por ser la NO correcta) es la C. La Ley 2/2007, de 7 de marzo, regula los procedimientos de provisión de plazas de personal estatutario en el Servicio de Salud de Castilla y León (SACYL), contemplando tanto el concurso de traslados (como sistema general y ordinario) como la libre designación para aquellos puestos de especial responsabilidad, jefaturas o dirección que así se determinen en las correspondientes plantillas orgánicas y relaciones de puestos. Por ello, afirmar que la libre designación no puede utilizarse es falso. La reasignación de efectivos sí está prevista igualmente como mecanismo extraordinario derivado de la supresión de plazas en un Plan de Ordenación de Recursos Humanos."
+  },
+  {
+    "numero": 10,
+    "enunciado": "En relación con la sarcopenia, señale la correcta:",
+    "opciones": [
+      "Solo debe sospecharse cuando existe pérdida de peso significativa.",
+      "Forma parte de los síndromes geriátricos que deben valorarse en la Valoración Geriátrica Integral.",
+      "Es una consecuencia inevitable del envejecimiento y no requiere intervención.",
+      "Únicamente puede diagnosticarse mediante densitometría ósea."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_21",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Consenso Europeo sobre Sarcopenia (EWGSOP2) y Valoración Geriátrica Integral (VGI).",
+    "explicacion": "La opción correcta es la B. La sarcopenia es un síndrome geriátrico caracterizado por la pérdida progresiva y generalizada de masa muscular esquelética, fuerza y rendimiento físico, que aumenta el riesgo de caídas, discapacidad, hospitalización y mortalidad. Debe incluirse sistemáticamente dentro de la Valoración Geriátrica Integral (VGI). Las demás opciones son falsas: puede presentarse incluso en pacientes con sobrepeso u obesidad (obesidad sarcopénica), es prevenible y tratable mediante ejercicio de fuerza y nutrición adecuada (especialmente aporte proteico y vitamina D), y para su cribado/diagnóstico se emplean herramientas como SARC-F, dinamometría de prensión manual y pruebas de rendimiento físico (SPPB, velocidad de la marcha)."
+  },
+  {
+    "numero": 11,
+    "enunciado": "Acude a su consulta una familia preocupada por su bebé de 3 meses, que durante la entrevista clínica nos mencionan que comenzó ayer con vómitos que no cesan y presenta una disminución evidente de la ingesta y signos de malestar. De entre las siguientes manifestaciones clínicas de la deshidratación grave en el lactante, ¿cuál es incorrecta?",
+    "opciones": [
+      "Pérdida de peso corporal > 10%.",
+      "Depresión del nivel de conciencia.",
+      "Piel fría y moteada.",
+      "Todas las anteriores son falsas."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_19",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Asociación Española de Pediatría (AEP). Valoración de la deshidratación en el lactante.",
+    "explicacion": "La opción correcta es la D (en la plantilla oficial, 'Todas las anteriores son falsas' se refiere a que ninguna de las tres manifestaciones clínicas descritas —A, B y C— es incorrecta como signo de deshidratación grave). En el lactante, la deshidratación grave (> 10% de pérdida de peso corporal) cursa precisamente con signos de hipoperfusión tisular y shock hipovolémico: depresión del nivel de conciencia (letargia o coma), piel fría, pálida y moteada, relleno capilar prolongado (> 2-3 segundos), taquicardia marcada, hipotensión arterial, fontanela hundida y anuria."
+  },
+  {
+    "numero": 12,
+    "enunciado": "Un paciente anciano, previamente independiente, lleva 10 días ingresado por una fractura de fémur. La enfermera observa que, aunque ya puede realizar pequeñas tareas de aseo por sí mismo, se niega a hacerlo y exige que el personal sanitario se encargue de todo. Además, presenta llanto, lenguaje infantilizado y una dependencia excesiva. ¿Qué mecanismo de adaptación psicosocial está manifestando?",
+    "opciones": [
+      "Disminución del gasto cardíaco psicógeno.",
+      "Conducta de regresión asociada a la hospitalización.",
+      "Trastorno delirante.",
+      "Afrontamiento defensivo ineficaz."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_15",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Enfermería Psicosocial y adaptación del paciente hospitalizado.",
+    "explicacion": "La opción correcta es la B. La regresión es un mecanismo de defensa y adaptación psicosocial muy frecuente durante la hospitalización, especialmente en estancias prolongadas o en personas mayores vulnerables. Consiste en el retorno inconsciente a conductas propias de etapas evolutivas anteriores (lenguaje infantilizado, llanto, pasividad, demanda excesiva de cuidados y negativa a asumir el autocuidado posible) como forma de buscar protección, seguridad y aliviar la ansiedad que generan la enfermedad y la pérdida de autonomía. El papel de enfermería consiste en mostrar empatía sin reforzar la dependencia, fomentando gradualmente la participación en el autocuidado."
+  },
+  {
+    "numero": 13,
+    "enunciado": "Un paciente politraumatizado ingresa en el Servicio de Urgencias con sospecha de Shock Neurogénico secundario a una lesión medular por encima de T6. ¿Qué combinación de signos vitales espera encontrar la enfermera durante su valoración para confirmar este tipo de shock distributivo?",
+    "opciones": [
+      "Hipotensión, taquicardia y piel fría/sudorosa.",
+      "Hipertensión, bradicardia y alteraciones respiratorias (Tríada de Cushing).",
+      "Hipotensión, taquicardia y pulso paradójico.",
+      "Hipotensión, bradicardia y poiquilotermia."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_27",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Soporte Vital Avanzado en Trauma (ATLS). Shock neurogénico.",
+    "explicacion": "La opción correcta es la D. El shock neurogénico es un tipo de shock distributivo secundario a una lesión medular por encima de T6 que interrumpe la eferencia simpática descendente. La pérdida del tono simpático provoca vasodilatación periférica masiva (hipotensión arterial y piel inicialmente caliente/seca en zonas afectadas), predominio vagal sin oposición (bradicardia característica, a diferencia del resto de shocks que cursan con taquicardia) y poiquilotermia (incapacidad de termorregulación, tendiendo la temperatura corporal a igualarse con la ambiental). La tríada de Cushing (hipertensión, bradicardia y bradipnea) corresponde a hipertensión intracraneal severa."
+  },
+  {
+    "numero": 14,
+    "enunciado": "En el método epidemiológico, ¿cuál es la finalidad principal de los estudios analíticos?",
+    "opciones": [
+      "Describir la distribución de un problema de salud según persona, lugar y tiempo.",
+      "Generar hipótesis sobre la frecuencia de una enfermedad.",
+      "Evaluar la asociación entre una exposición y un efecto en salud.",
+      "Cuantificar la utilización de los servicios sanitarios."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_5",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Epidemiología y Salud Pública. Diseños de estudios epidemiológicos.",
+    "explicacion": "La opción correcta es la C. Dentro del método epidemiológico, los estudios descriptivos tienen como objetivo describir la distribución de la enfermedad en función de las variables de persona, lugar y tiempo para generar hipótesis etiológicas. Por su parte, los estudios analíticos (observacionales como cohortes y casos y controles, o experimentales como ensayos clínicos) están diseñados específicamente para contrastar esas hipótesis y evaluar estadísticamente la existencia, dirección y magnitud de la asociación entre un factor de exposición (riesgo o protección) y un efecto en salud (enfermedad o desenlace)."
+  },
+  {
+    "numero": 15,
+    "enunciado": "Un diagnóstico enfermero de riesgo se define como:",
+    "opciones": [
+      "Juicio clínico en relación con un conjunto de diagnósticos enfermeros específicos que aparecen de manera conjunta y que se tratan de forma correcta conjuntamente a través de intervenciones similares.",
+      "Juicio clínico relativo al potencial de deterioro: susceptibilidad de desarrollar, en el futuro, una respuesta humana indeseable a condiciones de salud/procesos vitales.",
+      "Juicio clínico relacionado con el potencial para mejorar: motivación y deseo de aumentar el bienestar y actualizar el potencial humano que existe en el momento actual.",
+      "Juicio clínico en relación con una respuesta humana no deseada de una persona, familia o comunidad, a una afección de salud/proceso vital."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_1",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Taxonomía NANDA-I. Definición de tipos de diagnósticos enfermeros.",
+    "explicacion": "La opción correcta es la B. En la taxonomía NANDA-I, un diagnóstico de riesgo es un juicio clínico relativo a la susceptibilidad o vulnerabilidad de un individuo, cuidador, familia, grupo o comunidad para desarrollar, en el futuro, una respuesta humana no deseada a afecciones de salud o procesos vitales. A diferencia de los diagnósticos enfocados en el problema (opción D), no presenta características definitorias sino factores de riesgo. La opción A describe un síndrome y la opción C define un diagnóstico de promoción de la salud."
+  },
+  {
+    "numero": 16,
+    "enunciado": "Un paciente de 37 años acude a Urgencias tras consumo de cocaína. Presenta intensa agitación psicomotriz, taquicardia, hipertensión arterial y dolor torácico. ¿Cuál de las siguientes actuaciones constituye la intervención inicial más adecuada?",
+    "opciones": [
+      "Administrar benzodiacepinas para controlar la hiperactividad simpática y la agitación.",
+      "Administrar propranolol intravenoso para controlar la hipertensión.",
+      "Administrar naloxona para revertir la intoxicación.",
+      "Inducir el vómito y administrar carbón activado."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_25",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guías de Toxicología Clínica y Urgencias Cardiovasculares (AHA/ESC) en intoxicación por cocaína.",
+    "explicacion": "La opción correcta es la A. En la intoxicación aguda por cocaína con agitación psicomotriz, síndrome simpaticomimético y dolor torácico, las benzodiacepinas intravenosas (como diazepam o lorazepam) son el tratamiento de primera línea porque reducen el impulso simpático central, disminuyen la agitación, la frecuencia cardíaca y la presión arterial, y alivian el vasoespasmo coronario. El propranolol (betabloqueante no selectivo) está contraindicado porque el bloqueo beta sin oposición puede dejar libre la estimulación alfa-adrenérgica y agravar la hipertensión y el vasoespasmo coronario. La naloxona revierte opioides, no cocaína."
+  },
+  {
+    "numero": 17,
+    "enunciado": "En una unidad de hospitalización, un paciente de 82 años con antecedentes de insuficiencia cardíaca crónica congestiva con fracción de eyección reducida, presenta anemia severa y tiene prescrita la transfusión de dos concentrados de hematíes. Con el objeto de mitigar el riesgo de desarrollo de una sobrecarga circulatoria asociada a la transfusión, ¿qué conjunto de medidas preventivas asistenciales debe adoptar la enfermera?:",
+    "opciones": [
+      "Infundir cada concentrado a la velocidad máxima por gravedad en un intervalo inferior a 30 minutos para acortar la exposición.",
+      "Pautar un ritmo de infusión lento (prolongando la duración hasta las 3-4 horas por unidad, sin exceder el límite normativo de 4 horas) y coordinar con el facultativo la administración de un diurético de asa entre ambas unidades.",
+      "Mantener al paciente en posición de antitrendelenburg estricta durante toda la transfusión.",
+      "Calentar la bolsa de sangre a 45°C para fluidificar la viscosidad de los hematíes antes de su conexión."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_41",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guías de Hemovigilancia y Seguridad Transfusional. Prevención de TACO.",
+    "explicacion": "La opción correcta es la B. La sobrecarga circulatoria asociada a la transfusión (TACO) es una complicación grave, especialmente en ancianos con insuficiencia cardíaca o renal. Para prevenirla, las guías transfusionales recomiendan infundir una sola unidad cuando sea posible, mantener un ritmo lento de infusión (alrededor de 3 a 4 horas por concentrado, sin superar jamás las 4 horas máximas de exposición a temperatura ambiente por riesgo bacteriano), vigilar estrechamente signos de congestión pulmonar y valorar junto al médico la administración de un diurético de asa (como furosemida) entre unidades."
+  },
+  {
+    "numero": 18,
+    "enunciado": "En el contexto epidemiológico actual de la población española, ¿cuál de los siguientes criterios define la estrategia actual de vigilancia de la Gripe y otros virus respiratorios (Sistema de Vigilancia de Infección Respiratoria Aguda - SIVIRA)?",
+    "opciones": [
+      "Declaración numérica universal y obligatoria de todos los casos sospechosos diagnosticados en Atención Primaria.",
+      "Vigilancia basada exclusivamente en registros de mortalidad hospitalaria del Instituto Nacional de Estadística (INE).",
+      "Un sistema centinela basado en muestras representativas a través de médicos centinela o centros de salud centinela en Atención Primaria y una red de hospitales participantes.",
+      "Notificación urgente e individualizada en menos de 24 horas de cualquier aislamiento del virus Influenza tipo A."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_5",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Instituto de Salud Carlos III (ISCIII). Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA).",
+    "explicacion": "La opción correcta es la C. El Sistema de Vigilancia de Infección Respiratoria Aguda (SiVIRA), coordinado por el Centro Nacional de Epidemiología y el Centro Nacional de Microbiología del ISCIII en colaboración con las comunidades autónomas, se sustenta en una vigilancia centinela integrada de gripe, COVID-19 y VRS. Recoge información sindrómica y microbiológica de muestras representativas procedentes tanto de médicos/centros de salud centinela en Atención Primaria (IRA leve) como de una red de hospitales centinela participantes (IRAG grave)."
+  },
+  {
+    "numero": 19,
+    "enunciado": "En la atención al paciente pluripatológico complejo, la continuidad asistencial se relaciona principalmente con:",
+    "opciones": [
+      "La utilización preferente de recursos hospitalarios ante cualquier descompensación.",
+      "La coordinación efectiva entre profesionales, niveles asistenciales y recursos implicados en la atención.",
+      "El seguimiento periódico de indicadores clínicos previamente establecidos.",
+      "La aplicación homogénea de protocolos asistenciales."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_29",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Estrategia de Atención al Paciente Crónico y Pluripatológico Complejo de SACYL.",
+    "explicacion": "La opción correcta es la B. La continuidad asistencial en el paciente pluripatológico complejo se define como la percepción del paciente de que recibe una atención coherente, conectada y fluida en el tiempo, gracias a la coordinación efectiva entre los distintos profesionales, niveles asistenciales (Atención Primaria y Atención Hospitalaria) y recursos sociosanitarios implicados. Esto evita duplicidades, fragmentación de los cuidados, ingresos evitables y errores en la conciliación terapéutica."
+  },
+  {
+    "numero": 20,
+    "enunciado": "Un varón de 78 años acude a la consulta de enfermería de Atención Primaria por una pérdida auditiva progresiva. Refiere dificultad para comprender conversaciones en ambientes con ruido de fondo y para percibir voces femeninas o infantiles, mientras que las voces masculinas le resultan más fáciles de identificar. ¿Cuál es la explicación fisiopatológica?",
+    "opciones": [
+      "Degeneración coclear con afectación predominante de las frecuencias agudas.",
+      "Afectación inicial de las frecuencias graves asociada al envejecimiento coclear.",
+      "Alteración de la conducción aérea secundaria a cambios timpánicos relacionados con la edad.",
+      "Degeneración vestibular asociada al envejecimiento."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_42",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Enfermería Otorrinolaringológica y Geriátrica. Presbiacusia.",
+    "explicacion": "La opción correcta es la A. El cuadro clínico describe una presbiacusia (hipoacusia neurosensorial progresiva y bilateral asociada al envejecimiento). Su mecanismo fisiopatológico consiste en la degeneración de las células ciliadas del órgano de Corti en la base de la cóclea, lo que provoca una pérdida auditiva predominante en las frecuencias agudas (tonos altos). Por ese motivo, el paciente percibe peor las consonantes agudas y las voces femeninas o infantiles, y presenta gran dificultad para discriminar el habla en ambientes ruidosos, mientras conserva mejor las frecuencias graves (voces masculinas)."
+  },
+  {
+    "numero": 21,
+    "enunciado": "Al aplicar el plan de autocuidado en el marco del programa \"Paciente Activo\" de Castilla y León, ¿cuál es el componente metodológico obligatorio que debe incluirse en la formulación de los objetivos acordados con el paciente crónico?",
+    "opciones": [
+      "Que las metas se definan en términos abstractos de bienestar psicológico global determinado por el enfermero/a.",
+      "La formalización de un \"Plan de Acción\" a corto plazo que sea específico, medible, alcanzable, realista y con un tiempo definido (criterios SMART), determinado por el propio paciente.",
+      "La firma de un contrato de obligado cumplimiento legal con sanciones en caso de no adherencia terapéutica.",
+      "La delegación total e irrevocable del cuidado en el personal técnico auxiliar domiciliario."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_10",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Programa Paciente Activo en Castilla y León (SACYL). Metodología de autogestión.",
+    "explicacion": "La opción correcta es la B. El programa «Paciente Activo» de Castilla y León (basado en el modelo de la Universidad de Stanford) promueve el empoderamiento y la autogestión de personas con enfermedades crónicas. Una herramienta metodológica esencial es la elaboración de un «Plan de Acción» semanal o a corto plazo decidido por el propio paciente (no impuesto por el profesional), formulado siguiendo criterios SMART (específico, medible, alcanzable, realista y acotado en el tiempo), que refuerce su autoeficacia."
+  },
+  {
+    "numero": 22,
+    "enunciado": "Una mujer de 32 años, sin antecedentes psiquiátricos conocidos, presenta desde hace una semana una marcada disminución de la necesidad de dormir, aumento de la actividad dirigida a objetivos, verborrea y sucesivos proyectos empresariales que considera extraordinariamente exitosos pese a carecer de experiencia o recursos para desarrollarlos. Durante la entrevista manifiesta estar convencida de poseer capacidades excepcionales para resolver problemas económicos internacionales. ¿Cuál de las siguientes alteraciones psicopatológicas se corresponde mejor con el contenido del pensamiento observado?",
+    "opciones": [
+      "Ideas sobrevaloradas de perjuicio, secundarias a una interpretación errónea de acontecimientos reales.",
+      "Ideas delirantes de referencia, caracterizadas por atribuir un significado personal a acontecimientos o estímulos externos.",
+      "Ideas delirantes de perjuicio, caracterizadas por la convicción infundada de estar siendo perjudicada o perseguida.",
+      "Ideas de grandiosidad, caracterizadas por una valoración exageradamente positiva de las propias capacidades y posibilidades."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_24",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "DSM-5-TR. Trastornos bipolares y psicopatología del contenido del pensamiento.",
+    "explicacion": "La opción correcta es la D. El cuadro descrito (disminución de la necesidad de dormir, hiperactividad dirigida a objetivos, verborrea y proyectos grandiosos durante una semana) es compatible con un episodio maníaco. La convicción de poseer capacidades excepcionales o de alcanzar éxitos desproporcionados sin base real corresponde a ideas de grandiosidad o delirios megalomaníacos. No hay elementos de perjuicio ni de autorreferencialidad en el enunciado."
+  },
+  {
+    "numero": 23,
+    "enunciado": "¿Qué característica debe reunir un objetivo educativo correctamente formulado?",
+    "opciones": [
+      "Ser ambiguo.",
+      "Ser medible.",
+      "Ser genérico.",
+      "Ser complejo."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_10",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Metodología de Educación para la Salud (EpS).",
+    "explicacion": "La opción correcta es la B. En la planificación de intervenciones de Educación para la Salud (EpS), todo objetivo educativo debe estar redactado con claridad y precisión en términos de conducta observable y debe ser medible, para poder evaluar objetivamente al final del proceso si el paciente o la población ha adquirido los conocimientos, actitudes o habilidades previstas. Los objetivos ambiguos, genéricos o excesivamente complejos impiden una evaluación rigurosa."
+  },
+  {
+    "numero": 24,
+    "enunciado": "Los agentes de salud comunitarios tienen como función principal:",
+    "opciones": [
+      "Prescribir tratamientos farmacológicos.",
+      "Realizar procedimientos invasivos.",
+      "Favorecer la promoción de la salud en la comunidad.",
+      "Gestionar recursos hospitalarios."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_11",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Estrategia de Promoción de la Salud y Participación Comunitaria en el SNS.",
+    "explicacion": "La opción correcta es la C. Los agentes de salud comunitarios son personas pertenecientes a la propia comunidad, formadas y capacitadas, que actúan como puente entre los equipos de Atención Primaria y la población. Su función principal consiste en favorecer la promoción de la salud, difundir hábitos de vida saludables, facilitar la comunicación cultural y apoyar la participación comunitaria, no realizar prescripciones ni técnicas clínicas invasivas reservadas a profesionales sanitarios titulados."
+  },
+  {
+    "numero": 25,
+    "enunciado": "Ante una persona con demencia avanzada que presenta dificultades para la ingesta y episodios infecciosos repetidos, la enfermera debe considerar que:",
+    "opciones": [
+      "Son hallazgos sin relevancia pronóstica.",
+      "Indican necesariamente una enfermedad aguda reversible.",
+      "Pueden actuar como indicadores de mal pronóstico.",
+      "Constituyen criterios diagnósticos de enfermedad de Alzheimer."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_22",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guías de Cuidados Paliativos en Demencia Avanzada (criterios FAST / NECPAL).",
+    "explicacion": "La opción correcta es la C. En pacientes con demencia avanzada (por ejemplo, estadio 7 de la escala FAST), la disfagia progresiva con dificultad para la ingesta y los episodios infecciosos recurrentes (como neumonías por aspiración o infecciones urinarias de repetición) son marcadores clínicos reconocidos de fragilidad extrema y mal pronóstico vital a corto/medio plazo. Su aparición debe alertar al equipo para valorar una adecuación del esfuerzo terapéutico y un enfoque paliativo centrado en el confort."
+  },
+  {
+    "numero": 26,
+    "enunciado": "En la valoración de un paciente mediante la escala National Institutes of Health Stroke Scale (NIHSS) tras un ictus isquémico agudo, ¿cuál es el rango de puntuación total posible?",
+    "opciones": [
+      "Rango de 0 a 15 puntos.",
+      "Rango de 0 a 42 puntos.",
+      "Rango de 3 a 15 puntos.",
+      "Rango de 0 a 100 puntos."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_34",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guía de Práctica Clínica de Ictus (SEN/AHA). Escala NIHSS.",
+    "explicacion": "La opción correcta es la B. La escala NIHSS (National Institutes of Health Stroke Scale) es la herramienta estandarizada de referencia para cuantificar la gravedad del déficit neurológico en el ictus agudo. Consta de 11 ítems (algunos divididos por extremidad) y su puntuación total oscila entre 0 (sin déficit neurológico) y 42 puntos (máxima gravedad teórica). Por el contrario, el rango 3–15 corresponde a la escala de coma de Glasgow (GCS) y el rango 0–100 al índice de Barthel."
+  },
+  {
+    "numero": 27,
+    "enunciado": "Según Dorothea Orem, el objetivo prioritario de la Educación para la Salud consiste en:",
+    "opciones": [
+      "Incrementar la adherencia farmacológica.",
+      "Disminuir el número de consultas.",
+      "Potenciar la capacidad de autocuidado.",
+      "Mejorar el conocimiento biomédico."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_10",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Teoría del Déficit de Autocuidado de Dorothea Orem.",
+    "explicacion": "La opción correcta es la C. El modelo conceptual de Dorothea Orem (Teoría General de la Enfermería y Teoría del Déficit de Autocuidado) sitúa como eje central la capacidad de la persona para cuidar de sí misma (agencia de autocuidado). Desde esta perspectiva, el objetivo prioritario de la Educación para la Salud y del sistema enfermero de apoyo-educación es capacitar al individuo y a su familia para identificar sus requisitos de autocuidado y potenciar su autonomía en el mantenimiento de la salud y el bienestar."
+  },
+  {
+    "numero": 28,
+    "enunciado": "Durante la monitorización enfermera de un paciente con delirium, ¿qué herramienta se recomienda para la detección del delirium por enfermería?",
+    "opciones": [
+      "Escala de Barthel.",
+      "Mini-Mental State Examination.",
+      "NuDESC.",
+      "Escala de Norton."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_22",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guías clínicas de prevención y cribado del delirium hospitalario.",
+    "explicacion": "La opción correcta es la C. La escala Nu-DESC (Nursing Delirium Screening Scale) es una herramienta rápida, observacional y validada específicamente para que el personal de enfermería detecte el delirium en pacientes hospitalizados en cada turno. Evalúa cinco ítems (desorientación, conducta inapropiada, comunicación inapropiada, ilusiones/alucinaciones y retraso psicomotor) de 0 a 2 puntos; una puntuación ≥ 2 sugiere delirium. La escala de Barthel mide funcionalidad, el MMSE cribado cognitivo basal y Norton riesgo de LPP."
+  },
+  {
+    "numero": 29,
+    "enunciado": "En la investigación cualitativa en salud una de las técnicas más habituales que se emplea para la recolección de datos en el trabajo de campo es:",
+    "opciones": [
+      "Identificación de biomarcadores.",
+      "Historias de vida.",
+      "Recogida de variables cuantitativas.",
+      "Determinación de medidas antropométricas."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_2",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Metodología de la Investigación Cualitativa en Ciencias de la Salud.",
+    "explicacion": "La opción correcta es la B. La investigación cualitativa busca comprender en profundidad experiencias, significados, creencias y vivencias humanas en su contexto natural. Para ello emplea técnicas como las entrevistas en profundidad, los grupos focales, la observación participante y las historias de vida (relatos biográficos). En cambio, la identificación de biomarcadores, la recogida de variables cuantitativas y las medidas antropométricas son técnicas propias de la investigación cuantitativa."
+  },
+  {
+    "numero": 30,
+    "enunciado": "Al aplicar un vendaje de inmovilización o de compresión elástica en una extremidad, ¿cuál de las siguientes directrices técnicas procedimentales de enfermería es correcta para evitar complicaciones neurovasculares y mecánicas?",
+    "opciones": [
+      "Iniciar la colocación del vendaje desde la zona más proximal de la extremidad avanzando hacia la zona distal.",
+      "Aplicar la máxima tensión elástica posible a la venda de su capacidad para asegurar que no se mueva.",
+      "Cubrir por completo los dedos del pie o de la mano de forma hermética para evitar pérdidas de calor local.",
+      "Realizar el vendaje en sentido distal a proximal, manteniendo la articulación en posición funcional y dejando, siempre que sea posible, los extremos de los dedos descubiertos para la valoración neurovascular continua."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_39",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Manuales de Procedimientos de Enfermería Traumatológica. Técnica de vendajes.",
+    "explicacion": "La opción correcta es la D. Todo vendaje de inmovilización o compresión en una extremidad debe realizarse siempre en sentido distal a proximal (para favorecer el retorno venoso y evitar edema distal o estasis), manteniendo la articulación en posición funcional anatómica, aplicando una presión uniforme y no excesiva, y dejando los dedos visibles para poder vigilar periódicamente la coloración, temperatura, relleno capilar, movilidad y sensibilidad (detección precoz de compromiso neurovascular o síndrome compartimental)."
+  },
+  {
+    "numero": 31,
+    "enunciado": "En Castilla y León, el Programa Neonatal de Detección Precoz de Enfermedades Congénitas, conocido comúnmente como cribado neonatal o prueba del talón, constituye una estrategia esencial de salud pública destinada a identificar de forma temprana determinadas enfermedades que pueden pasar desapercibidas al nacimiento. Este cribado permite iniciar tratamiento precoz y evitar secuelas graves, mejorando de manera significativa el pronóstico y la calidad de vida de los recién nacidos afectados. ¿Respecto al Programa Neonatal de Detección Precoz de Enfermedades Congénitas en la prueba del talón, qué recomendación no es correcta?",
+    "opciones": [
+      "Amamantar durante la técnica o en el caso de lactancia artificial, ofrecer succión afectiva para alivio del dolor.",
+      "Secar la primera gota de sangre para evitar dilución de la muestra.",
+      "Si un círculo no se impregna totalmente, se rellenará ese mismo círculo con otra gota de sangre.",
+      "Si la muestra se toma después de las 72 horas, será necesaria una nueva muestra para realizar el cribado de fibrosis quística a los 21-28 días de vida."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_18",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Programa de Detección Precoz de Enfermedades Congénitas de Castilla y León (SACYL).",
+    "explicacion": "La opción correcta (por ser la recomendación NO correcta) es la C. En la técnica de recogida de sangre en papel de filtro para la prueba del talón, nunca debe aplicarse una segunda gota de sangre sobre un círculo que ya ha comenzado a secarse o que no se impregnó por completo (estratificación/sobresaturación), ya que esto altera la concentración de analitos y produce resultados erróneos (falsos positivos o negativos). Cada círculo debe llenarse con una única gota grande y continua que traspase completamente el papel. La analgesia no farmacológica (tetanalgesia/succión), desechar la primera gota y la pauta específica si se toma tardíamente son correctas."
+  },
+  {
+    "numero": 32,
+    "enunciado": "Usted trabaja como enfermera de Atención Primaria en una consulta de un centro de salud. Se dispone a administrar una vacuna contra el Herpes Zóster, por lo tanto, debe saber que:",
+    "opciones": [
+      "Teniendo en cuenta que se trata de una vacuna inactivada, no es posible coadministrar esta vacuna con otras incluidas en el calendario.",
+      "La pauta de vacunación consiste en dos dosis, con un intervalo mínimo de seis meses entre dosis.",
+      "En la vacunación de grupos de riesgo, aquellos pacientes que hayan recibido un trasplante de progenitores hematopoyéticos (TPH), deben recibir la primera dosis lo antes posible tras el alta hospitalaria.",
+      "Está incluida en el Calendario de vacunaciones e inmunizaciones para toda la vida de Castilla y León, recomendándose su administración en personas que cumplen 65 años, nacidos a partir del 1 de enero de 1957."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_9",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Calendario de Vacunaciones e Inmunizaciones para toda la vida de Castilla y León (SACYL).",
+    "explicacion": "La opción correcta es la D. En el Calendario de Vacunaciones e Inmunizaciones para toda la vida de Castilla y León, la vacuna frente al Herpes Zóster (vacuna recombinante inactivada, Shingrix®) está incluida sistemáticamente para las personas que cumplen 65 años (cohorte de nacidos a partir de 1957), así como en grupos de riesgo. Las otras opciones son falsas porque, al ser inactivada, sí puede coadministrarse con otras vacunas; la pauta habitual consta de 2 dosis separadas por 2 meses (intervalo mínimo de 1–2 meses según ficha técnica y grupo de riesgo, no 6 meses); y en receptores de TPH la primera dosis se administra habitualmente a partir de los 2 meses post-trasplante según criterio clínico."
+  },
+  {
+    "numero": 33,
+    "enunciado": "La bronquiolitis es una enfermedad respiratoria aguda de origen viral que provoca inflamación y obstrucción de los bronquiolos, generando dificultad respiratoria progresiva en lactantes y niños pequeños. Se manifiesta con signos como taquipnea, tiraje, sibilancias y, en ocasiones, apneas. ¿Cuál de las siguientes afirmaciones sobre la bronquiolitis es falsa?",
+    "opciones": [
+      "Es la enfermedad aguda de las vías respiratorias inferiores más frecuente en los lactantes.",
+      "El Virus Respiratorio Sincitial (VRS) es el agente etiológico responsable de la mayoría de los casos.",
+      "La inmunización frente al Virus Respiratorio Sincitial (VRS) con Nirsevimab no ha demostrado reducir las hospitalizaciones por bronquiolitis.",
+      "Los broncodilatadores no deben utilizarse de forma sistemática como tratamiento de la bronquiolitis."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_19",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Nota: en la plantilla oficial publicada figura marcada la opción D; clínicamente la falsa es la C (Nirsevimab sí reduce hospitalizaciones).",
+    "explicacion": "Según la plantilla oficial publicada por el Tribunal Calificador el 21 de diciembre de 2026, la respuesta asignada es la D. No obstante, desde el punto de vista estrictamente científico y de las guías pediátricas vigentes (AEP y Ministerio de Sanidad), la afirmación falsa es la C, ya que el anticuerpo monoclonal Nirsevimab ha demostrado ampliamente en ensayos clínicos y estudios en vida real reducir de forma muy significativa las hospitalizaciones por bronquiolitis asociada a VRS en lactantes, mientras que las guías recomiendan no utilizar broncodilatadores de forma sistemática. Conviene tener presente esta discrepancia por si se produce una rectificación en la plantilla definitiva tras el plazo de alegaciones."
+  },
+  {
+    "numero": 34,
+    "enunciado": "Una paciente ingresada con un diagnóstico reciente de cáncer, muestra conductas de irritabilidad y hostilidad hacia el personal de enfermería. Durante la entrevista manifiesta sentirse muy enfadada por la situación que está viviendo. ¿Qué mecanismo de defensa está utilizando con mayor probabilidad?",
+    "opciones": [
+      "Desplazamiento.",
+      "Proyección.",
+      "Compensación.",
+      "Sublimación."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_15",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Mecanismos de defensa del yo en la enfermedad oncológica.",
+    "explicacion": "La opción correcta es la A. El desplazamiento es un mecanismo de defensa consistente en redirigir una emoción o impulso (en este caso la ira, frustración y miedo derivados del diagnóstico de cáncer) desde su objeto original e incontrolable hacia una persona u objeto más seguro o accesible, como el personal de enfermería o los familiares. La proyección implica atribuir los propios sentimientos a los demás; la compensación busca cubrir una deficiencia con logros en otra área; y la sublimación canaliza impulsos hacia actividades socialmente valoradas."
+  },
+  {
+    "numero": 35,
+    "enunciado": "Respecto a los programas de intervención temprana en psicosis contemplados en la Estrategia de Asistencia en Salud Mental de Castilla y León 2024-2030 ¿cuál es su principal finalidad?",
+    "opciones": [
+      "Reducir la duración de la psicosis no tratada y mejorar el pronóstico funcional del paciente.",
+      "Evitar el inicio del tratamiento farmacológico durante el primer episodio psicótico.",
+      "Favorecer el ingreso hospitalario precoz de todos los pacientes diagnosticados.",
+      "Limitar la participación de la familia en el proceso terapéutico para favorecer la autonomía del paciente."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_24",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Estrategia de Asistencia en Salud Mental de Castilla y León 2024-2030 (SACYL).",
+    "explicacion": "La opción correcta es la A. Los programas de intervención temprana en primeros episodios psicóticos (PEP) recogidos en la Estrategia de Asistencia en Salud Mental de Castilla y León 2024-2030 tienen como finalidad principal detectar de forma precoz los síntomas, reducir la duración de la psicosis no tratada (DUP) e instaurar una atención intensiva, integral y comunitaria (farmacológica, psicológica, social y familiar) que mejore el pronóstico clínico y la recuperación funcional a largo plazo."
+  },
+  {
+    "numero": 36,
+    "enunciado": "De acuerdo con la estrategia organizativa del SACYL para la continuidad asistencial del paciente pluripatológico complejo crónico, ¿cuál es el rol asignado a la Enfermera Gestora de Casos en las transiciones asistenciales entre el hospital y la comunidad?",
+    "opciones": [
+      "Sustituir a la enfermera de Atención Primaria en la realización de las visitas domiciliarias de control rutinario.",
+      "Actuar como enlace clínico directo coordinando el plan de cuidados al alta con la enfermera referente de Atención Primaria antes de la salida del paciente del hospital.",
+      "Modificar de manera autónoma el tratamiento farmacológico prescrito por los facultativos especialistas hospitalarios.",
+      "Gestionar exclusivamente las agendas de citación del médico de familia del paciente."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_29",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Modelo de Gestión de Casos en SACYL para el paciente crónico complejo.",
+    "explicacion": "La opción correcta es la B. En el modelo organizativo de SACYL, la Enfermera Gestora de Casos (EGC) no sustituye a la enfermera de Atención Primaria ni modifica prescripciones médicas de forma autónoma; su función nuclear durante las transiciones asistenciales es actuar como enlace clínico directo y referente de coordinación, asegurando la planificación anticipada del alta, el traspaso estructurado de información y la continuidad del plan de cuidados con el equipo de Atención Primaria antes de que el paciente regrese al domicilio."
+  },
+  {
+    "numero": 37,
+    "enunciado": "Un paciente de 56 años con adenocarcinoma de colon descendente metastásico presenta una obstrucción intestinal secundaria al crecimiento tumoral y es programado para una intervención quirúrgica con el objetivo de resolver la obstrucción y mejorar su calidad de vida. ¿Cómo se clasifica este procedimiento según su finalidad?",
+    "opciones": [
+      "Cirugía curativa, dirigida a la resección completa del tumor y del tejido circundante.",
+      "Cirugía profiláctica, destinada a evitar la diseminación de células malignas.",
+      "Cirugía reconstructiva, orientada a restaurar la anatomía tras el tratamiento oncológico.",
+      "Cirugía paliativa, dirigida al alivio de síntomas y a mejorar la calidad de vida del paciente."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_44",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Enfermería Médico-Quirúrgica y Oncológica. Clasificación de la cirugía según su finalidad.",
+    "explicacion": "La opción correcta es la D. Cuando un tumor se encuentra en estadio metastásico avanzado y la intervención quirúrgica no persigue erradicar completamente la enfermedad neoplásica, sino resolver una complicación (como una obstrucción intestinal), aliviar síntomas o mejorar el confort y la calidad de vida del paciente, se clasifica como cirugía paliativa."
+  },
+  {
+    "numero": 38,
+    "enunciado": "Un paciente diagnosticado de diabetes mellitus tipo 2 se encuentra en la etapa de \"Contemplación\" del Modelo Transteórico de Prochaska y DiClemente frente a la modificación de sus hábitos dietéticos. ¿Cuál debe ser el objetivo prioritario de la intervención enfermera en esta fase?",
+    "opciones": [
+      "Enseñar al paciente técnicas específicas de prevención de recaídas a largo plazo.",
+      "Negociar un plan de acción concreto que comience en los próximos 7 días naturales.",
+      "Ayudar al paciente a balancear los pros y los contras del cambio de conducta, aumentando la percepción de autoeficacia.",
+      "Prescribir de forma imperativa un régimen alimentario restrictivo para forzar el paso a la fase de acción."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_10",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Modelo Transteórico del Cambio de Prochaska y DiClemente.",
+    "explicacion": "La opción correcta es la C. En la etapa de Contemplación, la persona reconoce que existe un problema y se plantea cambiar en los próximos 6 meses, pero todavía mantiene ambivalencia (ve tanto ventajas como inconvenientes). Por ello, la intervención enfermera prioritaria no es imponer un plan rígido ni trabajar recaídas (propio de la fase de mantenimiento), sino ayudar al paciente a explorar su ambivalencia, balancear pros y contras y reforzar la motivación y la autoeficacia."
+  },
+  {
+    "numero": 39,
+    "enunciado": "En relación con la escala de Braden, utilizada para valorar el riesgo de desarrollar lesiones por presión (LPP), señale la respuesta correcta:",
+    "opciones": [
+      "Está compuesta por 5 subescalas y una puntuación máxima de 23 puntos.",
+      "Una puntuación baja indica un menor riesgo de desarrollar lesiones por presión.",
+      "Está compuesta por 6 subescalas: movilidad, nutrición, humedad, roce y peligro de lesiones, actividad y percepción sensorial.",
+      "Una puntuación alta indica un mayor riesgo de desarrollar lesiones por presión."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_45",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "GNEAUPP. Escala Braden de valoración del riesgo de LPP.",
+    "explicacion": "La opción correcta es la C. La escala de Braden consta exactamente de 6 subescalas: percepción sensorial, exposición a la humedad, actividad, movilidad, nutrición (puntuadas de 1 a 4) y roce/peligro de lesiones cutáneas (puntuada de 1 a 3), sumando un rango total de 6 a 23 puntos. A menor puntuación, mayor es el riesgo de desarrollar lesiones por presión (≤12 riesgo alto, 13–14 riesgo moderado, 15–16 riesgo bajo)."
+  },
+  {
+    "numero": 40,
+    "enunciado": "Respecto al Método de Exploración Clínica Volumen-Viscosidad (MECV-V) como método diagnóstico para la disfagia, señale la respuesta correcta:",
+    "opciones": [
+      "Se inicia administrando 20 ml de líquido de viscosidad líquida.",
+      "Se comienza con 5 ml de viscosidad néctar y se progresa según tolerancia.",
+      "La textura pudin debe administrarse siempre en primer lugar.",
+      "No requiere monitorización durante la prueba."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_34",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Método de Exploración Clínica Volumen-Viscosidad (MECV-V, Clavé et al.).",
+    "explicacion": "La opción correcta es la B. El método MECV-V es una prueba de cribado clínico a pie de cama para evaluar la seguridad y eficacia de la deglución mediante bolos de distintas viscosidades (néctar, líquido y pudin) y volúmenes crecientes (5, 10 y 20 ml). Por seguridad, siempre se inicia con un bolo de 5 ml en viscosidad néctar y se va progresando según la tolerancia del paciente, monitorizando en todo momento con pulsioximetría la posible caída de la saturación de oxígeno (≥3%) como signo de aspiración silente."
+  },
+  {
+    "numero": 41,
+    "enunciado": "Para la planificación de recursos de un Centro de Salud, la Dirección de Enfermería analiza el \"Crecimiento Vegetativo o Natural\" de su zona básica de salud. ¿Cómo se calcula conceptualmente este indicador demográfico?",
+    "opciones": [
+      "Sumando el número total de inmigrantes y el número total de nacidos vivos en un territorio.",
+      "Restando el número total de defunciones al número total de nacimientos vivos en un periodo determinado.",
+      "Dividiendo el número anual de nacimientos entre el número anual de defunciones y multiplicando el resultado por cien.",
+      "Restando el número de emigrantes del número de inmigrantes registrados en la zona durante el mismo año."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_6",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Demografía Sanitaria. Indicadores de dinámica poblacional.",
+    "explicacion": "La opción correcta es la B. El crecimiento vegetativo o natural (CV) mide el cambio de población debido exclusivamente a los fenómenos biológicos de natalidad y mortalidad, sin incluir los movimientos migratorios. Se calcula restando el número total de defunciones (D) al número total de nacimientos vivos (N) en un periodo determinado: CV = Nacimientos − Defunciones. La diferencia entre inmigrantes y emigrantes corresponde al saldo migratorio."
+  },
+  {
+    "numero": 42,
+    "enunciado": "Según la Jerarquía de las Necesidades de Abraham Maslow, ¿cuál es el orden correcto de priorización, desde la base hasta la cúspide, que la enfermera debe considerar para comprender la motivación humana y priorizar los cuidados?",
+    "opciones": [
+      "Autorrealización, Estima (Reconocimiento), Sociales (Afiliación), Seguridad, Fisiológicas.",
+      "Fisiológicas, Seguridad, Sociales (Afiliación), Estima (Reconocimiento), Autorrealización.",
+      "Seguridad, Sociales (Afiliación), Fisiológicas, Autorrealización, Estima (Reconocimiento).",
+      "Fisiológicas, Sociales (Afiliación), Seguridad, Estima (Reconocimiento), Autorrealización."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_14",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Teoría de la Jerarquía de las Necesidades Humanas de Abraham Maslow.",
+    "explicacion": "La opción correcta es la B. En la pirámide de Maslow, las necesidades humanas se organizan jerárquicamente desde la base (necesidades básicas de supervivencia) hasta la cúspide (crecimiento personal) en el siguiente orden: 1) Fisiológicas (respiración, agua, alimentación, sueño), 2) Seguridad (física, laboral, estabilidad), 3) Sociales o de afiliación (afecto, pertenencia, amistad), 4) Estima o reconocimiento (autoestima, respeto, éxito) y 5) Autorrealización (desarrollo del máximo potencial personal)."
+  },
+  {
+    "numero": 43,
+    "enunciado": "Cuando en un estudio de investigación hablamos de los criterios de elegibilidad de la muestra, nos estamos refiriendo a:",
+    "opciones": [
+      "La elección aleatoria de los participantes del estudio.",
+      "Criterios de selección de las variables dependientes e independientes.",
+      "Criterios de inclusión y exclusión utilizados para definir las características de la población que se incluirá en el estudio.",
+      "Criterios para formar al equipo investigador."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_2",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Metodología de Investigación en Enfermería.",
+    "explicacion": "La opción correcta es la C. Los criterios de elegibilidad de la muestra son las normas definidas a priori por el equipo investigador —divididas en criterios de inclusión y criterios de exclusión— que delimitan con precisión qué características deben cumplir los sujetos de la población accesible para poder ser seleccionados o no en el estudio, garantizando la validez interna y la seguridad de los participantes."
+  },
+  {
+    "numero": 44,
+    "enunciado": "Durante la revisión periódica del tratamiento de un paciente de 83 años con polifarmacia adecuada (8 fármacos prescritos), la enfermera detecta errores frecuentes en la administración y dudas sobre la finalidad de algunos medicamentos. Según las recomendaciones para optimizar la adherencia terapéutica en el anciano, ¿cuál sería la actuación más adecuada?",
+    "opciones": [
+      "Mantener el régimen terapéutico actual e insistir en la importancia de cumplir las prescripciones.",
+      "Suspender todos los medicamentos potencialmente inapropiados antes de realizar una valoración clínica.",
+      "Simplificar el régimen terapéutico, evaluar periódicamente el cumplimiento e implicar al paciente y/o cuidador en el tratamiento.",
+      "Priorizar la revisión anual de la medicación para reducir intervenciones innecesarias."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_21",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guías de Adherencia Terapéutica y Manejo de la Polifarmacia en el Anciano.",
+    "explicacion": "La opción correcta es la C. Cuando un anciano polimedicado comete errores en la toma o desconoce para qué sirve cada fármaco, la estrategia más efectiva y segura es revisar y simplificar el régimen terapéutico (reduciendo tomas diarias, usando combinaciones fijas o sistemas personalizados de dosificación si procede), realizar seguimiento periódico del cumplimiento e implicar activamente tanto al paciente como al cuidador principal mediante educación clara y comprensible."
+  },
+  {
+    "numero": 45,
+    "enunciado": "En la escena de un incidente con múltiples víctimas, una víctima presenta una frecuencia respiratoria de 18 respiraciones por minuto, y un tiempo de relleno capilar de 4 segundos. Según el método START, ¿qué prioridad de triaje le corresponde?",
+    "opciones": [
+      "Amarilla (Prioridad 2).",
+      "Roja (Prioridad 1).",
+      "Verde (Prioridad 1).",
+      "Amarilla (Prioridad 1)."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_28",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Método de Triaje Básico START (Simple Triage and Rapid Treatment).",
+    "explicacion": "La opción correcta es la B. El método START evalúa de forma secuencial: 1) ¿Camina? (no se indica que camine), 2) Respiración (18 rpm está dentro de lo normal, ≤30 rpm), 3) Perfusión/circulación: se comprueba el pulso radial o el relleno capilar. Un relleno capilar superior a 2 segundos (en este caso, 4 segundos) indica hipoperfusión grave/shock, por lo que la víctima se clasifica inmediatamente como Roja (Prioridad 1, atención inmediata)."
+  },
+  {
+    "numero": 46,
+    "enunciado": "En relación con la coadministración de vacunas, señale la incorrecta.",
+    "opciones": [
+      "Las vacunas parenterales han de administrarse por separado en zonas anatómicas distintas, con jeringas distintas.",
+      "Las inyectadas en una misma extremidad deben distanciarse 2,5 mm como mínimo, para individualizar las posibles reacciones locales.",
+      "Las vacunas inactivadas pueden administrarse en cualquier momento antes o después de cualquier otra vacuna, atenuada o inactivada.",
+      "Por norma general, la administración no simultánea de vacunas parenterales atenuadas debe separarse por un intervalo mínimo de 4 semanas."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_9",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Manual de Vacunas en Línea de la AEP y Ponencia de Programa y Registro de Vacunaciones.",
+    "explicacion": "La opción correcta (por ser la incorrecta) es la B. Cuando es necesario administrar dos o más vacunas parenterales en la misma extremidad anatómica, deben distanciarse al menos 2,5 cm (una pulgada, no 2,5 mm) para poder diferenciar claramente si aparece una reacción local a cuál de las vacunas corresponde. Las demás opciones reflejan las reglas generales oficiales de coadministración e intervalos."
+  },
+  {
+    "numero": 47,
+    "enunciado": "En relación con el contacto piel con piel, existen riesgos en la \"separación precoz inmediata\" del recién nacido de la madre. Cuál de las siguientes afirmaciones es falsa:",
+    "opciones": [
+      "Aumenta la secreción de oxitocina materna, favoreciendo la eyección de calostro y disminuyendo el riesgo de hemorragia posparto.",
+      "Para favorecer que la primera toma al pecho del recién nacido se haga de forma espontánea, el tiempo mínimo de contacto ininterrumpido recomendado será de al menos 50 minutos, siendo deseable prolongarlo hasta los 120 minutos.",
+      "Mejora la estabilidad térmica y metabólica del recién nacido.",
+      "No se recomienda prolongar el contacto piel con piel más allá de los primeros 100 minutos de vida."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_17",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Estrategia de Atención al Parto Normal (Ministerio de Sanidad) e IHAN.",
+    "explicacion": "La opción correcta (por ser la falsa) es la D. No existe ningún límite máximo de 100 minutos para el contacto piel con piel tras el nacimiento; al contrario, las recomendaciones de la OMS, la IHAN y la Estrategia de Atención al Parto Normal aconsejan mantenerlo ininterrumpidamente al menos hasta que realice la primera toma espontánea y prolongarlo todo el tiempo que la madre y el recién nacido deseen (siempre bajo vigilancia adecuada de la postura y la vía aérea del bebé)."
+  },
+  {
+    "numero": 48,
+    "enunciado": "Durante la valoración de un paciente con sospecha de meningitis, ¿qué signo clínico se manifiesta mediante flexión involuntaria de las rodillas y caderas al flexionar pasivamente el cuello del paciente?",
+    "opciones": [
+      "Signo de Kerning.",
+      "Signo de Babinski.",
+      "Signo de Brudzinski.",
+      "Signo de Homans."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_20",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Semiología Neurológica e Infecciosa. Signos de irritación meníngea.",
+    "explicacion": "La opción correcta es la C. El signo de Brudzinski es positivo cuando, estando el paciente en decúbito supino, al flexionar pasivamente el cuello hacia el pecho se produce una flexión refleja e involuntaria de las caderas y las rodillas debido a la irritación meníngea. El signo de Kernig evalúa la resistencia/dolor al extender la rodilla con la cadera flexionada a 90°; Babinski indica lesión piramidal y Homans se asocia clásicamente (con baja especificidad) a trombosis venosa profunda."
+  },
+  {
+    "numero": 49,
+    "enunciado": "¿Cuál de las siguientes circunstancias justificaría con mayor solidez la implantación de un programa poblacional de detección precoz?",
+    "opciones": [
+      "Enfermedad frecuente, sin tratamiento eficaz.",
+      "Enfermedad rara con elevada mortalidad.",
+      "Enfermedad con fase preclínica detectable y tratamiento eficaz cuando se diagnostica precozmente.",
+      "Enfermedad de evolución aguda y rápida."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_8",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Criterios de Wilson y Jungner para programas de cribado poblacional (OMS).",
+    "explicacion": "La opción correcta es la C. Según los criterios clásicos de Wilson y Jungner adoptados por la OMS, un programa de cribado o detección precoz (prevención secundaria) solo está justificado cuando la enfermedad constituye un problema de salud relevante, posee una fase preclínica o asintomática detectable mediante una prueba válida y aceptable, y dispone de un tratamiento eficaz cuyo inicio temprano mejora significativamente el pronóstico respecto al tratamiento en fase sintomática."
+  },
+  {
+    "numero": 50,
+    "enunciado": "¿Cuál de las siguientes hepatitis se transmite por vía fecal- oral, requiriendo especial énfasis en la higiene de manos y control de alimentos?",
+    "opciones": [
+      "Hepatitis B",
+      "Hepatitis C",
+      "Hepatitis A",
+      "Hepatitis D"
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_20",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Enfermedades Transmisibles. Hepatitis víricas.",
+    "explicacion": "La opción correcta es la C. El virus de la hepatitis A (VHA) —al igual que el virus de la hepatitis E— se transmite principalmente por vía fecal-oral, a través de agua o alimentos contaminados o por contacto estrecho persona a persona. Por ello, las medidas preventivas esenciales son la higiene de manos, el saneamiento ambiental, el control alimentario y la vacunación. Por el contrario, las hepatitis B, C y D se transmiten fundamentalmente por vía parenteral, sexual o vertical."
+  },
+  {
+    "numero": 51,
+    "enunciado": "Según la definición propuesta por el Grupo Nacional para el Estudio y Asesoramiento en Úlceras por Presión y Heridas Crónicas (GNEAUPP), ¿cuál de las siguientes afirmaciones corresponde al concepto de Lesión Cutánea Relacionada con la Dependencia (LCRD)?",
+    "opciones": [
+      "Lesión cutánea producida fundamentalmente por mecanismos de presión, fricción o cizalla en personas con movilidad reducida.",
+      "Daño de la piel y/o tejidos subyacentes que aparece en una persona con pérdida temporal o permanente de autonomía física, mental, intelectual o sensorial, relacionada con edad, discapacidad, enfermedad o proceso de salud que requiere ayuda para las actividades básicas.",
+      "Lesiones presentes únicamente en personas con discapacidad o edad avanzada que precisan institucionalización.",
+      "Lesión cutánea producida fundamentalmente por una fuerza de presión mantenida sobre una prominencia ósea en una persona sin limitación funcional."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_45",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "GNEAUPP. Marco conceptual de las Lesiones Cutáneas Relacionadas con la Dependencia (LCRD).",
+    "explicacion": "La opción correcta es la B. El GNEAUPP define las Lesiones Cutáneas Relacionadas con la Dependencia (LCRD) como un concepto paraguas que engloba el daño de la piel y/o tejidos subyacentes (incluyendo LPP, lesiones por humedad, fricción, cizalla o mixtas) en una persona con pérdida temporal o permanente de autonomía física, mental, intelectual o sensorial que requiere ayuda para las actividades básicas de la vida diaria. No se limitan a personas institucionalizadas ni únicamente al mecanismo de presión."
+  },
+  {
+    "numero": 52,
+    "enunciado": "Dos métodos anticonceptivos presentan un índice de Pearl de 0,2 y 2,1 respectivamente. ¿Cuál de las siguientes afirmaciones es la más correcta?",
+    "opciones": [
+      "El primer método reduce el riesgo de embarazo un 90,5% respecto al segundo.",
+      "El segundo método produce aproximadamente diez veces más embarazos por cada 100 mujeres-año de uso que el primero.",
+      "Ambos métodos presentan una eficacia clínica similar, ya que ambos tienen un índice de Pearl inferior a 3.",
+      "El índice de Pearl permite comparar la eficacia de los métodos independientemente del uso correcto o típico."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_16",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Salud Sexual y Reproductiva. Índice de Pearl.",
+    "explicacion": "La opción correcta es la B. El índice de Pearl expresa el número de embarazos no deseados que ocurren por cada 100 mujeres-año de uso de un método anticonceptivo. Si un método tiene un índice de 0,2 y otro de 2,1, el cociente es 2,1 / 0,2 = 10,5, lo que significa que el segundo produce aproximadamente diez veces más embarazos por cada 100 mujeres-año de uso que el primero. Aunque la reducción relativa es efectivamente (2,1 − 0,2)/2,1 ≈ 90,5%, la interpretación directa y más precisa de la razón de tasas que marca la plantilla oficial es la opción B."
+  },
+  {
+    "numero": 53,
+    "enunciado": "En la valoración de enfermería de un paciente con VIH, en el concepto de \"periodo ventana\" se refiere a:",
+    "opciones": [
+      "El tiempo que tarde el paciente en desarrollar los síntomas del SIDA.",
+      "El intervalo entre la infección inicial y el momento en que las pruebas de laboratorio pueden detectar anticuerpos.",
+      "El tiempo de espera entre las dosis del tratamiento antirretroviral.",
+      "El periodo en el que el paciente no puede transmitir el virus."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_20",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guía de Diagnóstico Precoz del VIH (Ministerio de Sanidad).",
+    "explicacion": "La opción correcta es la B. El periodo ventana en la infección por VIH es el lapso que transcurre desde el momento en que se produce la exposición/infección inicial hasta que el organismo genera suficientes anticuerpos (o antígenos/material genético) para que las pruebas diagnósticas de laboratorio den un resultado positivo (seroconversión). Durante este periodo la prueba puede resultar falsamente negativa, pero el paciente sí tiene alta carga viral y puede transmitir el virus."
+  },
+  {
+    "numero": 54,
+    "enunciado": "Si modificamos el nivel de confianza de un intervalo del 95% al 99% utilizando la misma muestra de pacientes, ¿qué efecto directo se produce en la amplitud del intervalo calculado?",
+    "opciones": [
+      "La amplitud del intervalo permanece exactamente igual.",
+      "El intervalo se vuelve más estrecho (menor amplitud).",
+      "El intervalo se vuelve más ancho (mayor amplitud).",
+      "El intervalo se desplaza hacia la izquierda de la media muestral."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_4",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Bioestadística Inferencial. Intervalos de confianza.",
+    "explicacion": "La opción correcta es la C. Manteniendo constante el tamaño muestral y la variabilidad de los datos, al aumentar el nivel de confianza (por ejemplo, del 95% al 99%) aumenta el valor crítico z (de 1,96 a 2,58). Esto incrementa el error estándar multiplicado (margen de error) y, por tanto, hace que el intervalo de confianza sea más ancho (mayor amplitud, menor precisión) para tener mayor seguridad de contener el verdadero parámetro poblacional."
+  },
+  {
+    "numero": 55,
+    "enunciado": "Dentro de los diseños de investigación cuantitativa utilizados en epidemiología, ¿cuál de las siguientes opciones describe una ventaja metodológica característica de los estudios de casos y controles?",
+    "opciones": [
+      "Permite estimar de forma directa la incidencia de la enfermedad en los grupos de expuestos y no expuestos.",
+      "Son diseños idóneos, eficientes y de bajo coste para el estudio de enfermedades que presentan una baja prevalencia o períodos de latencia muy largos.",
+      "Al basarse en registros pasados o entrevistas sobre exposiciones previas, están completamente libres del sesgo de memoria.",
+      "Tienen una duración temporal muy corta y un coste económico mínimo al no requerir el seguimiento de los sujetos a lo largo del tiempo."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_5",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Epidemiología Analítica. Estudios de casos y controles.",
+    "explicacion": "La opción correcta es la B. Los estudios de casos y controles parten de individuos con la enfermedad (casos) y sin ella (controles) para mirar hacia atrás en busca de exposiciones previas. Por su carácter retrospectivo, son especialmente eficientes, rápidos y económicos para estudiar enfermedades raras (baja prevalencia) o con periodos de latencia muy largos. Como limitaciones, no permiten calcular directamente la incidencia (utilizan Odds Ratio) y son vulnerables al sesgo de memoria."
+  },
+  {
+    "numero": 56,
+    "enunciado": "Dentro de los diseños de investigación experimentales se encuentran los estudios:",
+    "opciones": [
+      "Descriptivos.",
+      "Cohortes.",
+      "Estudios controlados aleatorizados.",
+      "Casos y controles."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_2",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Metodología de la Investigación Cuantitativa. Clasificación de diseños.",
+    "explicacion": "La opción correcta es la C. Los estudios experimentales se caracterizan porque el investigador manipula activamente la variable independiente (intervención) y controla la asignación de los participantes. El ensayo clínico controlado aleatorizado (ECA) es el patrón oro de los diseños experimentales. Los estudios descriptivos, de cohortes y de casos y controles son todos diseños observacionales, donde el investigador no interviene."
+  },
+  {
+    "numero": 57,
+    "enunciado": "¿Qué criterio epidemiológico temporal y de presentación define conceptualmente a una Infección Nosocomial o Infección Asociada a la Asistencia Sanitaria?",
+    "opciones": [
+      "Aquella que se manifiesta al menos 48-72 horas después del ingreso hospitalario y que no estaba presente ni en período de incubación en el momento de la admisión del paciente.",
+      "Cualquier proceso infeccioso de origen comunitario que debute en las primeras 12 horas desde que el paciente ingresa en el servicio de urgencias.",
+      "Únicamente las infecciones transmisibles que afectan al personal sanitario de forma directa durante el desarrollo de su jornada laboral.",
+      "Aquella producida de forma exclusiva por bacterias multirresistentes dentro de una unidad de cuidados críticos o de reanimación."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_5",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Criterios CDC/ECDC y estudio EPINE de vigilancia de infecciones nosocomiales.",
+    "explicacion": "La opción correcta es la A. Una Infección Asociada a la Asistencia Sanitaria (IAAS) o infección nosocomial es aquella que contrae el paciente durante su estancia en un centro sanitario, que no estaba presente ni en periodo de incubación en el momento del ingreso y que, por criterio temporal epidemiológico estándar, se manifiesta a partir de las 48–72 horas tras la admisión (o incluso después del alta en el caso de infecciones de localización quirúrgica)."
+  },
+  {
+    "numero": 58,
+    "enunciado": "¿Cuál de los siguientes hallazgos orienta con mayor probabilidad hacia un estado hiperosmolar hiperglucémico?",
+    "opciones": [
+      "Respiración de Kussmaul.",
+      "Cetonuria intensa.",
+      "Glucemia superior a 600mg/dl con deshidratación marcada.",
+      "Dolor abdominal"
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_38",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guías ADA / Endocrinología Clínica. Complicaciones agudas de la diabetes.",
+    "explicacion": "La opción correcta es la C. El síndrome hiperosmolar hiperglucémico (SHH), típico de la diabetes mellitus tipo 2, se caracteriza por hiperglucemia extrema (habitualmente > 600 mg/dl), hiperosmolaridad plasmática (> 320 mOsm/kg) y deshidratación grave, con ausencia o mínima presencia de cetosis/acidosis. Por el contrario, la respiración de Kussmaul, la cetonuria intensa y el dolor abdominal son hallazgos clásicos de la cetoacidosis diabética (CAD)."
+  },
+  {
+    "numero": 59,
+    "enunciado": "Un paciente en tratamiento crónico con digoxina acude al servicio de urgencias manifestando anorexia, náuseas, emesis y alteraciones visuales caracterizadas por xantopsia. Ante la sospecha clínica fundamentada en las propiedades farmacocinéticas de este glucósido cardiotónico, ¿cómo se clasifica conceptualmente este cuadro clínico?",
+    "opciones": [
+      "Efecto colateral inherente a la acción farmacológica principal del principio activo a dosis terapéuticas.",
+      "Reacción adversa por hipersensibilidad inmediata mediada por inmunoglobulinas E (tipo I de Coombs y Gell).",
+      "Manifestación clínica de toxicidad digital por sobredosificación relativa o acumulación tisular.",
+      "Efecto secundario indirecto derivado de la depleción del espacio extracelular de magnesio."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_30",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Farmacología Clínica. Intoxicación digitálica.",
+    "explicacion": "La opción correcta es la C. La digoxina es un glucósido cardiotónico de estrecho margen terapéutico (0,5–2 ng/ml). La presencia de síntomas digestivos (anorexia, náuseas, vómitos) junto a alteraciones visuales características como la xantopsia (visión amarillenta o halos alrededor de las luces) constituye una manifestación clásica de intoxicación o toxicidad digitálica por acumulación tisular o sobredosificación relativa (frecuentemente favorecida por insuficiencia renal o hipopotasemia)."
+  },
+  {
+    "numero": 60,
+    "enunciado": "Respecto al Virus del Papiloma Humano (VPH) y al riesgo oncogénico, ¿cuál de las siguientes afirmaciones es falsa?",
+    "opciones": [
+      "La persistencia de la infección por VPH de alto riesgo constituye el principal factor para el desarrollo del cáncer de cuello uterino.",
+      "El VPH-16 presenta mayor capacidad oncogénica que el VPH-18.",
+      "Todos los genotipos de alto riesgo presentan un potencial oncogénico equivalente.",
+      "La mayoría de las infecciones por VPH en mujeres jóvenes se resuelven espontáneamente."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_16",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Estrategia de Prevención del Cáncer de Cuello Uterino (OMS/AEPCC).",
+    "explicacion": "La opción correcta (por ser la falsa) es la C. Aunque existen varios genotipos de VPH catalogados como de alto riesgo oncogénico (16, 18, 31, 33, 45, etc.), no todos poseen el mismo potencial oncogénico. Los genotipos VPH-16 y VPH-18 son los más agresivos y responsables en conjunto de aproximadamente el 70% de los cánceres de cérvix, teniendo el VPH-16 mayor prevalencia y capacidad oncogénica global que el resto."
+  },
+  {
+    "numero": 61,
+    "enunciado": "En el marco de la gestión de la cadena de frío en un Centro de Salud de Atención Primaria, la enfermera es responsable de la correcta recepción y almacenamiento de las vacunas. Atendiendo a las recomendaciones oficiales de salud pública para minimizar los riesgos térmicos internos, ¿cuál es la disposición correcta y ordenada de las vacunas dentro del frigorífico?:",
+    "opciones": [
+      "Ubicar las vacunas más sensibles a la congelación en la bandeja superior en contacto directo con la placa de refrigeración trasera para asegurar su enfriamiento.",
+      "Colocar las vacunas en las estanterías o bandejas centrales, manteniendo una separación física entre envases para posibilitar el flujo de aire, y evitando su proximidad a las paredes y su almacenamiento en la puerta.",
+      "Colocar acumuladores de frío congelados en contacto directo con los viales que contengan vacunas de virus vivos atenuados.",
+      "Maximizar el espacio útil rellenando todos los intersticios y huecos libres para dotar al habitáculo de un mayor aislamiento térmico pasivo."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_9",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Protocolo de Cadena de Frío y Conservación de Vacunas de Castilla y León.",
+    "explicacion": "La opción correcta es la B. Para garantizar la estabilidad térmica entre +2 °C y +8 °C, las vacunas deben ubicarse en las bandejas centrales del frigorífico, separadas entre sí y de las paredes para permitir la libre circulación del aire frío. Nunca deben almacenarse en la puerta (donde hay grandes oscilaciones térmicas al abrir y cerrar) ni pegadas a la placa evaporadora trasera (riesgo de congelación)."
+  },
+  {
+    "numero": 62,
+    "enunciado": "Una enfermera de Atención Primaria realiza la valoración del desarrollo cognitivo a un niño de 8 años. Durante la entrevista y la observación, comprueba que es capaz de realizar clasificaciones, seriaciones y operaciones lógicas relacionadas con objetos. Además, demuestra comprensión de la conservación de la materia y de la reversibilidad de las acciones. De acuerdo con la Teoría del Desarrollo Cognitivo de Jean Piaget, ¿en qué estadio o período se encuentra este menor?",
+    "opciones": [
+      "Operaciones Formales.",
+      "Operaciones Concretas.",
+      "Preoperacional.",
+      "Sensorio-motor."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_18",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Teoría del Desarrollo Cognitivo de Jean Piaget.",
+    "explicacion": "La opción correcta es la B. Según Jean Piaget, el estadio de las Operaciones Concretas abarca aproximadamente de los 7 a los 11 años. Durante esta etapa, el niño supera el egocentrismo preoperacional y adquiere pensamiento lógico aplicado a situaciones y objetos concretos, desarrollando capacidades clave como la clasificación, la seriación, la conservación (de masa, volumen, número) y la reversibilidad."
+  },
+  {
+    "numero": 63,
+    "enunciado": "¿Cuál de los siguientes cambios fisiológicos aparece más precozmente durante la fase de excitación de la respuesta sexual humana?",
+    "opciones": [
+      "Contracciones rítmicas del tercio externo de la vagina.",
+      "Elevación del útero por efecto de la vasocongestión (\"tenting uterino\").",
+      "Período refractario.",
+      "Contracción del esfínter anal."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_16",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Modelo de la Respuesta Sexual Humana de Masters y Johnson.",
+    "explicacion": "La opción correcta es la B. Dentro de las fases descritas por Masters y Johnson (excitación, meseta, orgasmo y resolución), la vasocongestión pélvica es el fenómeno más precoz de la fase de excitación, produciendo en la mujer lubricación vaginal y elevación y ensanchamiento del útero (\"tenting uterino\"). Las contracciones rítmicas de la vagina y del esfínter anal ocurren durante el orgasmo, y el periodo refractario pertenece a la fase de resolución."
+  },
+  {
+    "numero": 64,
+    "enunciado": "La taxonomía II de NANDA-I se define como:",
+    "opciones": [
+      "Ordenación sistemática de los fenómenos que surgen como resultado del razonamiento clínico y que definen el conocimiento de la disciplina enfermera.",
+      "Terminología necesaria directa o indirectamente para describir afecciones de salud y actividades sanitarias.",
+      "Ordenación sistemática de elementos, conceptos o fenómenos basada en características, propiedades o criterios compartidos; implica agrupar cosas similares y separar cosas distintas en categorías diferentes para facilitar su recuperación.",
+      "Información compleja que permite diferenciar los elementos categorizados en la disciplina enfermera."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_1",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "NANDA International. Taxonomía II.",
+    "explicacion": "La opción correcta es la A. Mientras que el concepto general de «taxonomía» alude a la clasificación sistemática de elementos (opción C), la Taxonomía II de NANDA-I específicamente se define como una ordenación sistemática de los fenómenos (diagnósticos enfermeros) que surgen como resultado del razonamiento clínico y que definen el conocimiento propio de la disciplina enfermera, estructurada en 3 niveles (dominios, clases y diagnósticos) y 7 ejes."
+  },
+  {
+    "numero": 65,
+    "enunciado": "Según la New York Heart Association (NYHA), la clasificación funcional de la insuficiencia cardiaca está basada en la gravedad de los síntomas y la actividad física. Para un paciente que presenta marcada limitación de la actividad física, cómodo en reposo, pero una actividad menor que la ordinaria que produce disnea, fatiga o palpitaciones corresponde a una:",
+    "opciones": [
+      "Clase I",
+      "Clase II",
+      "Clase III",
+      "Clase IV"
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_36",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Clasificación Funcional de la New York Heart Association (NYHA).",
+    "explicacion": "La opción correcta es la C. La clasificación funcional de la NYHA divide la insuficiencia cardíaca en 4 clases: Clase I (sin limitación de la actividad física ordinaria), Clase II (ligera limitación; cómodo en reposo, actividad ordinaria produce síntomas), Clase III (marcada limitación; cómodo en reposo, pero actividades menores que la ordinaria provocan disnea, fatiga o palpitaciones) y Clase IV (incapacidad para realizar cualquier actividad sin molestias; síntomas presentes incluso en reposo)."
+  },
+  {
+    "numero": 66,
+    "enunciado": "Uno de los fines últimos de un trabajo científico es la difusión y el compartir con la comunidad científica los hallazgos encontrados. Para ello, una de las fórmulas más habituales es la publicación en revistas científicas de calidad reconocida y para ello se utilizan los índices de calidad como el factor de impacto (IF) del Journal Citation Reports (JCR). Señale cuál es la definición correcta de este:",
+    "opciones": [
+      "Publicaciones de un investigador en orden descendente.",
+      "Número de veces que se cita un artículo por término medio en una revista concreta (ratio entre las citas y los artículos citados de reciente publicación).",
+      "Número de instituciones más citadas por especialidades.",
+      "Repercusión, actividad y consumo de información de revistas de ámbito nacional (español) e iberoamericano."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_2",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Indicadores Bibliométricos. Journal Citation Reports (JCR).",
+    "explicacion": "La opción correcta es la B. El factor de impacto (Impact Factor, IF) publicado en el Journal Citation Reports (JCR) es un indicador bibliométrico que mide la repercusión media de los artículos de una revista científica. Se calcula dividiendo el número total de citas recibidas en un año determinado por los artículos publicados en esa revista durante los dos años anteriores, entre el número total de artículos citables publicados en ese mismo periodo de dos años."
+  },
+  {
+    "numero": 67,
+    "enunciado": "Una mujer de 42 años acude a consulta de Enfermería por tercera vez en dos meses por cefalea, dolor lumbar inespecífico y ansiedad. Durante la entrevista, realizada sin acompañantes, niega sufrir violencia, aunque la enfermera detecta varios indicadores de sospecha. Según la Guía de actuación sanitaria frente a la violencia de género del Sistema Nacional de Salud, ¿cuál es la actuación más adecuada?",
+    "opciones": [
+      "Respetar la negativa de la paciente y dar por finalizada la valoración, al no existir confirmación de violencia.",
+      "Registrar de forma objetiva los hallazgos en la historia clínica, ofrecer apoyo, facilitar información sobre los recursos disponibles y programar seguimiento.",
+      "Comunicar obligatoriamente el caso a las Fuerzas y Cuerpos de Seguridad del Estado, aunque la mujer no preste su consentimiento y no exista riesgo vital.",
+      "Solicitar valoración por Salud Mental antes de continuar cualquier actuación relacionada con la sospecha de violencia."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_26",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Protocolo Común para la Actuación Sanitaria ante la Violencia de Género en el SNS.",
+    "explicacion": "La opción correcta es la B. Cuando existen indicadores de sospecha pero la mujer no reconoce la violencia de género en ese momento, el protocolo del SNS establece no forzarla ni cerrar la puerta: debe respetarse su tiempo y decisión, registrar objetivamente los signos y hallazgos en la historia clínica, mostrar una actitud empática de apoyo, dejarle información sobre recursos de ayuda (como el 016) y programar un seguimiento cercano en consulta."
+  },
+  {
+    "numero": 68,
+    "enunciado": "Una enfermera atiende a un paciente con demencia moderada ingresado por neumonía. Durante las primeras 24 horas observa aumento de la desorientación, ansiedad y conductas de oposición a los cuidados. ¿Cuál sería la intervención más adecuada?",
+    "opciones": [
+      "Limitar las visitas familiares para reducir estímulos ambientales.",
+      "Favorecer la orientación mediante un entorno familiar, minimizando los cambios de unidad y permitiendo elementos personales en la habitación.",
+      "Restringir la movilidad del paciente hasta la resolución del cuadro agudo.",
+      "Reducir las interacciones con el paciente para evitar incrementar la ansiedad."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_22",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Cuidados de Enfermería en el paciente con demencia hospitalizado.",
+    "explicacion": "La opción correcta es la B. En los pacientes con demencia hospitalizados, los cambios bruscos de entorno, el aislamiento y la restricción de movilidad precipitan y agravan la desorientación, el delirium y la agitación. Las medidas no farmacológicas de primera elección consisten en crear un ambiente tranquilo y familiar, minimizar traslados de habitación o unidad, facilitar el acompañamiento de sus cuidadores/familiares y permitir objetos personales de referencia."
+  },
+  {
+    "numero": 69,
+    "enunciado": "Las secciones principales de un informe de investigación son:",
+    "opciones": [
+      "Observación; planificación; intervención; resolución.",
+      "Equipo investigador; memoria científica; memoria económica; cronograma.",
+      "Introducción; métodos; resultados; discusión; conclusiones.",
+      "Resumen; población a estudio; bibliografía; agradecimientos."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_2",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Estructura IMRyD de informes y artículos científicos.",
+    "explicacion": "La opción correcta es la C. La estructura estándar internacional para la presentación de informes y artículos originales de investigación en ciencias de la salud es el formato IMRyD (Introducción, Métodos, Resultados y Discusión, culminando con las Conclusiones), que permite al lector seguir de forma lógica qué problema se estudia, cómo se hizo, qué se encontró y qué significado clínico o científico tienen los hallazgos."
+  },
+  {
+    "numero": 70,
+    "enunciado": "¿Cuál de los siguientes indicadores demográficos se considera uno de los mejores y más sensibles medidores del nivel de desarrollo sanitario y socioeconómico de una población o país?",
+    "opciones": [
+      "La Tasa Bruta de Mortalidad.",
+      "La Tasa de Mortalidad Infantil.",
+      "La Tasa de Emigración de profesionales.",
+      "El Índice de Masculinidad al nacer."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_6",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Demografía Sanitaria y Salud Pública (OMS).",
+    "explicacion": "La opción correcta es la B. La Tasa de Mortalidad Infantil (número de defunciones de menores de un año por cada 1.000 nacidos vivos en un año dado) está universalmente reconocida como uno de los indicadores más sensibles y fiables del nivel socioeconómico, higiénico-sanitario y de calidad asistencial de una población, ya que no se distorsiona por el envejecimiento demográfico como ocurre con la tasa bruta de mortalidad."
+  },
+  {
+    "numero": 71,
+    "enunciado": "Un paciente varón de mediana edad, con hipertensión arterial (HTA) y diabetes mellitus con daño orgánico se encuentra en la fase 2 de la HTA. Si la presión arterial sistólica que presenta es de 160 mmHg se puede considerar que el riesgo cardiovascular del paciente es:",
+    "opciones": [
+      "Riesgo bajo.",
+      "Riesgo bajo-moderado.",
+      "Riesgo alto.",
+      "Riesgo muy alto."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_36",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Plantilla oficial publicada (21/12/2026). Guías ESC/ESH de Hipertensión Arterial.",
+    "explicacion": "La opción correcta según la plantilla oficial del Tribunal es la C (Riesgo alto). Conviene anotar que en la estratificación clásica ESC/ESH, la coexistencia de diabetes mellitus con daño de órgano diana junto a cifras de PAS ≥160 mmHg (grado 2) suele encuadrarse en riesgo muy alto, por lo que es una pregunta susceptible de revisión o alegaciones."
+  },
+  {
+    "numero": 72,
+    "enunciado": "En el postoperatorio inmediato, ¿cuál es el parámetro cuya alteración puede indicar más precozmente una hemorragia?",
+    "opciones": [
+      "Disminución de la hemoglobina.",
+      "Hipotensión arterial.",
+      "Taquicardia.",
+      "Descenso de la temperatura corporal."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_44",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Cuidados de Enfermería en el Postoperatorio Inmediato.",
+    "explicacion": "La opción correcta es la C. Ante una pérdida aguda de volumen sanguíneo en el postoperatorio inmediato, el organismo activa de forma rápida mecanismos compensadores simpáticos para mantener la perfusión de órganos vitales. Por ello, la taquicardia (aumento de la frecuencia cardíaca) suele ser el signo vital más precoz. La hipotensión arterial aparece más tardíamente (cuando se pierde una proporción considerable de la volemia) y la caída de la hemoglobina tarda horas en reflejarse analíticamente por el tiempo que requiere la hemodilución."
+  },
+  {
+    "numero": 73,
+    "enunciado": "Durante la valoración enfermera de un paciente que pertenece a una cultura diferente, ¿cómo se denomina la creencia en la superioridad de la propia cultura y estilo de vida que lleva al profesional sanitario a juzgar las creencias, valores o comportamientos de salud del paciente?",
+    "opciones": [
+      "Relativismo cultural.",
+      "Etnocentrismo.",
+      "Imposición cultural.",
+      "Asimilación sociocultural."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_14",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Enfermería Transcultural (Madeleine Leininger).",
+    "explicacion": "La opción correcta es la B. El etnocentrismo es la actitud o creencia de que la propia cultura, valores, normas y prácticas son superiores a las de otros grupos, usándolas como único criterio para juzgar comportamientos ajenos. En la práctica enfermera, superar el etnocentrismo y desarrollar competencia cultural es fundamental para ofrecer cuidados respetuosos e individualizados."
+  },
+  {
+    "numero": 74,
+    "enunciado": "Tras lograr el Retorno de la Circulación Espontánea (RCE) en un paciente adulto que sufrió una parada cardiorrespiratoria, este es trasladado a la UCI. Al planificar los cuidados posresucitación en base a las recomendaciones del European Resuscitation Council (ERC) publicadas en octubre de 2025 ¿cuál es el objetivo actual del control térmico en el paciente que permanece en coma?",
+    "opciones": [
+      "Prevenir de forma activa la fiebre, manteniendo una temperatura <=37,5°C durante al menos 72 horas.",
+      "Utilizar el enfriamiento prehospitalario con infusión rápida de grandes volúmenes de líquidos fríos intravenosos inmediatamente después de la RCE.",
+      "Provocar de manera sistemática hipotermia moderada (28-32°C) durante las primeras 24 horas a todos los ritmos no desfibrilables.",
+      "Calentar activamente al paciente con hipotermia leve (32-36°C) tras la RCE para lograr la normotermia."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_27",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "European Resuscitation Council (ERC) Guidelines 2025. Cuidados postresucitación.",
+    "explicacion": "La opción correcta es la A. En las actualizaciones internacionales de soporte vital avanzado y cuidados postresucitación (ERC), el objetivo principal del control de temperatura en el adulto que permanece en coma tras recuperar la circulación espontánea es la monitorización continua y la prevención activa de la fiebre, manteniendo la temperatura corporal ≤ 37,5 °C durante al menos 72 horas. Se desaconseja el enfriamiento prehospitalario con infusión rápida de líquidos fríos y el recalentamiento activo de pacientes con hipotermia leve espontánea."
+  },
+  {
+    "numero": 75,
+    "enunciado": "Al realizar la técnica de instilación de un colirio en gotas a un paciente diagnosticado de glaucoma, ¿qué maniobra de presión digital debe realizar la enfermera inmediatamente después de depositar la gota en el saco conjuntival inferior para evitar efectos secundarios sistémicos?",
+    "opciones": [
+      "Aplicar una presión digital suave sobre el borde palpebral interno manteniendo los párpados cerrados durante 1 minuto.",
+      "Aplicar una presión digital intermitente sobre el saco lagrimal durante 15 segundos para favorecer la distribución del fármaco sobre la superficie ocular.",
+      "Comprimir el canto externo del ojo durante 1 minuto para disminuir el drenaje conjuntival y aumentar la biodisponibilidad ocular.",
+      "Aplicar una presión suave en el conducto nasolagrimal del paciente con un pañuelo de papel limpio durante 30 a 60 segundos en cada ojo, uno cada vez. Evite presionar directamente el globo ocular."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_42",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Procedimientos de Enfermería Oftalmológica. Instilación de colirios.",
+    "explicacion": "La opción correcta es la D. Tras instilar un colirio (especialmente betabloqueantes u otros fármacos para el glaucoma que pueden producir efectos sistémicos como bradicardia o broncoespasmo), se debe ocluir suavemente el conducto nasolagrimal (canto interno del ojo) durante 30 a 60 segundos con un pañuelo limpio, sin presionar el globo ocular. Esto reduce el drenaje hacia la mucosa nasal y la absorción sistémica, a la vez que aumenta el tiempo de contacto ocular."
+  },
+  {
+    "numero": 76,
+    "enunciado": "Al realizar la valoración del riesgo de desarrollar lesiones por presión (LPP) utilizando la escala BRADEN a un paciente ingresado en una unidad de hospitalización, obtienes los siguientes resultados: percepción sensorial ligeramente limitada, piel ocasionalmente húmeda, deambula ocasionalmente, movilidad ligeramente limitada, nutrición probablemente inadecuada y un problema potencial de roce y peligro de lesiones. ¿Qué puntuación total obtiene el paciente y cuál es su nivel de riesgo de desarrollar LPP?",
+    "opciones": [
+      "Riesgo Alto- 15 puntos",
+      "Riesgo Moderado- 16 puntos",
+      "Riesgo Bajo- 17 puntos",
+      "Riesgo Bajo-16 puntos"
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_45",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Escala Braden-Bergstrom de valoración del riesgo de LPP.",
+    "explicacion": "La opción correcta es la D. Sumando la puntuación de cada una de las 6 subescalas de Braden: Percepción sensorial ligeramente limitada = 3; Piel ocasionalmente húmeda = 3; Deambula ocasionalmente = 3; Movilidad ligeramente limitada = 3; Nutrición probablemente inadecuada = 2; Problema potencial de roce y peligro de lesiones = 2. Total: 3 + 3 + 3 + 3 + 2 + 2 = 16 puntos, lo que en la clasificación estándar corresponde a Riesgo Bajo (15–16 puntos; riesgo moderado es 13–14 y riesgo alto ≤12)."
+  },
+  {
+    "numero": 77,
+    "enunciado": "¿Cuál de los siguientes hallazgos orienta más hacia una hemorragia digestiva alta?",
+    "opciones": [
+      "Rectorragia con sangre.",
+      "Melenas.",
+      "Dolor en fosa ilíaca derecha.",
+      "Diarrea."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_40",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Enfermería Digestiva. Hemorragia digestiva alta (HDA).",
+    "explicacion": "La opción correcta es la B. Las melenas (heces negras, alquitranadas, brillantes, pastosas y muy fétidas) se producen por la digestión de la hemoglobina al paso de la sangre por el tubo digestivo alto (proximal al ángulo de Treitz), por lo que constituyen el signo típico de una hemorragia digestiva alta (junto a la hematemesis). La rectorragia orienta habitualmente hacia una hemorragia digestiva baja."
+  },
+  {
+    "numero": 78,
+    "enunciado": "Durante un brote epidémico se notifican 600 personas afectadas por una enfermedad, de las cuales fallecen 24. ¿Qué indicador permite estimar la gravedad de la enfermedad entre quienes la padecen?",
+    "opciones": [
+      "Tasa bruta de mortalidad.",
+      "Tasa de incidencia.",
+      "Letalidad.",
+      "Esperanza de vida."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_7",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Epidemiología y Salud Pública. Indicadores de gravedad.",
+    "explicacion": "La opción correcta es la C. La tasa de letalidad expresa la proporción de personas diagnosticadas de una determinada enfermedad que fallecen a causa de ella en un periodo dado. En el ejemplo: (24 / 600) × 100 = 4%. Es el indicador específico para estimar la gravedad o virulencia de una enfermedad entre quienes la padecen."
+  },
+  {
+    "numero": 79,
+    "enunciado": "¿Cuál de los siguientes factores se considera un factor de riesgo modificable para enfermedad cardiovascular?",
+    "opciones": [
+      "Sexo masculino.",
+      "Edad avanzada.",
+      "Hipertensión arterial.",
+      "Antecedentes familiares."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_8",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Prevención Cardiovascular (ESC).",
+    "explicacion": "La opción correcta es la C. Los factores de riesgo cardiovascular se clasifican en no modificables (edad, sexo, antecedentes familiares/genética) y modificables o controlables mediante estilos de vida o tratamiento farmacológico (hipertensión arterial, tabaquismo, dislipemia, diabetes mellitus, sedentarismo y obesidad)."
+  },
+  {
+    "numero": 80,
+    "enunciado": "Dentro de los criterios de priorización en salud pública, la vulnerabilidad hace referencia a:",
+    "opciones": [
+      "La gravedad del problema.",
+      "El coste económico asociado.",
+      "La posibilidad de modificar o prevenir el problema mediante intervenciones eficaces.",
+      "El número de personas afectadas."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_7",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Planificación Sanitaria y Criterios de Priorización en Salud Pública.",
+    "explicacion": "La opción correcta es la C. En planificación sanitaria, los problemas de salud se priorizan considerando cuatro criterios básicos: magnitud (número de personas afectadas), trascendencia (gravedad e impacto social), coste (impacto económico) y vulnerabilidad (capacidad real de modificar, prevenir o controlar el problema mediante intervenciones eficaces disponibles)."
+  },
+  {
+    "numero": 81,
+    "enunciado": "¿Cuál de las siguientes NO se incluye entre las recomendaciones dietéticas a pacientes con insuficiencia renal crónica o enfermedad renal en etapa terminal?:",
+    "opciones": [
+      "Priorizar el aporte energético mediante hidratos de carbono y grasas.",
+      "Individualizar la restricción de potasio.",
+      "Mantener una ingesta hídrica de 2 litros diarios en todos los pacientes, independientemente de la diuresis residual.",
+      "Limitar la ingesta de proteínas, priorizando las de alto valor biológico."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_32",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guías de Nutrición Clínica en Enfermedad Renal Crónica (SEN/KDIGO).",
+    "explicacion": "La opción correcta (por NO estar incluida) es la C. En la enfermedad renal crónica avanzada o en diálisis, el aporte hídrico nunca debe fijarse de manera universal en 2 litros diarios; al contrario, debe individualizarse estrictamente en función de la diuresis residual, la presencia de edemas, la insuficiencia cardíaca y la modalidad de diálisis para evitar sobrecarga de volumen, hipertensión y edema agudo de pulmón."
+  },
+  {
+    "numero": 82,
+    "enunciado": "En un paciente con diabetes mellitus hospitalizado, ¿cuál de las siguientes actuaciones corresponde a una intervención de prevención primaria del pie diabético?",
+    "opciones": [
+      "Desbridar una úlcera neuropática.",
+      "Administra antibiótico ante una celulitis.",
+      "Educar sobre la inspección diaria de los pies y el uso de calzado adecuado.",
+      "Realizar una amputación menor."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_38",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guía de Prevención del Pie Diabético (IWGDF).",
+    "explicacion": "La opción correcta es la C. La prevención primaria actúa antes de que aparezca la lesión (úlcera), mediante educación sanitaria sobre la inspección diaria de los pies, higiene e hidratación adecuadas (evitando humedad interdigital) y uso de calzado apropiado. El desbridamiento y los antibióticos corresponden a prevención secundaria/tratamiento de la lesión activa, y la amputación a la prevención terciaria o manejo de complicaciones graves."
+  },
+  {
+    "numero": 83,
+    "enunciado": "Según la Carta de Ottawa, ¿cuál de las siguientes actuaciones NO corresponde a una línea estratégica de promoción de la salud?",
+    "opciones": [
+      "Reorientar los servicios sanitarios.",
+      "Crear entornos favorables.",
+      "Elaborar políticas públicas saludables.",
+      "Diagnosticar precozmente enfermedades mediante cribado."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_8",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Carta de Ottawa para la Promoción de la Salud (OMS, 1986).",
+    "explicacion": "La opción correcta es la D. La Carta de Ottawa (OMS, 1986) define cinco áreas de acción prioritarias para la promoción de la salud: 1) elaborar políticas públicas saludables, 2) crear entornos favorables, 3) reforzar la acción comunitaria, 4) desarrollar aptitudes personales y 5) reorientar los servicios sanitarios. El diagnóstico precoz mediante cribado es una actividad propia de la prevención secundaria, no una línea estratégica de promoción de la salud."
+  },
+  {
+    "numero": 84,
+    "enunciado": "Respecto a la filosofía del modelo de \"cuidado sin sujeciones\", señale la afirmación correcta:",
+    "opciones": [
+      "Busca equilibrar seguridad y autonomía manteniendo las sujeciones cuando existan riesgos de caída.",
+      "Se fundamenta en un modelo paternalista de protección.",
+      "Promueve un modelo de cuidados basado en derechos.",
+      "Prioriza la seguridad física sobre la dignidad."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_22",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Modelo de Cuidados Libres de Sujeciones (Atención Centrada en la Persona).",
+    "explicacion": "La opción correcta es la C. La filosofía del cuidado sin sujeciones se inscribe en la Atención Centrada en la Persona (ACP) y promueve un modelo de cuidados basado en el respeto a los derechos fundamentales, la dignidad y la autonomía de la persona, demostrando que las sujeciones físicas o químicas no reducen las caídas graves y sí generan importantes efectos adversos físicos y psicológicos."
+  },
+  {
+    "numero": 85,
+    "enunciado": "Respecto a la sedación paliativa, señale la afirmación correcta:",
+    "opciones": [
+      "Está indicada únicamente en pacientes oncológicos.",
+      "Su finalidad es acelerar el fallecimiento del paciente para evitar el sufrimiento.",
+      "Consiste en la administración deliberada de fármacos para reducir el nivel de consciencia tanto como sea necesario para aliviar síntomas refractarios.",
+      "Requiere siempre consentimiento informado escrito."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_23",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Guía de Sedación Paliativa (SECPAL / OMC).",
+    "explicacion": "La opción correcta es la C. La sedación paliativa es la administración deliberada de fármacos, en las dosis y combinaciones requeridas, para reducir el nivel de consciencia de un paciente con enfermedad avanzada o terminal (oncológica o no oncológica) tanto como sea preciso para aliviar uno o más síntomas refractarios. Su finalidad no es acelerar la muerte (eso sería eutanasia), sino aliviar el sufrimiento intolerable; requiere consentimiento informado explícito (verbal o escrito, debidamente registrado en historia clínica)."
+  },
+  {
+    "numero": 86,
+    "enunciado": "En relación con la clasificación del recién nacido prematuro según la edad gestacional, señale la respuesta correcta:",
+    "opciones": [
+      "Se considera prematuro extremo al recién nacido que nace entre las 28+0 y 31+6 semanas de gestación.",
+      "El prematuro muy prematuro o gran prematuro, es aquel nacido antes de las 32 semanas de gestación.",
+      "Todo recién nacido con menos de 38 semanas de gestación se considera pretérmino.",
+      "Todas las anteriores son falsas."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_19",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Clasificación OMS y Sociedad Española de Neonatología (SENeo) de la prematuridad.",
+    "explicacion": "La opción correcta es la B. Según la edad gestacional, todo recién nacido antes de las 37+0 semanas se considera pretérmino. Dentro de esta categoría, el gran prematuro o muy prematuro se define como aquel nacido antes de las 32 semanas (habitualmente 28+0 a 31+6 semanas), mientras que el prematuro extremo nace con menos de 28 semanas y el prematuro moderado o tardío entre las 32+0 y 36+6 semanas."
+  },
+  {
+    "numero": 87,
+    "enunciado": "Dentro de los diseños de investigación cuantitativa utilizados en epidemiología, ¿cuál de las siguientes opciones describe una ventaja metodológica característica de los estudios de cohortes?",
+    "opciones": [
+      "Permite estimar de forma directa la incidencia de la enfermedad en los grupos de expuestos y no expuestos.",
+      "Son diseños idóneos, eficientes y de bajo coste para el estudio de enfermedades que presentan una baja prevalencia o períodos de latencia muy largos.",
+      "Al basarse en registros pasados o entrevistas sobre exposiciones previas, están completamente libres del sesgo de memoria.",
+      "Tienen una duración temporal muy corta y un coste económico mínimo al no requerir el seguimiento de los sujetos a lo largo del tiempo."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_5",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Epidemiología Analítica. Estudios de cohortes.",
+    "explicacion": "La opción correcta es la A. En un estudio de cohortes (observacional, longitudinal y habitualmente prospectivo), se selecciona a sujetos libres de la enfermedad según estén expuestos o no a un factor de riesgo y se les sigue en el tiempo. Esta estructura permite establecer secuencia temporal clara y calcular directamente la incidencia de la enfermedad en ambos grupos, así como el riesgo relativo (RR)."
+  },
+  {
+    "numero": 88,
+    "enunciado": "En el ámbito de la atención al paciente en situación terminal, ¿qué término define la prolongación innecesaria del proceso de morir mediante la aplicación de medidas diagnósticas o terapéuticas desproporcionadas, sin expectativas razonables de recuperación y que pueden aumentar el sufrimiento del paciente?",
+    "opciones": [
+      "Ortotanasia.",
+      "Eutanasia.",
+      "Limitación del esfuerzo terapéutico.",
+      "Distanasia."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_23",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Bioética y Cuidados Paliativos. Glosario al final de la vida.",
+    "explicacion": "La opción correcta es la D. La distanasia (también conocida como encarnizamiento o obstinación terapéutica) consiste en prolongar de forma artificial e innecesaria la agonía o el proceso de morir mediante tratamientos desproporcionados y fútiles sin beneficio real para el paciente. La ortotanasia implica una muerte digna en su momento natural con cuidados paliativos, y la limitación/adecuación del esfuerzo terapéutico evita precisamente la distanasia."
+  },
+  {
+    "numero": 89,
+    "enunciado": "Si un enfermero de salud pública necesita comparar el riesgo real de morir entre dos poblaciones con estructuras de edad muy diferentes (una población muy envejecida frente a una población muy joven), ¿qué indicador o procedimiento estadístico debe utilizar para evitar sesgos?",
+    "opciones": [
+      "Comparar directamente sus Tasas Brutas de Mortalidad.",
+      "Utilizar la Tasa de Letalidad de las enfermedades agudas de cada zona.",
+      "Tasas de mortalidad estandarizadas o ajustadas por edad.",
+      "El Índice de Dependencia Juvenil de ambas poblaciones."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_6",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Epidemiología y Demografía Sanitaria. Estandarización de tasas.",
+    "explicacion": "La opción correcta es la C. La edad es un factor de confusión muy potente en el análisis de la mortalidad. Para comparar fielmente dos poblaciones con pirámides de edad muy distintas (una muy envejecida y otra joven), no deben usarse las tasas brutas, sino calcular tasas de mortalidad estandarizadas o ajustadas por edad (método directo o indirecto), eliminando el sesgo de estructura demográfica."
+  },
+  {
+    "numero": 90,
+    "enunciado": "Según el Plan Estratégico de Igualdad de Género 2022-2025, ¿cuál es la relación entre el tamaño del municipio y la paridad de género en Castilla y León?",
+    "opciones": [
+      "La paridad de género mejora a medida que el tamaño del municipio es mayor.",
+      "El tamaño del municipio solo afecta a la población masculina, no a la paridad.",
+      "Los municipios pequeños presentan mejores índices de paridad que las grandes ciudades.",
+      "La paridad es idéntica en todos los municipios independientemente de su tamaño."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "gen_9",
+    "esReserva": false,
+    "anulada": false,
+    "fuente": "Plan Estratégico de Igualdad de Género de Castilla y León 2022-2025.",
+    "explicacion": "La opción correcta es la A. Según el diagnóstico territorial del Plan Estratégico de Igualdad de Género de Castilla y León 2022-2025, la masculinización y la brecha de paridad se acentúan en el medio rural y en los municipios más pequeños, mientras que la paridad de género mejora progresivamente a medida que aumenta el tamaño del municipio debido a mayores oportunidades educativas, laborales y de servicios."
+  },
+  {
+    "numero": 91,
+    "enunciado": "Según el artículo 18.2 de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica ¿En qué condiciones puede ejercerse el derecho de acceso a la historia clínica por representación?",
+    "opciones": [
+      "Solo si el representante es un familiar de primer grado.",
+      "Siempre que la representación esté debidamente acreditada.",
+      "Únicamente si el paciente está incapacitado judicialmente.",
+      "Nunca puede ejercerse por representación."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "gen_3",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Ley 41/2002, de 14 de noviembre, artículo 18.2. (Reserva 1)",
+    "explicacion": "La opción correcta es la B. El artículo 18.2 de la Ley 41/2002, de 14 de noviembre, establece que el derecho de acceso del paciente a la historia clínica puede ejercerse también por representación, siempre que esta se encuentre debidamente acreditada. No se exige exclusivamente parentesco de primer grado ni incapacitación judicial previa."
+  },
+  {
+    "numero": 92,
+    "enunciado": "De las siguientes normas NO se considera normativa relacionada con el ámbito profesional de la enfermería",
+    "opciones": [
+      "Ley 44/2003 de 21 de noviembre de Ordenación de las Profesiones Sanitarias",
+      "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del Personal Estatutario de los Servicios de Salud",
+      "Ley 41/2002, básica, reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social"
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "gen_6",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Normativa sanitaria y profesional. (Reserva 2)",
+    "explicacion": "La opción correcta es la D. La Ley 44/2003 (LOPS), la Ley 55/2003 (Estatuto Marco) y la Ley 41/2002 (Autonomía del Paciente) conforman el núcleo normativo directo del ejercicio profesional de la enfermería en España. Por el contrario, el Real Decreto Legislativo 8/2015 (Ley General de la Seguridad Social) regula con carácter general el sistema de protección social, prestaciones y cotizaciones, no la ordenación asistencial o deontológica específica de la profesión enfermera."
+  },
+  {
+    "numero": 93,
+    "enunciado": "¿Cuál es el objetivo de la lista de verificación quirúrgica?",
+    "opciones": [
+      "Reducir el tiempo quirúrgico.",
+      "Disminuir los errores y mejorar la seguridad del paciente.",
+      "Registrar el material fungible.",
+      "Facilitar la facturación hospitalaria."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "gen_5",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Lista de Verificación de la Seguridad Quirúrgica (OMS). (Reserva 3)",
+    "explicacion": "La opción correcta es la B. La Lista de Verificación de la Seguridad Quirúrgica (Checklist) de la OMS es una herramienta de seguridad clínica diseñada para reforzar las prácticas seguras y fomentar la comunicación y el trabajo en equipo en el quirófano (entrada, pausa quirúrgica y salida), con el objetivo principal de reducir la incidencia de errores evitables y la morbimortalidad asociada a la cirugía."
+  },
+  {
+    "numero": 94,
+    "enunciado": "¿Cuál de los siguientes factores predice mejor la aparición de eventos adversos en personas mayores que viven en la comunidad?",
+    "opciones": [
+      "Hiperuricemia.",
+      "Fragilidad.",
+      "Cataratas.",
+      "Hipoacusia."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_22",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Documento de consenso sobre prevención de la fragilidad en la persona mayor (Ministerio de Sanidad). (Reserva 4)",
+    "explicacion": "La opción correcta es la B. La fragilidad es el síndrome clínico que mejor predice la aparición de eventos adversos de salud en las personas mayores que viven en la comunidad (caídas, hospitalizaciones, discapacidad, dependencia y mortalidad), ya que refleja una disminución de la reserva fisiológica y una mayor vulnerabilidad frente a factores estresantes."
+  },
+  {
+    "numero": 95,
+    "enunciado": "¿Cuál de las siguientes recomendaciones es correcta durante la alimentación de una persona con disfagia orofaríngea?",
+    "opciones": [
+      "Utilizar pajitas para facilitar la ingesta de líquidos.",
+      "Administrar volúmenes superiores a 10 ml por cucharada.",
+      "Alimentar al paciente, aunque presente somnolencia leve.",
+      "Mantener la espalda recta y la cabeza ligeramente inclinada hacia delante."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_34",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Cuidados de Enfermería en el paciente con disfagia orofaríngea. (Reserva 5)",
+    "explicacion": "La opción correcta es la D. En el paciente con disfagia orofaríngea, la postura segura de alimentación consiste en estar sentado con la espalda recta (90°) y la cabeza ligeramente inclinada hacia delante (flexión cervical o chin-tuck), lo que protege la vía aérea. Deben evitarse las pajitas (aumentan el riesgo de aspiración al acelerar el flujo), los volúmenes excesivos y alimentar al paciente si está somnoliento."
+  },
+  {
+    "numero": 96,
+    "enunciado": "¿Cuál de las siguientes actuaciones de enfermería está contraindicada durante una crisis asmática grave?",
+    "opciones": [
+      "Administrar broncodilatadores prescritos mediante aerosol o nebulización.",
+      "Colocar al paciente en posición Semifowler.",
+      "Favorecer un ambiente tranquilo y disminuir la ansiedad.",
+      "Indicar al paciente que permanezca en decúbito supino para reducir el trabajo respiratorio."
+    ],
+    "correctaOriginal": 3,
+    "letraCorrecta": "D",
+    "temaId": "esp_35",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Guía Española para el Manejo del Asma (GEMA). (Reserva 6)",
+    "explicacion": "La opción correcta (por estar contraindicada) es la D. Colocar a un paciente con crisis asmática grave en decúbito supino empeora drásticamente la mecánica respiratoria al dificultar el descenso del diafragma y aumentar el trabajo respiratorio y la sensación de disnea. Se debe mantener en posición Fowler o sentado ligeramente inclinado hacia delante, administrar broncodilatadores/oxigenoterapia y procurar un entorno calmado."
+  },
+  {
+    "numero": 97,
+    "enunciado": "En el marco de la Entrevista Motivacional según Miller y Rollnick, cuando el profesional de enfermería detecta que el paciente despliega conductas de resistencia (discordancia), ¿cuál es la estrategia técnica recomendada para manejarla?",
+    "opciones": [
+      "Utilizar el \"reflejo terapéutico\" o dar un giro al foco de atención, evitando la argumentación directa.",
+      "Rebatir inmediatamente el argumento del paciente exponiendo la evidencia científica de las complicaciones.",
+      "Interrumpir la entrevista y posponer la intervención hasta que el paciente transite a la etapa de preparación.",
+      "Solicitar la intervención del cuidador principal para que ejerza un rol persuasivo coactivo."
+    ],
+    "correctaOriginal": 0,
+    "letraCorrecta": "A",
+    "temaId": "esp_12",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Entrevista Motivacional de William R. Miller y Stephen Rollnick. (Reserva 7)",
+    "explicacion": "La opción correcta es la A. En la Entrevista Motivacional de Miller y Rollnick, la resistencia o discordancia no debe combatirse mediante la discusión o la imposición de evidencia científica (ya que genera aún más rechazo). La estrategia recomendada es «rodar con la resistencia»: emplear la escucha reflexiva (reflejo simple o amplificado), empatizar con la postura del paciente o desviar el foco de atención hacia otros aspectos."
+  },
+  {
+    "numero": 98,
+    "enunciado": "Un grupo de pacientes diabéticos que se reúne periódicamente para compartir experiencias constituye un ejemplo de:",
+    "opciones": [
+      "Vigilancia epidemiológica.",
+      "Educación sanitaria individual.",
+      "Grupo de autoayuda.",
+      "Asociación profesional."
+    ],
+    "correctaOriginal": 2,
+    "letraCorrecta": "C",
+    "temaId": "esp_11",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Promoción de la Salud y Participación Comunitaria. (Reserva 8)",
+    "explicacion": "La opción correcta es la C. Un grupo de autoayuda o de ayuda mutua está formado por personas que comparten una misma enfermedad, problema o situación vital (como la diabetes mellitus) y se reúnen periódicamente de manera voluntaria para intercambiarse apoyo emocional, experiencias prácticas y estrategias de afrontamiento."
+  },
+  {
+    "numero": 99,
+    "enunciado": "Durante la administración de una perfusión intravenosa, se constata la extravasación activa de un fármaco catalogado como irritante/vesicante. Señale cuál debe ser la primera acción inmediata que debe ejecutar el profesional de enfermería:",
+    "opciones": [
+      "Retirar de forma inmediata el catéter venoso periférico para evitar que continúe el daño endotelial.",
+      "Detener inmediatamente la perfusión sin retirar el catéter venoso periférico.",
+      "Aplicar compresión local junto con crioterapia local para favorecer la vasoconstricción.",
+      "Lavar el fármaco remanente en la luz del catéter con suero fisiológico al 0.9%."
+    ],
+    "correctaOriginal": 1,
+    "letraCorrecta": "B",
+    "temaId": "esp_31",
+    "esReserva": true,
+    "anulada": false,
+    "fuente": "Protocolos de Enfermería en manejo de extravasación de fármacos vesicantes. (Reserva 9)",
+    "explicacion": "La opción correcta es la B. Ante la extravasación de un fármaco irritante o vesicante, la primera acción inmediata es detener la infusión de inmediato, pero SIN retirar el catéter venoso todavía. Mantener el acceso permite intentar aspirar suavemente el fármaco extravasado remanente en el espacio tisular y, si el protocolo del fármaco lo indica, administrar el antídoto correspondiente a través de la propia cánula antes de retirarla."
+  }
+]
