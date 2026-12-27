@@ -24,16 +24,10 @@
       ]
     },
     {
-      "id": "cuestionario_t1_t5",
-      "nombre": "Cuestionario Temas 1 a 5 (completo)",
-      "archivo": "cuestionario_temas_1_a_5_completo.json",
-      "tipo": "caso_clinico",
-      "temas": [
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
+  {
+  "id": "caso_clinico_mujer_lactancia_vacunacion",
+  "nombre": "caso_clinico_mujer_lactancia_vacunacion",
+  "archivo": "caso_clinico_mujer_lactancia_vacunacion.json"
       ]
     }
   ]
