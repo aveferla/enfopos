@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
@@ -355,6 +356,10 @@
                 </div>
                 <div id="live-motivacion-banner" class="hidden bg-gradient-to-r from-amber-500 to-indigo-600 text-white p-4 rounded-2xl text-center font-bold text-xs sm:text-sm shadow-md anim-motivacion"></div>
                 <h2 id="quiz-enunciado" class="text-base sm:text-xl font-bold text-slate-900 leading-relaxed pt-2"></h2>
+                <div id="quiz-imagen-wrap" class="hidden pt-2 text-center">
+                    <img id="quiz-imagen" src="" alt="Imagen del caso clínico" class="max-h-96 max-w-full mx-auto rounded-2xl border border-slate-200 shadow-sm object-contain bg-white p-1">
+                    <p id="quiz-imagen-pie" class="hidden text-xs text-slate-500 mt-1.5 italic"></p>
+                </div>
                 <div id="quiz-opciones" class="space-y-3.5 pt-2"></div>
             </div>
 
@@ -708,6 +713,16 @@ let modalidadActual = 'libre';
                 }
             }
             copia.enunciado = String(copia.enunciado || "").trim();
+            const imgCampo = copia.imagen ?? copia.img ?? copia.image ?? copia.foto ?? copia.rutaImagen ?? copia.src ?? "";
+            if (typeof imgCampo === "string" && imgCampo.trim()) {
+                copia.imagen = imgCampo.trim();
+            } else if (Array.isArray(copia.imagenes) && copia.imagenes.length > 0) {
+                copia.imagen = String(copia.imagenes[0] || "").trim();
+            }
+            const pieCampo = copia.pieImagen ?? copia.imagenPie ?? copia.caption ?? "";
+            if (typeof pieCampo === "string" && pieCampo.trim()) {
+                copia.pieImagen = pieCampo.trim();
+            }
 
             const mapaLetras = { a: 0, b: 1, c: 2, d: 3, e: 4 };
             let clavesOrdenadas = null;
@@ -1395,7 +1410,7 @@ let modalidadActual = 'libre';
             }
         }
 
-function actualizarBannerExamenGuardado() {
+        function actualizarBannerExamenGuardado() {
             const banner = document.getElementById('banner-examen-guardado');
             const detalle = document.getElementById('detalle-examen-guardado');
             if (!banner || !detalle) return;
@@ -1605,6 +1620,33 @@ function actualizarBannerExamenGuardado() {
             } else {
                 tipoBadge.className = "text-xs sm:text-sm font-bold text-indigo-700 bg-indigo-50 px-4 py-1.5 rounded-full shadow-2xs";
                 tipoBadge.textContent = q.esReserva ? `Reserva · Pregunta ${numVisible}` : `Pregunta ${numVisible} (${indiceActual + 1}/${preguntasActivas.length})`;
+            }
+
+            const imgWrap = document.getElementById('quiz-imagen-wrap');
+            const imgEl = document.getElementById('quiz-imagen');
+            const imgPieEl = document.getElementById('quiz-imagen-pie');
+            if (imgWrap && imgEl) {
+                if (q.imagen) {
+                    imgEl.src = q.imagen;
+                    imgEl.alt = q.pieImagen || 'Imagen del caso clínico';
+                    imgWrap.classList.remove('hidden');
+                    if (imgPieEl) {
+                        if (q.pieImagen) {
+                            imgPieEl.textContent = q.pieImagen;
+                            imgPieEl.classList.remove('hidden');
+                        } else {
+                            imgPieEl.textContent = '';
+                            imgPieEl.classList.add('hidden');
+                        }
+                    }
+                } else {
+                    imgEl.removeAttribute('src');
+                    imgWrap.classList.add('hidden');
+                    if (imgPieEl) {
+                        imgPieEl.textContent = '';
+                        imgPieEl.classList.add('hidden');
+                    }
+                }
             }
 
             const contenedorOpciones = document.getElementById('quiz-opciones');
@@ -1845,8 +1887,6 @@ function actualizarBannerExamenGuardado() {
                 if (!exObj || !exObj.preguntas || exObj.preguntas.length === 0) {
                     return alert("No hay preguntas en el examen seleccionado.");
                 }
-                // Los exámenes oficiales conservan TODAS sus preguntas, incluidas las anuladas.
-                // No aplicar el filtro de preguntas aleatorias, que excluye las anuladas.
                 pool = exObj.preguntas.map((q, idx) => normalizarPregunta({ numero: q?.numero ?? (idx + 1), ...q }));
                 tituloDocumento = exObj.nombre;
             } else if (tipoPrint === 'todos_temas') {
@@ -1937,6 +1977,7 @@ function actualizarBannerExamenGuardado() {
                 htmlPreguntas += `
                     <div class="${esAnulada ? 'pregunta-anulada-texto' : ''}" style="margin-bottom: 0.65em; page-break-inside: avoid; break-inside: avoid;${esAnulada ? ' border-left: 2px solid #dc2626; padding-left: 5px;' : ''}">
                         <p style="${estiloEnunciado}"><b>${numeroImpreso}.</b> ${q.enunciado}${badgeAnuladaPrint}</p>
+                        ${q.imagen ? `<div style="margin: 4px 0 6px; text-align: center;"><img src="${q.imagen}" alt="${q.pieImagen || 'Imagen del caso clínico'}" style="max-height: 220px; max-width: 100%; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 4px; padding: 2px;">${q.pieImagen ? `<div style="font-size: 7.5pt; color: #475569; margin-top: 2px; font-style: italic;">${q.pieImagen}</div>` : ''}</div>` : ''}
                         <div style="padding-left: 0.55cm; display: flex; flex-direction: column; gap: 1px;">`;
                 (q.opciones || []).forEach((op, opIdx) => {
                     htmlPreguntas += `<div style="font-family: Arial, sans-serif; font-size: 8.3pt; line-height: 1.15; text-indent: -0.45cm; padding-left: 0.45cm; margin-bottom: 1px;${esAnulada ? ' color: #dc2626;' : ''}"><b>${String.fromCharCode(65 + opIdx)})</b> ${op}</div>`;
@@ -1993,3 +2034,10 @@ function actualizarBannerExamenGuardado() {
     </script>
 </body>
 </html>
+
+
+
+
+
+
+ 
