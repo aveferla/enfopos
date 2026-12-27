@@ -1,302 +1,1902 @@
 [
   {
-    "numero": 101,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Las LRD, antiguamente denominadas úlceras por presión, se engloban en un tipo de lesiones que las define debido a que presentan un factor en común, que es:",
+    "id": 501,
+    "numero_original": 18,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "Las lesiones relacionadas con la dependencia son:",
     "opciones": [
-      "Dependencia de los pacientes que las presentan.",
-      "Alteración de la capacidad funcional.",
-      "Ambas son correctas."
+      "Aquellas que abarcan diferentes tipos de heridas que se diferencia por el mecanismo de producción que las provoca",
+      "Las que dan lugar a múltiples etiologías",
+      "Las que condiciona su prevención y tratamiento",
+      "Todas son verdaderas"
     ],
-    "correcta": "c",
-    "explicacion": "Las Lesiones Relacionadas con la Dependencia (LRD) sustituyen al concepto clásico único de «úlceras por presión» para agrupar diferentes heridas causadas por mecanismos distintos (presión, fricción, cizalla, humedad y sus combinaciones) que comparten un denominador común: la situación de dependencia de la persona y la alteración de su capacidad funcional. Esta limitación impide al paciente reposicionarse, movilizarse o mantener el autocuidado cutáneo de forma autónoma, lo que condiciona directamente tanto la prevención como el plan terapéutico.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Marco conceptual GNEAUPP."
+    "respuesta": "d",
+    "explicacion": "Las LRD abarcan distintos tipos de heridas según su mecanismo de producción, implican múltiples etiologías y condicionan directamente la prevención y el tratamiento.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
   },
   {
-    "numero": 102,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Actualmente existen diferentes etiologías de las lesiones que padecen los pacientes dependientes, hasta el 2014 solamente se centraba en la:",
+    "id": 502,
+    "numero_original": 45,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿Cuál es el factor común de las lesiones relacionadas con la dependencia?",
     "opciones": [
-      "Fricción.",
-      "Presión.",
-      "Humedad."
+      "Alteración de la capacidad funcional",
+      "Dependencia de los pacientes que la presentan",
+      "A y B son verdaderas",
+      "A y B son falsas"
     ],
-    "correcta": "b",
-    "explicacion": "Hasta la publicación del documento técnico de categorización de lesiones relacionadas con la dependencia del GNEAUPP en 2014, la mayoría de las heridas cutáneas en pacientes encamados o dependientes se englobaban bajo la denominación única de «úlceras por presión», centrando la etiología exclusivamente en la presión. A partir de 2014 se diferencian formalmente otros agentes causales como la humedad (LESCAH), la fricción y las lesiones combinadas o multifactoriales.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). GNEAUPP (2014)."
+    "respuesta": "c",
+    "explicacion": "Las LRD comparten como factor común tanto la alteración de la capacidad funcional como la situación de dependencia del paciente.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
   },
   {
-    "numero": 103,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "La fuerza que actúa de forma paralela a la piel mediante el deslizamiento del objeto que la causa sobre la piel, se denomina:",
+    "id": 505,
+    "numero_original": 16,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿Cuál de las siguientes lesiones están incluidas en “Gneaupp”?",
     "opciones": [
-      "Cizalla.",
-      "Fricción.",
-      "Presión."
+      "Lesiones por fricción",
+      "Lesiones combinadas",
+      "Lesiones monocausales",
+      "A y B son verdaderas"
     ],
-    "correcta": "a",
-    "explicacion": "En la revisión de este bloque del caso clínico, se corrige la respuesta hacia a. Cizalla. Aunque en la terminología general de enfermería la fricción suele describirse como el roce paralelo entre dos superficies, en el planteamiento de este test se asigna la opción Cizalla a la fuerza tangencial/paralela asociada al deslizamiento que provoca el desplazamiento de planos tisulares. Al importar la pregunta en Enfopo, conviene contrastar el enunciado literal con las definiciones de fricción y cizalla de la autora para evitar confusiones en el diagnóstico diferencial: la fricción actúa en sentido contrario/paralelo con daño epidérmico superficial (eritema lineal, flictenas), mientras que la cizalla compromete planos profundos.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "d",
+    "explicacion": "La clasificación de GNEAUPP incluye lesiones por presión/cizalla, fricción, humedad, combinadas y multicausales.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Marco conceptual GNEAUPP.",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
   },
   {
-    "numero": 104,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Indica cuál de las siguientes afirmaciones no es correcta:",
+    "id": 506,
+    "numero_original": 70,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": true,
+    "pregunta": "¿Cuántos tipos de agentes causales definen las heridas relacionadas con la dependencia?",
     "opciones": [
-      "La combinación de presión y cizalla afecta desde las capas más internas de la piel a las más externas.",
-      "La fuerza de presión afecta desde capas más internas de la piel a más externas.",
-      "La fuerza de presión afecta desde las capas más externas de la piel a más internas."
+      "Cinco",
+      "Seis",
+      "Siete",
+      "Ocho"
     ],
-    "correcta": "b",
-    "explicacion": "Tal como se recoge literalmente en Identificación y etiología de las lesiones de personas dependientes, la fuerza de presión afecta desde las capas más externas de la piel hacia las más internas, mientras que la combinación de presión y cizalla actúa en sentido inverso, desde las capas más internas hacia las más externas (lo que explica una mayor profundidad del daño tisular). Por tanto, la afirmación que NO es correcta en el texto de referencia es la b, ya que invierte el sentido de actuación de la fuerza de presión pura.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "b",
+    "explicacion": "La taxonomía actualizada de LRD define seis tipos de mecanismos/categorías causales (presión, fricción, humedad, cizalla, combinadas y dispositivos clínicos).",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Marco conceptual GNEAUPP.",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
   },
   {
-    "numero": 105,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Indica cuál de las siguientes etiologías es la más probable de la lesión de la fig. 2:",
+    "id": 508,
+    "numero_original": 82,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "Señala la respuesta correcta sobre la fricción en los mecanismos de producción:",
     "opciones": [
-      "Presión.",
-      "Cizalla.",
-      "Fricción."
+      "Fuerza que actúa de forma paralela a la piel provocando el arrastre",
+      "Fuerza que actúa de forma paralela a la piel y provoca roce entre dos superficies que están en contacto",
+      "A y B son verdaderas",
+      "A y B son falsas"
     ],
-    "correcta": "c",
-    "explicacion": "En la Fig. 2 (lesión en miembro inferior izquierdo, MII) se observa una alteración cutánea superficial de trayecto lineal y alargado, acompañada de eritema y erosiones discontinuas a lo largo del eje del miembro. Esta morfología es característica del mecanismo de fricción o arrastre contra la ropa de cama u otra superficie, a diferencia de las lesiones por presión que suelen localizarse de forma redondeada y delimitada sobre una prominencia ósea.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 2 (MII)."
+    "respuesta": "c",
+    "explicacion": "La fricción actúa de forma paralela a la piel generando roce y arrastre entre dos superficies en contacto.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
   },
   {
-    "numero": 106,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Continuando con la fig 2, según la etiología elegida en qué categoría clasificaría dicha lesión:",
+    "id": 516,
+    "numero_original": 77,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "Las lesiones por presión pueden presentar un tejido de granulación o tejido desvitalizado, dependiendo de su profundidad.",
     "opciones": [
-      "Categoría I.",
-      "Categoría II.",
-      "Categoría III."
+      "VERDADERO",
+      "FALSO",
+      "Solo tejido de granulación",
+      "Solo tejido desvitalizado"
     ],
-    "correcta": "c",
-    "explicacion": "En la categorización de las lesiones por fricción del documento de referencia (Tabla 7), la Categoría I afecta a la epidermis sin pérdida de integridad cutánea (eritema rosáceo o rojizo); la Categoría II afecta a epidermis y dermis superficial (y en ocasiones dermis profunda) con presencia de flictena sin pérdida de integridad cutánea; y la Categoría III corresponde a la lesión con pérdida de integridad cutánea (erosión/lesión superficial). Observando la Fig. 2 (lesión en MII), existe pérdida de continuidad cutánea en el trayecto lineal, por lo que en este sistema de categorización de fricción se clasifica en Categoría III.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Tabla 7 (Categorización lesiones por fricción)."
+    "respuesta": "a",
+    "explicacion": "Según la categoría y fase evolutiva, las lesiones por presión pueden presentar tejido de granulación, desvitalizado o una combinación de ambos.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
   },
   {
-    "numero": 107,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Las lesiones que combinan las tres etiologías posibles se determinan como:",
+    "id": 518,
+    "numero_original": 64,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿Qué tipo de fuerzas causan las lesiones por presión?",
     "opciones": [
+      "Fuerzas de cizalla que actúan de dentro hacia fuera.",
+      "Fuerzas de presión que actúan de fuera hacia dentro.",
+      "Fuerzas de fricción que dañan la piel superficial.",
+      "Fuerzas de compresión que afectan solo los huesos."
+    ],
+    "respuesta": "b",
+    "explicacion": "En la descripción de las lesiones por presión puras, la fuerza de presión actúa desde las capas más externas hacia las más internas.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 521,
+    "numero_original": 23,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿En qué se basa la categorización de las lesiones por presión?",
+    "opciones": [
+      "En el tiempo que tarda en aparecer la lesión.",
+      "En el grado de afectación de la epidermis y los tejidos subyacentes.",
+      "En el color y forma de la herida.",
+      "En la cantidad de exudado presente en la lesión."
+    ],
+    "respuesta": "b",
+    "explicacion": "La categorización se basa en la profundidad anatómica y el grado de afectación de la epidermis, dermis, tejido subcutáneo, músculo y hueso.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 522,
+    "numero_original": 67,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "La piel está formada por diferentes capas, como epidermis, dermis e hipodermis, y debajo de estas capas se encuentran los tejidos muscular y óseo.",
+    "opciones": [
+      "VERDADERO",
+      "FALSO",
+      "Verdadero solo en el caso de las lesiones superficiales.",
+      "Falso solo para la epidermis."
+    ],
+    "respuesta": "a",
+    "explicacion": "Anatómicamente, bajo epidermis, dermis e hipodermis se disponen los planos musculares y óseos.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 523,
+    "numero_original": 98,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿Cuál es una característica de las lesiones por presión de Categoría I?",
+    "opciones": [
+      "Pérdida de integridad cutánea.",
+      "Tejido desvitalizado en su mayoría.",
+      "Eritema no blanqueable sin pérdida de la integridad cutánea.",
+      "Cavitaciones y tunelizaciones."
+    ],
+    "respuesta": "c",
+    "explicacion": "La Categoría I se define por eritema no blanqueable sobre piel intacta (sin pérdida de integridad cutánea).",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 525,
+    "numero_original": 63,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "Las lesiones por presión de Categoría III incluyen la presencia de tejido desvitalizado, como esfacelos o tejido necrótico, y tunelizaciones.",
+    "opciones": [
+      "VERDADERO",
+      "FALSO",
+      "Verdadero solo en heridas profundas",
+      "Falso solo en etapas de curación"
+    ],
+    "respuesta": "a",
+    "explicacion": "La Categoría III supone pérdida total de espesor pudiendo presentar esfacelos, tejido necrótico y tunelizaciones/socavamientos.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 531,
+    "numero_original": 33,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿En qué áreas del cuerpo son comunes las lesiones cutáneas asociadas a la humedad (LESCAH)?",
+    "opciones": [
+      "Solo en la piel de las manos y pies.",
+      "En zonas expuestas a la humedad, como el área del pañal o pliegues de la piel.",
+      "Exclusivamente en heridas crónicas de la pierna.",
+      "Solo en la cara y las manos debido al contacto con el agua."
+    ],
+    "respuesta": "b",
+    "explicacion": "Las LESCAH aparecen en zonas expuestas a contacto prolongado con fluidos corporales (área del pañal, pliegues cutáneos).",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 534,
+    "numero_original": 92,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "Los movimientos de arrastre de una persona dependiente o el roce con la ropa de cama pueden ser factores de riesgo frecuentes para las lesiones por fricción.",
+    "opciones": [
+      "VERDADERO",
+      "FALSO",
+      "Verdadero solo en pacientes con movilidad limitada.",
+      "Falso solo para las lesiones superficiales."
+    ],
+    "respuesta": "a",
+    "explicacion": "El arrastre y el rozamiento con la ropa de cama son factores de riesgo clásicos para la aparición de lesiones por fricción.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 535,
+    "numero_original": 22,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿Qué características son comunes en la presentación de las lesiones por fricción?",
+    "opciones": [
+      "Eritema lineal, flictena y erosión superficial.",
+      "Lesión profunda con tejido necrótico y cavitaciones.",
+      "Eritema difuso con bordes regulares y sin flictenas.",
+      "Coloración negruzca y bordes irregulares con cavitaciones."
+    ],
+    "respuesta": "a",
+    "explicacion": "Las lesiones por fricción suelen presentarse de forma superficial con eritema lineal, flictena y erosión superficial siguiendo el eje del roce o arrastre.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 537,
+    "numero_original": 40,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": false,
+    "pregunta": "¿Cómo se denominan las lesiones que combinan dos etiologías distintas?",
+    "opciones": [
+      "Lesiones simples.",
       "Lesiones multicausales.",
-      "Lesiones combinadas.",
-      "Lesiones mixtas."
+      "Lesiones combinadas o mixtas.",
+      "Lesiones crónicas."
     ],
-    "correcta": "a",
-    "explicacion": "Dentro de la taxonomía de LRD del GNEAUPP se distinguen las lesiones monocausales (un único agente causal), las lesiones combinadas o mixtas (cuando confluyen dos etiologías, como presión-humedad o presión-fricción) y las lesiones multicausales, que son aquellas en las que intervienen simultáneamente las tres etiologías principales (presión/cizalla, fricción y humedad).",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Marco conceptual GNEAUPP."
+    "respuesta": "c",
+    "explicacion": "Cuando confluyen dos etiologías distintas en una misma lesión, se denominan lesiones combinadas o mixtas (si son tres, multicausales).",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
   },
   {
-    "numero": 108,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Indica cuál de las siguientes lesiones tiene un pronóstico desfavorable:",
+    "id": 539,
+    "numero_original": 21,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de personas dependientes",
+    "corregida": true,
+    "pregunta": "¿Cuál es el pronóstico de las lesiones causadas por fuerzas de presión?",
+    "opciones": [
+      "Desfavorable",
+      "Neutro",
+      "Favorable",
+      "Variable según la localización"
+    ],
+    "respuesta": "c",
+    "explicacion": "Cuando una lesión causada por presión pura se detecta precozmente y se actúa sobre el agente causal con descarga eficaz e hidratación/nutrición, su pronóstico se considera favorable.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 603,
+    "numero_original": 56,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "La prevalencia del 9,28% en el 2022 en residencias de mayores y centros sociosanitarios corresponde a:",
+    "opciones": [
+      "Lesiones relacionadas con la dependencia.",
+      "Lesión por presión.",
+      "Lesiones asociadas a la humedad.",
+      "Lesiones combinadas."
+    ],
+    "respuesta": "a",
+    "explicacion": "La cifra global del 9,28% en 2022 en residencias de mayores y centros sociosanitarios corresponde a las lesiones relacionadas con la dependencia (LRD) en su conjunto.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). Estudio Nacional de Prevalencia del GNEAUPP (2022).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 605,
+    "numero_original": 53,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": true,
+    "pregunta": "Una prevalencia en residencias de mayores y centros sociosanitarios en el 2017 de 1,31% y en el 2022 de 2,38% corresponde a:",
+    "opciones": [
+      "Lesiones asociadas a la humedad.",
+      "Lesiones por dermatoporosis.",
+      "Lesiones por fricción.",
+      "Lesiones combinadas."
+    ],
+    "respuesta": "a",
+    "explicacion": "Según los Estudios Nacionales de Prevalencia del GNEAUPP (2017 y 2022), las lesiones asociadas a la humedad (LESCAH) pasaron de 1,31% a 2,38% en residencias de mayores y centros sociosanitarios.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). 5.º (2017) y 6.º (2022) Estudio Nacional de Prevalencia del GNEAUPP.",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 610,
+    "numero_original": 69,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "Señale que factores de riesgo se encuentran dentro de las lesiones por presión:",
+    "opciones": [
+      "Pacientes con alteración de la movilidad.",
+      "Pacientes con alteraciones del estado nutricional.",
+      "Factores psicosociales.",
+      "Todas son correctas."
+    ],
+    "respuesta": "d",
+    "explicacion": "El riesgo de LPP es multifactorial e incluye alteraciones de la movilidad, estado nutricional y factores psicosociales.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 611,
+    "numero_original": 75,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "La incontinencia urinaria y fecal es un factor de riesgo para padecer lesiones:",
     "opciones": [
       "Lesiones por presión.",
+      "Lesiones por fricción.",
       "Lesiones asociadas a la humedad.",
-      "Lesiones de tejidos profundos."
+      "Todas son correctas."
     ],
-    "correcta": "c",
-    "explicacion": "Las lesiones de tejidos profundos presentan un pronóstico desfavorable porque el daño isquémico se origina en las capas profundas bajo una piel inicialmente intacta (con coloración púrpura, violácea o marrón oscura). Esta apariencia oculta la extensión real de la necrosis interna y, con frecuencia, evoluciona rápidamente hacia una pérdida total de espesor de categoría III o IV pese a instaurar medidas de descarga.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "c",
+    "explicacion": "La exposición prolongada a orina y heces es el factor etiológico principal de las lesiones cutáneas asociadas a la humedad (LESCAH).",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
   },
   {
-    "numero": 109,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "La presencia de coloración en la piel con eritema rosáceo/rojizo, brillante y zonas blanquecinas, es típico de las lesiones:",
+    "id": 612,
+    "numero_original": 88,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "Los factores psicosociales son un factor de riesgo en las LRD:",
     "opciones": [
-      "Por fricción.",
-      "Asociadas a la humedad.",
-      "Por presión."
+      "Lesiones por presión.",
+      "Lesiones por fricción.",
+      "Lesiones asociadas a la humedad.",
+      "Todas son correctas."
     ],
-    "correcta": "b",
-    "explicacion": "Las Lesiones Cutáneas Asociadas a la Humedad (LESCAH) se producen por exposición prolongada a fluidos corporales irritantes como orina, heces o sudor. Clínicamente se reconocen por un eritema rosáceo o rojizo de aspecto brillante y bordes difusos, acompañado con frecuencia de áreas blanquecinas debidas a la maceración cutánea y síntomas como prurito o quemazón.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "d",
+    "explicacion": "Los factores psicosociales influyen en el riesgo, la prevención y la evolución de todos los tipos de LRD.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
   },
   {
-    "numero": 110,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Cuando los bordes de la lesión presentan restos de piel levantada, sospecharemos de lesiones producidas por:",
+    "id": 625,
+    "numero_original": 9,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "A quién debemos realizar la valoración de las LRD:",
     "opciones": [
-      "Presión.",
-      "De tejidos profundos.",
-      "Por fricción."
+      "Pacientes en entorno comunitario, domiciliario, hospitalización o institucionalizados.",
+      "Pacientes con dificultad para desplazarse o con movilidad reducida.",
+      "Pacientes encamados.",
+      "Todas son correctas."
     ],
-    "correcta": "c",
-    "explicacion": "El mecanismo tangencial de arrastre o roce de la fricción tiende a despegar la epidermis superficial respecto a la dermis, formando flictenas que al romperse dejan colgajos epidérmicos o restos de piel levantada en los bordes de la erosión. Este hallazgo morfológico permite diferenciarlas de las úlceras por presión puras y de las lesiones de tejidos profundos.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "d",
+    "explicacion": "La valoración del riesgo de LRD se aplica de forma transversal en todos los ámbitos asistenciales (comunitario, domiciliario, hospitalario y sociosanitario) y en todo paciente con movilidad reducida o encamamiento.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
   },
   {
-    "numero": 111,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Las lesiones con forma de eritema lineal, flictena redondeada, ovalada o alargada es típica de las lesiones producida por:",
+    "id": 626,
+    "numero_original": 48,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "En la valoración de la piel del paciente con riesgo de LRD, entre las características se encuentran:",
     "opciones": [
-      "Asociadas a la humedad.",
-      "Por presión.",
-      "Por fricción."
+      "Edema.",
+      "Induración.",
+      "A y B son correctas.",
+      "A y B son incorrectas."
     ],
-    "correcta": "c",
-    "explicacion": "La presentación clínica típica de las lesiones por fricción incluye el eritema lineal (siguiendo la dirección del deslizamiento) y la aparición de flictenas redondeadas, ovaladas o alargadas con o sin erosión superficial asociada. En cambio, las LESCAH muestran eritema difuso y brillante, y las lesiones por presión suelen presentar contornos redondeados o irregulares sobre prominencias óseas.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "c",
+    "explicacion": "Tanto el edema como la induración son signos cutáneos relevantes en la valoración del riesgo de LRD.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
   },
   {
-    "numero": 112,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Indica en qué categoría clasificaría la lesión de la fig. 3:",
+    "id": 629,
+    "numero_original": 84,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "Señale la escala de valoración de lesiones por presión que no se suele utilizar en pacientes con lesión medular:",
     "opciones": [
-      "Categoría II.",
-      "Categoría III.",
-      "Categoría IV."
+      "Escala Emina.",
+      "Escala de Waterlow.",
+      "Escala Braden.",
+      "Escala Norton."
     ],
-    "correcta": "c",
-    "explicacion": "En la Fig. 3 (lesión en trocánter derecho) se aprecia una úlcera muy extensa y profunda con pérdida total del espesor de los tejidos, exposición clara de planos profundos (fascia/músculo) y presencia de tejido esfacelado/desvitalizado en la zona central. Según el sistema de categorización del GNEAUPP/EPUAP, la pérdida total de espesor con afectación o exposición de músculo, tendón o hueso corresponde a la Categoría IV.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 3 (Trocánter derecho)."
+    "respuesta": "a",
+    "explicacion": "En pacientes con lesión medular se suelen preferir escalas distintas a Emina, que está orientada fundamentalmente al ámbito hospitalario general.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
   },
   {
-    "numero": 113,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "La lesión de la fig. 3, es una lesión típica en las lesiones producidas por:",
+    "id": 631,
+    "numero_original": 72,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "En la escala de Norton, se considera riesgo muy alto si:",
     "opciones": [
-      "Fricción.",
-      "Cizalla.",
-      "Presión."
+      "5-11 puntos.",
+      "12-14 puntos.",
+      ">14 puntos.",
+      "Ninguna es correcta."
     ],
-    "correcta": "c",
-    "explicacion": "Tanto la localización anatómica clásica sobre una prominencia ósea (el trocánter mayor derecho, sometido a carga en decúbito lateral) como su morfología cavitada, profunda y de bordes bien delimitados identifican a la lesión de la Fig. 3 como una úlcera causada principalmente por presión.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 3 (Trocánter derecho)."
+    "respuesta": "a",
+    "explicacion": "En la escala de Norton (5–20 puntos), a menor puntuación mayor riesgo: 5–11 puntos indica riesgo muy alto.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
   },
   {
-    "numero": 114,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Indica cuál de las cuatro lesiones del caso que nos ocupa puede estar producida por lesiones asociadas a la humedad en combinación con lesiones producidas por presión:",
+    "id": 635,
+    "numero_original": 58,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "En la escala Waterlow se mide:",
     "opciones": [
-      "Fig. 1.",
-      "Fig. 3.",
-      "Fig. 4."
+      "Continencia.",
+      "Sexo/edad.",
+      "Movilidad.",
+      "Todas son correctas."
     ],
-    "correcta": "c",
-    "explicacion": "En la Fig. 4 (lesión en región sacra) convergen dos factores claros del caso clínico: la presión continua sobre la prominencia del sacro y la exposición a humedad constante por la incontinencia urinaria y fecal (con sonda vesical visible en la imagen). Visualmente se observa eritema difuso, aspecto húmedo/macerado y proximidad al pliegue interglúteo, patrón característico de una lesión combinada por humedad y presión.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 4 (Sacro)."
+    "respuesta": "d",
+    "explicacion": "La escala de Waterlow evalúa continencia, sexo/edad, movilidad, tipo de piel, IMC, apetito y factores especiales.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
   },
   {
-    "numero": 115,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "La lesión que se observa en la fig. 1 es una lesión de etiología por presión, en qué categoría se clasificaría:",
+    "id": 636,
+    "numero_original": 61,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "En la escala valoración del riesgo para cuidadores de pacientes con riesgo de LRD, existe un riesgo bajo si:",
     "opciones": [
-      "Categoría II.",
-      "Categoría III.",
-      "Categoría IV."
+      "Piel a menudo húmeda.",
+      "Muy limitada Necesita ayuda pero colabora.",
+      "Pequeño roce con las sábanas al moverse en la cama o sentado.",
+      "Inmóvil No cambia de posición sin ayuda."
     ],
-    "correcta": "b",
-    "explicacion": "En la Fig. 1 (lesión en espalda), aunque presenta un lecho rojizo/granulante, la profundidad y el aspecto de la lesión se ajustan en la plantilla del caso clínico a una Categoría III (pérdida de espesor con mayor compromiso tisular que una erosión superficial de Categoría II, sin llegar a la exposición de planos musculares/óseos profundos ni a la extensión cavitada de la Categoría IV observada en el trocánter derecho de la Fig. 3). Al cargarla en Enfopo, conviene revisar el criterio de graduación local de la lesión en espalda para fijar el matiz diferencial.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 1 (Espalda)."
+    "respuesta": "c",
+    "explicacion": "Un pequeño roce con las sábanas al moverse representa un nivel de riesgo bajo frente a la humedad persistente o la inmovilidad total.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
   },
   {
-    "numero": 116,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "La localización común de las lesiones por presión son:",
+    "id": 637,
+    "numero_original": 2,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "En la escala valoración del riesgo para cuidadores de pacientes con riesgo de LRD, un paciente con: Roces con alguna frecuencia al movilizarlo y con férulas, tracciones o sonda de alimentación, es un paciente con:",
     "opciones": [
-      "Sobre una prominencia ósea.",
-      "Sobre tejidos blandos que reciben una presión continua como la originada por dispositivos clínicos.",
-      "Ambas son correctas."
+      "Sin riesgo.",
+      "Riesgo bajo.",
+      "Riesgo medio.",
+      "Riesgo alto."
     ],
-    "correcta": "c",
-    "explicacion": "Las lesiones por presión se desarrollan clásicamente sobre prominencias óseas (sacro, talones, trocánteres, maléolos, occipucio), pero también pueden aparecer en tejidos blandos sometidos a compresión sostenida por dispositivos médicos o clínicos (sondas vesicales o nasogástricas, mascarillas de oxígeno, férulas, catéteres). Por ello, ambas afirmaciones son correctas.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "c",
+    "explicacion": "Al combinar roces/fricción durante la movilización con dispositivos clínicos (férulas, tracciones o sonda de alimentación), el paciente acumula factores extrínsecos y de manejo que elevan su vulnerabilidad por encima del riesgo bajo, situándolo en riesgo medio.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
   },
   {
-    "numero": 117,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Entre los signos y síntomas de las lesiones asociadas con la humedad, podemos encontrar los siguientes, excepto:",
+    "id": 638,
+    "numero_original": 60,
+    "tema": "esp_45",
+    "subtema": "Detección del riesgo de lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "En la escala valoración del riesgo para cuidadores de pacientes con riesgo de LRD existe un riesgo alto si:",
     "opciones": [
-      "Tunelizaciones.",
-      "Maceración de bordes.",
-      "Prurito y/o quemazón."
+      "Inmóvil No cambia de posición sin ayuda.",
+      "Muy limitada, necesita ayuda, pero colabora.",
+      "Independiente, no necesita ayuda para moverse.",
+      "Ninguna es correcta."
     ],
-    "correcta": "a",
-    "explicacion": "Las lesiones asociadas a la humedad (LESCAH) son lesiones superficiales que cursan con eritema difuso y brillante, maceración de bordes, sensación de prurito, escozor o quemazón. En cambio, las tunelizaciones y cavitaciones profundas son propias de las úlceras por presión o cizalla de espesor total (Categorías III y IV), nunca de una LESCAH pura.",
-    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas)."
+    "respuesta": "a",
+    "explicacion": "La inmovilidad total (no cambiar de posición sin ayuda) es determinante de riesgo alto en la valoración de pacientes dependientes.",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
   },
   {
-    "numero": 118,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Según el estado del paciente, cuál sería la puntuación obtenida en la Escala Emina:",
+    "id": 702,
+    "numero_original": 68,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿El uso de superficies especiales para el manejo de la presión es eficaz para reducir la incidencia de úlceras por presión?",
     "opciones": [
-      "9.",
-      "12.",
-      "10."
+      "No, solo los cambios posturales son eficaces",
+      "Sí, el uso de superficies especiales como colchones de espuma reduce la incidencia",
+      "No, las superficies especiales no tienen efecto en la prevención de úlceras",
+      "Sí, pero solo en pacientes de atención primaria"
     ],
-    "correcta": "b",
-    "explicacion": "La Escala EMINA valora 5 dimensiones de 0 a 3 puntos (rango total 0–15; 8–15 = riesgo alto). Aplicando los datos del paciente: Estado mental (consciente y desorientado, Alzheimer moderado / deterioro agudo): 2 puntos (según criterio de letargia/deterioro; 1 si se valora solo como desorientado); Movilidad (muy limitada, requiere ayuda para cambiar de posición y transferencias): 2 puntos; Humedad R/C incontinencia (incontinencia urinaria y fecal): 3 puntos; Nutrición (pérdida de apetito en las últimas 48 h, deshidratación y albúmina de 2,5 g/dl): 2 puntos; Actividad (dependiente total para las ABVD): 3 puntos. La suma total alcanza 12 puntos (riesgo alto de desarrollar LRD).",
-    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). Escala EMINA (ICCS / Cataluña)."
+    "respuesta": "b",
+    "explicacion": "Las SEMP son un pilar preventivo eficaz que reduce significativamente la incidencia de úlceras por presión.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
   },
   {
-    "numero": 119,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Se recomienda realizar cambios posturales a pacientes que no tienen capacidad de realizarlos por sí mismos cada:",
+    "id": 703,
+    "numero_original": 26,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": true,
+    "pregunta": "Según los estudios, ¿cuál de las siguientes afirmaciones es correcta sobre el aceite de oliva virgen extra en la prevención de úlceras por presión?",
     "opciones": [
-      "2 horas.",
-      "4 horas en caso de disponer de SEMP.",
-      "Ambas son correctas."
+      "El aceite de oliva virgen extra mostró una incidencia de lesiones por presión del 6,8%, que fue mayor que la del grupo tratado con ácidos grasos hiperoxigenados",
+      "El aceite de oliva virgen extra fue igual de eficaz que los ácidos grasos hiperoxigenados en la prevención de úlceras por presión",
+      "El aceite de oliva virgen extra no tiene impacto en la prevención de úlceras por presión",
+      "Los resultados no se compararon entre aceite de oliva y ácidos grasos hiperoxigenados"
     ],
-    "correcta": "c",
-    "explicacion": "En los pacientes con incapacidad para movilizarse por sí mismos, la recomendación clásica estándar establece los cambios posturales cada 2 horas en colchón convencional. Sin embargo, cuando se dispone de Superficies Especiales para el Manejo de la Presión (SEMP) adecuadas al nivel de riesgo del paciente, el intervalo puede espaciarse hasta cada 4 horas, siempre individualizando según la tolerancia cutánea y el estado clínico general.",
-    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). Guías GNEAUPP."
+    "respuesta": "b",
+    "explicacion": "Los estudios comparativos de no inferioridad (Díaz-Valenzuela y cols.) demostraron que el aceite de oliva virgen extra (AOVE) es igual de eficaz que los ácidos grasos hiperoxigenados (AGHO) en la prevención de úlceras por presión.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). Estudio comparativo AOVE vs. AGHO (Díaz-Valenzuela y cols.).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
   },
   {
-    "numero": 120,
-    "temaId": "esp_45",
-    "origen": "Banco por temas",
-    "imagen": "assets/img/caso_clinico_lrd.png",
-    "enunciado": "Indica la respuesta incorrecta sobre la aplicación de AGHO:",
+    "id": 705,
+    "numero_original": 100,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "El daño por isquemia-reperfusión es causado por la alternancia de presión y alivio en los tejidos.",
+    "opciones": {
+      "a": "VERDADERO",
+      "b": "FALSO",
+      "c": "Sólo ocurre en tejidos con alta vascularización",
+      "d": "Solo ocurre en tejidos de la piel"
+    },
+    "respuesta": "a",
+    "explicacion": "La alternancia de compresión/isquemia y reperfusión genera radicales libres que contribuyen al daño tisular en las LPP.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 712,
+    "numero_original": 46,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "Los cambios posturales deben realizarse cada 4 horas solo si se dispone de superficies especiales para el manejo de la presión (SEMP).",
     "opciones": [
-      "Promueven la hidratación y reparación tisular.",
-      "Se deben aplicar suavemente y masajear enérgicamente.",
-      "La pauta de aplicación es de 1 a 3 veces al día en función del riesgo."
+      "VERDADERO",
+      "FALSO",
+      "Verdadero solo en pacientes con movilidad limitada",
+      "Falso solo si no se usa aceite de oliva virgen extra"
     ],
-    "correcta": "b",
-    "explicacion": "Los ácidos grasos hiperoxigenados (AGHO) ayudan a mantener la hidratación, mejorar la microcirculación y favorecer la renovación epidérmica, aplicándose habitualmente de 1 a 3 veces al día según el riesgo. La afirmación incorrecta es que deban masajearse enérgicamente: siempre deben extenderse suavemente con las yemas de los dedos sin fricción ni masaje vigoroso sobre prominencias óseas o zonas eritematosas, ya que esto podría agravar el daño tisular capilar.",
-    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas)."
+    "respuesta": "a",
+    "explicacion": "El intervalo de cambios posturales puede espaciarse hasta cada 4 horas únicamente cuando se dispone de SEMP adecuadas al nivel de riesgo del paciente.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 713,
+    "numero_original": 4,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿Con qué frecuencia se recomienda realizar cambios posturales a pacientes que no pueden realizarlos por sí mismos?",
+    "opciones": [
+      "Cada 1 hora",
+      "Cada 2 horas",
+      "Cada 6 horas",
+      "Cada 4 horas, si se dispone de SEMP"
+    ],
+    "respuesta": "b",
+    "explicacion": "Como pauta general clásica en pacientes encamados sin capacidad de movilización autónoma, los cambios posturales se recomiendan cada 2 horas (pudiendo espaciarse hasta cada 4 horas cuando se dispone de SEMP adecuadas).",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 720,
+    "numero_original": 6,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿Cuál es la recomendación para la cabeza en la posición de decúbito supino y semifowler con inclinación de 30 grados?",
+    "opciones": [
+      "Mantener la cabeza en una ligera flexión hacia el pecho",
+      "Mantener la cabeza en posición neutra con una toalla enrollada",
+      "Colocar la cabeza completamente inclinada hacia un lado",
+      "Elevar la cabeza en un ángulo de 45 grados"
+    ],
+    "respuesta": "b",
+    "explicacion": "En decúbito supino y semifowler a 30°, se recomienda mantener la cabeza en posición neutra con una toalla enrollada para evitar hiperextensiones, flexiones o rotaciones forzadas.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 721,
+    "numero_original": 14,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿Qué se debe hacer para evitar la flexión plantar del pie o pie equino en la posición de decúbito supino?",
+    "opciones": [
+      "Colocar un cojín rígido o semirígido de gomaespuma en la planta del pie",
+      "Colocar una almohada debajo de los talones",
+      "Realizar movimientos de estiramiento en el pie",
+      "Elevar los pies a 45 grados"
+    ],
+    "respuesta": "a",
+    "explicacion": "Un apoyo rígido o semirrígido de gomaespuma en la planta del pie ayuda a mantenerlo en ángulo recto (posición neutra) para prevenir el pie equino.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 722,
+    "numero_original": 87,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿En qué posición deben colocarse la cadera y rodilla en el lado no apoyado cuando un paciente está en decúbito lateral?",
+    "opciones": [
+      "Flexión de cadera y rodilla, con una almohada entre las piernas",
+      "Extensión de cadera y rodilla",
+      "Solo flexión de rodilla",
+      "Solo extensión de cadera"
+    ],
+    "respuesta": "a",
+    "explicacion": "En decúbito lateral se coloca la cadera y rodilla del lado no apoyado en flexión con una almohada entre las piernas para proteger prominencias óseas.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 723,
+    "numero_original": 19,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "Las superficies especiales para el manejo de la presión (SEMP) sirven para:",
+    "opciones": [
+      "Reducir la presión y redistribuirla en las áreas de riesgo, además de reducir la cizalla, fricción y humedad",
+      "Aumentar la presión en las zonas de riesgo para mejorar la circulación",
+      "Ser utilizadas exclusivamente para el apoyo de la cabeza",
+      "Evitar la movilización de los pacientes"
+    ],
+    "respuesta": "a",
+    "explicacion": "Las SEMP redistribuyen y reducen la presión en las áreas de riesgo y ayudan a controlar la cizalla, la fricción y la humedad.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 729,
+    "numero_original": 51,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": true,
+    "pregunta": "¿Qué tipo de colchón está indicado para un paciente con \"bajo riesgo\" de UPP?",
+    "opciones": [
+      "Colchón de reemplazo",
+      "Colchón estático de alta especificación",
+      "Colchón mixto de baja especificación",
+      "Colchón estático de baja especificación"
+    ],
+    "respuesta": "b",
+    "explicacion": "Según las guías GNEAUPP y EPUAP/NPIAP/PPPIA, incluso en riesgo bajo se recomienda un colchón estático de alta especificación (espumas viscoelásticas o de alta densidad).",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). Guías GNEAUPP y EPUAP/NPIAP/PPPIA.",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 730,
+    "numero_original": 44,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿Qué tipo de colchón se recomienda para pacientes con \"riesgo alto\" de UPP?",
+    "opciones": [
+      "Colchón de reemplazo",
+      "Sobrecolchón dinámico de grandes prestaciones",
+      "Camas fluidificadas o rotatorias",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "En riesgo alto de UPP/LRD están indicadas superficies de altas prestaciones: colchón de reemplazo, sobrecolchón dinámico o camas fluidificadas/rotatorias.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 732,
+    "numero_original": 13,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿Cuál de las siguientes recomendaciones es adecuada para pacientes con riesgo bajo de lesiones por presión?",
+    "opciones": [
+      "Colchones de espuma estándar",
+      "SEMP dinámicas",
+      "Colchones de reemplazo",
+      "Cojines de flotador"
+    ],
+    "respuesta": "a",
+    "explicacion": "En riesgo bajo se emplean superficies estáticas básicas, reservando las SEMP dinámicas o colchones de reemplazo para riesgos moderados y altos (los cojines de flotador no están recomendados).",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 733,
+    "numero_original": 74,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "Verdadero o falso: Los cojines de flotador son recomendados como SEMP debido a su capacidad para distribuir uniformemente la presión.",
+    "opciones": [
+      "VERDADERO",
+      "FALSO",
+      "Ninguna de las anteriores",
+      "Todos son correctos"
+    ],
+    "respuesta": "b",
+    "explicacion": "Los cojines tipo flotador (en anillo/rosquilla) no están recomendados porque concentran la presión en el borde y comprometen la perfusión central.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 737,
+    "numero_original": 28,
+    "tema": "esp_45",
+    "subtema": "Prevención de las lesiones relacionadas con la dependencia",
+    "corregida": false,
+    "pregunta": "¿Cuál de las siguientes opciones es verdadera?",
+    "opciones": [
+      "Las heces líquidas son consideradas el irritante menos grave para la piel.",
+      "La orina es considerada el irritante más grave para la piel.",
+      "Se debe usar toallas de material rugoso para el secado de la piel en riesgo.",
+      "Las heces formadas son menos irritantes que la orina en contacto con la piel."
+    ],
+    "respuesta": "d",
+    "explicacion": "En las LESCAH/DAI, las heces formadas resultan menos irritantes que la orina, y las heces líquidas son las más agresivas; el secado siempre debe hacerse a toques sin frotar.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 802,
+    "numero_original": 55,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Las úlceras de extremidad inferior (UEI) cumplen los siguientes criterios:",
+    "opciones": [
+      "Lesiones crónicas",
+      "Su inicio ha sido de forma espontánea o traumática",
+      "La etiología predominante se enmarca en las lesiones desarrolladas y relacionadas con patologías de la extremidad inferior o sin afectación sistémica",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "Las UEI son lesiones crónicas de inicio espontáneo o traumático relacionadas predominantemente con patologías locales de la extremidad inferior.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 804,
+    "numero_original": 66,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "El grado I de afectación de la piel indicada lesión:",
+    "opciones": [
+      "Afectación de epidermis y dermis",
+      "Afectación de tejido subcutáneo",
+      "Afectación de músculo y fascia",
+      "Afectación ósea"
+    ],
+    "respuesta": "a",
+    "explicacion": "En el grado I de afectación cutánea se comprometen la epidermis y la dermis superficial.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 806,
+    "numero_original": 78,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "El tipo de tejido en el lecho y su proporción clasifican las UEI en diferentes grados; señala la opción correcta:",
+    "opciones": [
+      "Grado I: El 100% del lecho se ocupa por tejido de granulación",
+      "Grado I: Más del 50% de la base está ocupada por tejido de granulación y el resto por tejido necrótico",
+      "Grado I: Más del 50% del lecho se ocupa por tejido necrótico y menos del 50% por tejido de granulación.",
+      "Grado I: El 100% del lecho está ocupado por tejido necrótico y desvitalizado."
+    ],
+    "respuesta": "a",
+    "explicacion": "En la clasificación por proporción tisular, el Grado I corresponde al 100% del lecho ocupado por tejido de granulación.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 807,
+    "numero_original": 24,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": true,
+    "pregunta": "El tipo de tejido en el lecho y su proporción clasifican las UEI en diferentes grados; señala la opción correcta:",
+    "opciones": [
+      "Grado I: El 100% del lecho se ocupa por tejido de granulación",
+      "Grado I: Más del 50% de la base está ocupada por tejido de granulación y el resto por tejido necrótico",
+      "Grado I: Más del 50% del lecho se ocupa por tejido necrótico y menos del 50% por tejido de granulación.",
+      "Grado I: El 100% del lecho está ocupado por tejido necrótico y desvitalizado."
+    ],
+    "respuesta": "b",
+    "explicacion": "En la clasificación por proporción tisular, el Grado I corresponde al 100% del lecho ocupado por tejido de granulación.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 810,
+    "numero_original": 38,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "¿Cuándo se debe realizar el índice tobillo-brazo?",
+    "opciones": [
+      "Si en la palpación de pulsos se encuentra presentes",
+      "Si en la palpación de pulsos se encuentra ausentes/débiles",
+      "A y B son verdaderas",
+      "A y B son falsas"
+    ],
+    "respuesta": "b",
+    "explicacion": "Cuando en la exploración vascular los pulsos distales están ausentes o débiles, está indicado realizar el índice tobillo-brazo (ITB).",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 811,
+    "numero_original": 65,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "El procedimiento a seguir para el correcto diagnóstico diferencial de las UEI consta de los siguientes pasos:",
+    "opciones": [
+      "Palpación de pulsos proximales",
+      "Palpación de pulsos distales e índice de tobillo-brazo",
+      "Palpación de pulsos proximales e índice de tobillo – brazo",
+      "Palpación de pulsos distales, índice de tobillo-brazo y características clínicas"
+    ],
+    "respuesta": "d",
+    "explicacion": "El diagnóstico diferencial de las UEI integra palpación de pulsos distales, medición del ITB y valoración de las características clínicas.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 812,
+    "numero_original": 73,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "¿Qué % de las úlceras de extremidad inferior son de etiología venosa?",
+    "opciones": [
+      "60-70%",
+      "65-75%",
+      "75-80%",
+      "80-85%"
+    ],
+    "respuesta": "c",
+    "explicacion": "La etiología venosa es la causa más frecuente de úlcera de extremidad inferior, situándose en torno al 75–80%.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 813,
+    "numero_original": 49,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "La fisiopatología se basa en la presencia de hipertensión venosa crónica por una o varias causas como son:",
+    "opciones": [
+      "Insuficiencia valvular",
+      "Fallo de la bomba muscular de la pantorrilla",
+      "Obstrucción venosa o trombosis venosa",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "La hipertensión venosa crónica puede deberse a insuficiencia valvular, fallo de la bomba muscular de la pantorrilla u obstrucción/trombosis venosa.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 814,
+    "numero_original": 47,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Cuando hacemos referencia: “En presencia de dilatación venosa las válvulas de las venas de los miembros inferiores comienzan a ser disfuncionales y existe reflujo venoso patológico”, hacemos referencia a:",
+    "opciones": [
+      "Insuficiencia valvular",
+      "Fallo de la bomba muscular de la pantorrilla",
+      "Obstrucción venosa",
+      "Trombosis venosa"
+    ],
+    "respuesta": "a",
+    "explicacion": "La incompetencia de las válvulas venosas ante la dilatación del vaso ocasiona reflujo venoso patológico, definiendo la insuficiencia valvular.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 816,
+    "numero_original": 31,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Para identificar y categorizar signos cutáneos de la enfermedad venosa crónica, existe una clasificación llamada:",
+    "opciones": [
+      "CEAP",
+      "ECAP",
+      "PACE",
+      "PECA"
+    ],
+    "respuesta": "a",
+    "explicacion": "La clasificación CEAP (Clínica, Etiología, Anatomía y Fisiopatología) es el estándar internacional para categorizar la enfermedad venosa crónica.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 817,
+    "numero_original": 80,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "En la escala de clasificación CEAP, presentar la nomenclatura C5, ¿a qué hace referencia?:",
+    "opciones": [
+      "Úlcera abierta",
+      "Úlcera recurrente",
+      "Úlcera cicatrizada",
+      "Úlcera activa"
+    ],
+    "respuesta": "c",
+    "explicacion": "En la clasificación clínica CEAP, C5 indica antecedente de úlcera venosa ya cicatrizada (C6 corresponde a úlcera activa).",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 818,
+    "numero_original": 43,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Según la etiología de las úlceras, ¿con qué siglas hacemos referencia a úlcera secundaria?:",
+    "opciones": [
+      "EP",
+      "EC",
+      "ES",
+      "EN"
+    ],
+    "respuesta": "c",
+    "explicacion": "En la clasificación CEAP, las siglas etiológicas son EC (congénita), EP (primaria), ES (secundaria) y EN (no identificada).",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 819,
+    "numero_original": 85,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "¿Qué otro nombre recibe la pigmentación?",
+    "opciones": [
+      "Dermatitis ocre",
+      "Dermatitis neutra",
+      "Dermatitis clara",
+      "Dermatitis densa"
+    ],
+    "respuesta": "a",
+    "explicacion": "La hiperpigmentación marrón-ocrácea por depósito de hemosiderina en la insuficiencia venosa crónica se conoce como dermatitis ocre.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 820,
+    "numero_original": 89,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Señala la opción verdadera respecto a la pigmentación:",
+    "opciones": [
+      "Hiperpigmentación de la piel de la extremidad inferior que se manifiesta con manchas de una coloración oscura marronácea",
+      "Hiperpigmentación de la piel de la extremidad inferior que se manifiesta con manchas de una coloración oscura negra",
+      "Hiperpigmentación de la piel de la extremidad inferior que se manifiesta con manchas de una coloración clara blanquecina",
+      "Hiperpigmentación de la piel de la extremidad inferior que se manifiesta con manchas de una coloración neutra"
+    ],
+    "respuesta": "a",
+    "explicacion": "La pigmentación (dermatitis ocre) se manifiesta como manchas oscuras marronáceas en la extremidad inferior.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 821,
+    "numero_original": 10,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "El eccema es una alteración que se manifiesta con síntomas de:",
+    "opciones": [
+      "Dermatitis",
+      "Eritema",
+      "Sequedad cutánea",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "El eccema asociado a la enfermedad venosa crónica puede manifestarse con dermatitis, eritema, sequedad cutánea, prurito y descamación.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 823,
+    "numero_original": 41,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Cuando decimos: alteración cutánea delimitada en el miembro inferior con aspecto de tejido cicatricial, con cierto hundimiento, hiperpigmentación y de coloración blanquecina con presencia de capilares en su interior, hacemos referencia a:",
+    "opciones": [
+      "Atrofia negra",
+      "Atrofia marrón",
+      "Atrofia blanca",
+      "Todas son falsas"
+    ],
+    "respuesta": "c",
+    "explicacion": "La atrofia blanca es un signo típico de insuficiencia venosa crónica caracterizado por placas blanquecinas deprimidas rodeadas de hiperpigmentación con capilares dilatados.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 825,
+    "numero_original": 83,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Con respecto a las úlceras venosas, el lecho suele ser:",
+    "opciones": [
+      "Granulado y fibrinoide",
+      "Con presencia de biofilm",
+      "A y B son verdaderas",
+      "A y B son falsas"
+    ],
+    "respuesta": "c",
+    "explicacion": "Las úlceras venosas suelen presentar un lecho granulado y fibrinoide con frecuente presencia de biofilm asociado a la cronicidad.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 826,
+    "numero_original": 29,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "El dolor de las úlceras venosas, ¿en qué posición mejora?",
+    "opciones": [
+      "Prono",
+      "Decúbito",
+      "Semiflexionado",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "b",
+    "explicacion": "En la insuficiencia venosa crónica, la posición de decúbito (y la elevación de extremidades) favorece el retorno venoso y alivia el dolor.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 827,
+    "numero_original": 1,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": true,
+    "pregunta": "¿Qué ITB presenta las úlceras venosas?",
+    "opciones": [
+      "ITB >60",
+      "ITB >70",
+      "ITB >80",
+      "ITB >90"
+    ],
+    "respuesta": "c",
+    "explicacion": "En las guías y algoritmos de úlceras de extremidad inferior, el punto de corte ITB > 0,80 (> 80) caracteriza a la úlcera venosa pura y permite aplicar compresión terapéutica plena de forma segura. Entre 0,60 y 0,80 se considera úlcera mixta (compresión modificada) y por debajo de 0,60 la compresión está contraindicada.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 830,
+    "numero_original": 32,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Señala las indicaciones verdaderas respecto al vendaje inelástico de corto estiramiento:",
+    "opciones": [
+      "Edema",
+      "Pacientes con movilidad",
+      "Aplicación por profesionales sanitarios",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "El vendaje inelástico de corto estiramiento está indicado para controlar el edema en pacientes con movilidad (bomba muscular) y debe aplicarse por profesionales sanitarios.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 834,
+    "numero_original": 95,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": true,
+    "pregunta": "¿Qué ITB presentan las úlceras arteriales?",
+    "opciones": [
+      "ITB < 0.60",
+      "ITB < 0.70",
+      "ITB < 0.80",
+      "ITB < 0.90"
+    ],
+    "respuesta": "c",
+    "explicacion": "En el diagnóstico diferencial de las UEI de este temario, el umbral ITB < 0,80 se establece como referencia para compromiso arterial relevante / úlceras arteriales.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 839,
+    "numero_original": 25,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "Las úlceras hipertensivas tienen los pulsos:",
+    "opciones": [
+      "Pulsos distales ausentes",
+      "Pulsos proximales presentes",
+      "Pulsos distales presentes",
+      "Pulsos proximales ausentes"
+    ],
+    "respuesta": "c",
+    "explicacion": "En la úlcera hipertensiva (de Martorell), a diferencia de la isquemia arterial periférica avanzada, los pulsos distales suelen estar presentes.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 903,
+    "numero_original": 94,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "En las úlceras de extremidad inferior, dentro de patología hematológica, ¿Cuál no está incluida?:",
+    "opciones": [
+      "Anemia",
+      "Talasemia",
+      "Leucemia",
+      "Calcifilaxis"
+    ],
+    "respuesta": "d",
+    "explicacion": "La calcifilaxis es una arteriolopatía calcificante metabólico-vascular y no se clasifica como patología hematológica (anemia, talasemia, leucemia).",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 907,
+    "numero_original": 71,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": true,
+    "pregunta": "¿Qué morfología presenta las úlceras de extremidad inferior?",
+    "opciones": [
+      "Rectas",
+      "De gran tamaño",
+      "De pequeño tamaño",
+      "De gran profundidad"
+    ],
+    "respuesta": "c",
+    "explicacion": "En las UEI atípicas/microangiopáticas evaluadas en este bloque, se describe una morfología característica de pequeño tamaño.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas). / Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 908,
+    "numero_original": 8,
+    "tema": "esp_45",
+    "subtema": "Identificación y etiología de las lesiones de extremidad inferior",
+    "corregida": false,
+    "pregunta": "¿Qué procedimiento se debe seguir en primer lugar para establecer la etiología de este tipo de úlceras?",
+    "opciones": [
+      "Pensar en la posibilidad de la existencia de una etiología secundaria a una alteración sistémica concomitante.",
+      "Analizar las características clínicas de la herida para llevar a cabo un diagnóstico etiológico orientado a este tipo de lesiones",
+      "Descartar las etiologías más prevalentes de las UEI (hipertensión venosa, isquemia, neuropatía e hipertensión arterial).",
+      "Llevar a cabo la recogida de tejido de la lesión para un diagnóstico histológico mediante biopsia o realizar una derivación para ello."
+    ],
+    "respuesta": "c",
+    "explicacion": "Ante una úlcera de extremidad inferior (UEI), el primer paso diagnóstico consiste en descartar o confirmar las causas más frecuentes antes de recurrir a estudios secundarios o biopsias.",
+    "fuente": "Identificación y etiología de las lesiones de extremidad inferior (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 910,
+    "numero_original": 91,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Las vasculitis, ¿qué características clínicas presentan?",
+    "opciones": [
+      "Lesiones purpúricas",
+      "Morfología peculiar",
+      "Bordes geométricos",
+      "Evolución tórpida"
+    ],
+    "respuesta": "a",
+    "explicacion": "Las vasculitis cutáneas se caracterizan clínicamente por la aparición de lesiones purpúricas en miembros inferiores.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 913,
+    "numero_original": 42,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "¿Qué se debe realizar en primer lugar para establecer la etiología de estas lesiones cutáneas?",
+    "opciones": [
+      "Descartar las etiologías más prevalentes de las UEI (hipertensión venosa, isquemia, neuropatía e hipertensión arterial).",
+      "Pensar en la posibilidad de la existencia de una etiología secundaria a una alteración sistémica concomitante",
+      "Analizar las características clínicas de la herida para llevar a cabo un diagnóstico etiológico orientado a este tipo de lesiones",
+      "Llevar a cabo la recogida de tejido de la lesión para un diagnóstico histológico mediante biopsia o realizar una derivación para ello."
+    ],
+    "respuesta": "a",
+    "explicacion": "El primer paso es descartar o confirmar las etiologías más prevalentes de las UEI antes de pasar a estudios secundarios o biopsias.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 915,
+    "numero_original": 34,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Las úlceras tumorales o neoplásicas son aquellas que se caracterizan por:",
+    "opciones": [
+      "La manifestación de la tumoración a través de la rotura de la piel en procesos neoplásicos iniciales",
+      "La manifestación de la tumoración a través de la conservación de la piel en procesos neoplásicos iniciales",
+      "La manifestación de la tumoración a través de la rotura de la piel en procesos neoplásicos avanzados",
+      "La manifestación de la tumoración a través de la conservación de la piel en procesos neoplásicos avanzados"
+    ],
+    "respuesta": "c",
+    "explicacion": "Las úlceras tumorales se caracterizan por la infiltración y rotura de la piel en procesos neoplásicos avanzados.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 916,
+    "numero_original": 97,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Señala la opción correcta acerca de la úlcera de Marjolin.",
+    "opciones": [
+      "Tipo de úlcera de presión",
+      "Se manifiesta como una degeneración sobre una herida aguda",
+      "Su causa puede ser un carcinoma cutáneo",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "c",
+    "explicacion": "La úlcera de Marjolin es una degeneración maligna (habitualmente carcinoma cutáneo epidermoide) sobre cicatrices o heridas crónicas.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 919,
+    "numero_original": 3,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "¿Qué otro nombre recibe la úlcera Trombley-Brennan?",
+    "opciones": [
+      "Trombley-Brennan Terminal Disure Injury",
+      "Trombley-Brennan Terminal Tissue Injury",
+      "Trombley-Brennan Terminal Tissue result",
+      "Trombley-Brennan Terminal before"
+    ],
+    "respuesta": "b",
+    "explicacion": "Las siglas TBTI corresponden a Trombley-Brennan Terminal Tissue Injury, denominación utilizada para lesiones cutáneas asociadas al final de la vida y al proceso de muerte.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 920,
+    "numero_original": 17,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Si hablamos de lesiones por dermatoporosis en estadio I, hablamos de úlcera:",
+    "opciones": [
+      "Trombley-Brennan",
+      "Terminal de Kennedy",
+      "Terminal de kesly",
+      "Terminal de Phil"
+    ],
+    "respuesta": "a",
+    "explicacion": "En este banco de preguntas se vincula con la úlcera Trombley-Brennan dentro de la fragilidad extrema/procesos terminales cutáneos.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 926,
+    "numero_original": 62,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "¿Cómo se abordará el control del mal olor en las úlceras?",
+    "opciones": [
+      "Apósitos de carbón activado",
+      "Aplicación de compresas",
+      "Gasas impregnadas en metronidazol",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "El control sintomático del mal olor en úlceras se aborda con apósitos de carbón activado, compresas y gasas impregnadas en metronidazol tópico.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 929,
+    "numero_original": 54,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Señala la opción verdadera respecto al estoma:",
+    "opciones": [
+      "Los primeros meses tiene un mayor tamaño y conforme pasa el tiempo se reduce la extensión del mismo.",
+      "Los primeros meses tiene un menor tamaño y conforme pasa el tiempo se reduce la extensión del mismo.",
+      "Los primeros meses tiene un mayor tamaño y conforme pasa el tiempo se aumenta la extensión del mismo.",
+      "Los primeros meses tiene un menor tamaño y conforme pasa el tiempo se aumenta la extensión del mismo."
+    ],
+    "respuesta": "a",
+    "explicacion": "El edema postoperatorio hace que el estoma presente mayor tamaño los primeros meses y vaya reduciéndose progresivamente hasta estabilizarse.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 930,
+    "numero_original": 90,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "¿Cómo se debe colocar el apósito del estoma?",
+    "opciones": [
+      "De arriba hacia abajo",
+      "De abajo hacia arriba",
+      "Se hará presión en la zona central y solo se irá pegando",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "b",
+    "explicacion": "El dispositivo/apósito del estoma se coloca adaptando primero el borde inferior y subiendo hacia arriba para evitar fugas y pliegues.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 932,
+    "numero_original": 96,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "¿Cuál de los siguientes consideramos signos de alarma en los estomas?",
+    "opciones": [
+      "Sangrado abundante del estoma",
+      "Hematoquecia o hematuria",
+      "Coloración azulada o negra del estoma",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "El sangrado abundante, la hematoquecia/hematuria y la coloración azulada o negra (isquemia/necrosis) son signos de alarma en estomas.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 935,
+    "numero_original": 35,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Con dermatoporosis, nos referimos a:",
+    "opciones": [
+      "Lesiones en pacientes de edad joven",
+      "Lesiones en pacientes de edad avanzada",
+      "A y B son verdadera",
+      "A y B son falsas"
+    ],
+    "respuesta": "b",
+    "explicacion": "La dermatoporosis es un síndrome de fragilidad e insuficiencia cutánea crónica propio de pacientes de edad avanzada.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 936,
+    "numero_original": 59,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Si decimos: “Laceraciones o desgarros leves. Con pérdida de integridad cutánea”. ¿A qué estadio de lesiones por dermatoporosis nos referimos?",
+    "opciones": [
+      "Estadio I",
+      "Estadio II",
+      "Estadio III",
+      "Estadio IV"
+    ],
+    "respuesta": "b",
+    "explicacion": "En la clasificación de dermatoporosis, las laceraciones o desgarros leves con pérdida de integridad cutánea se encuadran en el Estadio II.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 937,
+    "numero_original": 7,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": true,
+    "pregunta": "Los desgarros cutáneos o laceraciones, ¿en qué estadío se sitúan?",
+    "opciones": [
+      "I y II",
+      "II y IV",
+      "II y III",
+      "Todas son falsas"
+    ],
+    "respuesta": "c",
+    "explicacion": "En la clasificación clínica de la dermatoporosis (Kaya y Saurat), las laceraciones o desgarros cutáneos aparecen en el Estadio II (leves/localizados) y el Estadio III (más extensos y múltiples con retraso en la cicatrización).",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas). Clasificación clínica de la dermatoporosis (Kaya y Saurat).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 938,
+    "numero_original": 79,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": true,
+    "pregunta": "¿Cuántos días se debe mantener la cura en las lesiones por dermatoporisis siempre y cuando el exudado sea escaso?",
+    "opciones": [
+      "1 día",
+      "2 días",
+      "3 – 4 días",
+      "5 – 7 días"
+    ],
+    "respuesta": "d",
+    "explicacion": "Ante la extrema fragilidad cutánea de la dermatoporosis y con exudado escaso, se recomienda espaciar el cambio de apósito atraumático entre 5 y 7 días para evitar desgarros por retirada.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 939,
+    "numero_original": 39,
+    "tema": "esp_45",
+    "subtema": "Otros tipos de lesiones cutáneas",
+    "corregida": false,
+    "pregunta": "Para valorar el cambio de apósito primario, se debe evaluar:",
+    "opciones": [
+      "Saturación del alginato",
+      "Estado de la piel perilesional",
+      "Evolución del dolor y del edema",
+      "Todas son verdaderas"
+    ],
+    "respuesta": "d",
+    "explicacion": "La decisión de recambio del apósito primario valora la saturación, el estado de la piel perilesional y la evolución del dolor y del edema.",
+    "fuente": "Otros tipos de lesiones cutáneas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1002,
+    "numero_original": 86,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "Los instrumentos se basan en recopilar información como:",
+    "opciones": [
+      "Etiología de la lesión.",
+      "Localización de la lesión.",
+      "Todas verdaderas.",
+      "Tiempo de evolución de la lesión."
+    ],
+    "respuesta": "c",
+    "explicacion": "Los instrumentos de valoración recopilan etiología, localización, tiempo de evolución y características clínicas de la lesión.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1005,
+    "numero_original": 37,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "En Escala PUSH (Pressure Ulcer Scale for Healing), la puntuación oscila de:",
+    "opciones": [
+      "22 a 37 puntos.",
+      "5 a 7 puntos.",
+      "0 a 17 puntos.",
+      "10 a 27 puntos."
+    ],
+    "respuesta": "c",
+    "explicacion": "La escala PUSH puntúa área, exudado y tipo de tejido con un rango total de 0 (cicatrizada) a 17 (mayor gravedad).",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1008,
+    "numero_original": 30,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "Entre las recomendaciones para hacer fotografías de las heridas no está:",
+    "opciones": [
+      "Iluminación neutra. Evitar sombras y exceso de brillo. Luz estándar.",
+      "Nitidez de la imagen.",
+      "Excluir piel perilesional y lecho.",
+      "Hacer fotografías desde dos distancias diferentes: 90cm y 45 cm."
+    ],
+    "respuesta": "c",
+    "explicacion": "Es incorrecto excluir la piel perilesional y el lecho; la fotografía clínica debe incluir ambos junto con los bordes para una valoración completa.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1009,
+    "numero_original": 76,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "Sobre registro y seguimiento en la realización de fotografías, es correcto:",
+    "opciones": [
+      "Identificación del paciente, fecha, características de la lesión, sin hora, obviando la distancia y ángulo de toma de la fotografía para seguimientos posteriores.",
+      "Identificación del paciente, fecha, características de la lesión, sin hora, distancia y ángulo de toma de la fotografía para seguimientos posteriores.",
+      "Identificación del paciente, sin fecha, características de la lesión, hora, distancia y ángulo de toma de la fotografía para seguimientos posteriores.",
+      "Identificación del paciente, fecha, características de la lesión, hora, distancia y ángulo de toma de la fotografía para seguimientos posteriores."
+    ],
+    "respuesta": "d",
+    "explicacion": "La trazabilidad fotográfica exige registrar identificación, fecha, hora, características de la lesión, distancia y ángulo de toma.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1012,
+    "numero_original": 20,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "La “T” del acrónimo TIME hace referencia a:",
+    "opciones": [
+      "Tejido viable.",
+      "Tejido no viable.",
+      "Tejido no variante.",
+      "Tejido no invariante."
+    ],
+    "respuesta": "b",
+    "explicacion": "En el acrónimo TIME, la T (Tissue) evalúa y gestiona la presencia de tejido no viable o desvitalizado en el lecho de la herida.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1013,
+    "numero_original": 50,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "La “Regeneration” incluida en el acrónimo TIMERS se refiere a:",
+    "opciones": [
+      "Uso de terapias avanzadas para la regeneración de los tejidos como plasma rico en plaquetas o injertos.",
+      "Uso de terapias no avanzadas para la regeneración de los tejidos como plasma sin plaquetas o injertos.",
+      "Uso de terapias avanzadas para la regeneración de los tejidos como plasma pobre en plaquetas o injertos.",
+      "Uso de terapias avanzadas para la involución de los tejidos como plasma rico en plaquetas pero nunca injertos."
+    ],
+    "respuesta": "a",
+    "explicacion": "En el marco TIMERS, la R (Regeneration) incorpora terapias avanzadas como plasma rico en plaquetas o injertos.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1015,
+    "numero_original": 12,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "TRIÁNGULO DE LA HERIDA/ TRIANGLE OF WOUND ASSESSMENT (TWA) integra la valoración de elementos como:",
+    "opciones": [
+      "Entorno social que rodea al paciente.",
+      "Piel perilesional.",
+      "Bordes.",
+      "Todas correctas."
+    ],
+    "respuesta": "d",
+    "explicacion": "El Triángulo de la Herida (TWA) integra la valoración de lecho, bordes y piel perilesional junto con la consideración del paciente y el entorno social que le rodea.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1016,
+    "numero_original": 36,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "PENTÁGONO se asocia al propósito de un manejo:",
+    "opciones": [
+      "No integral de los pacientes que padecen heridas crónicas.",
+      "No holístico de los pacientes que padecen heridas leves.",
+      "Holístico e integral de los pacientes que padecen quemaduras de primer grado sólo.",
+      "Holístico e integral de los pacientes que padecen heridas crónicas."
+    ],
+    "respuesta": "d",
+    "explicacion": "El enfoque del Pentágono persigue un manejo holístico e integral de los pacientes con heridas crónicas.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1019,
+    "numero_original": 11,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": true,
+    "pregunta": "Hipergranulación estaría incluida en el factor de la herida:",
+    "opciones": [
+      "Bordes.",
+      "Edema.",
+      "Lecho.",
+      "Apoyo y descarga."
+    ],
+    "respuesta": "a",
+    "explicacion": "En el instrumento de valoración evaluado en esta pregunta, la hipergranulación se vincula al factor «Bordes» porque el exceso de tejido de granulación que sobresale impide físicamente la migración epitelial y frena el cierre desde los bordes.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1020,
+    "numero_original": 93,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "DOMINATE determina:",
+    "opciones": [
+      "La valoración consecutiva de varios aspectos que influyen en la cicatrización de las heridas.",
+      "La valoración no consecutiva de varios aspectos que influyen en la cicatrización de las heridas.",
+      "La valoración consecutiva de un solo aspecto que influyen en la cicatrización de las heridas.",
+      "La valoración discontinua de varios aspectos que influyen en el lavado de las heridas."
+    ],
+    "respuesta": "a",
+    "explicacion": "DOMINATE estructura la valoración consecutiva y sistemática de los factores que influyen en la cicatrización.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1021,
+    "numero_original": 15,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "DOMINATE no incluye:",
+    "opciones": [
+      "Desbridamiento.",
+      "Arteriopatía.",
+      "Entorno social.",
+      "Infección/Inflamación."
+    ],
+    "respuesta": "c",
+    "explicacion": "El acrónimo DOMINATE se centra en el abordaje clínico-tisular y sistémico de la herida; el entorno social se integra en marcos como TIMERS o HEIDI.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1023,
+    "numero_original": 5,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "HEIDI define los pasos a seguir para la correcta valoración de las heridas con el fin de elegir el tratamiento pertinente como son: Señale la falsa:",
+    "opciones": [
+      "Consultar la historia del paciente y realizar una valoración biopsicosocial.",
+      "Examinar la lesión, realizar la exploración de todas las características tanto de la lesión como de la zona anatómica afectada.",
+      "Investigar y completar la exploración para determinar la etiología predominante de la lesión.",
+      "Evitar la educación terapéutica y preventiva necesaria según los factores presentes que alteran la cicatrización, así como con el tratamiento tópico de la herida."
+    ],
+    "respuesta": "d",
+    "explicacion": "Es la afirmación falsa. El abordaje integral de una herida mediante HEIDI exige precisamente proporcionar educación terapéutica y preventiva continuada tanto al paciente como a su entorno/cuidadores.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 3,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1024,
+    "numero_original": 57,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": true,
+    "pregunta": "Sobre el recurso digital HELCOS: Señale la incorrecta:",
+    "opciones": [
+      "Dirigido tanto a profesionales como a pacientes.",
+      "Dirigido a profesionales únicamente.",
+      "Valoración y seguimiento de los casos.",
+      "Gestión de casos por parte del profesional."
+    ],
+    "respuesta": "b",
+    "explicacion": "HELCOS es una plataforma integral dirigida tanto a profesionales sanitarios como a pacientes y cuidadores; por tanto, decir que está dirigida únicamente a profesionales es incorrecto.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas). Plataforma digital HELCOS (GNEAUPP).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1027,
+    "numero_original": 27,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "Captura de fotogramas, medición del área de la lesión y planimetría pertenecen al recurso:",
+    "opciones": [
+      "SkinVision.",
+      "Colección guías de heridas.",
+      "Healogics Photo.",
+      "Wound Care Buddy App."
+    ],
+    "respuesta": "c",
+    "explicacion": "Herramienta digital orientada a la fotografía clínica de heridas con captura guiada, medición del área y planimetría para seguimiento evolutivo.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 2,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1031,
+    "numero_original": 99,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "En Escala RESVECH 2.0., si los bordes están dañados se puntúa con:",
+    "opciones": [
+      "3 puntos.",
+      "1 puntos.",
+      "12 puntos.",
+      "11 puntos."
+    ],
+    "respuesta": "a",
+    "explicacion": "En RESVECH 2.0, el ítem bordes puntúa con 3 puntos cuando los bordes se encuentran dañados.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 0,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1032,
+    "numero_original": 52,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "En Escala RESVECH 2.0, 35 puntos, indicaría:",
+    "opciones": [
+      "La lesión está epitelizada.",
+      "El peor estado posible de la lesión.",
+      "El mejor estado posible de la lesión.",
+      "La lesión está para curar en dos días."
+    ],
+    "respuesta": "b",
+    "explicacion": "La escala RESVECH 2.0 va de 0 (lesión cicatrizada) a 35 puntos (peor estado posible de la lesión).",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
+  },
+  {
+    "id": 1034,
+    "numero_original": 81,
+    "tema": "esp_45",
+    "subtema": "Instrumentos para el abordaje de las heridas",
+    "corregida": false,
+    "pregunta": "El ángulo para realizar la fotografía de la herida ha de ser:",
+    "opciones": [
+      "190º.",
+      "90º.",
+      "50º.",
+      "60º."
+    ],
+    "respuesta": "b",
+    "explicacion": "La fotografía clínica debe tomarse perpendicular al plano de la herida (90°) para evitar distorsiones en la medición.",
+    "fuente": "Instrumentos para el abordaje de las heridas (Beatriz Sánchez Mangas).",
+    "correctaOriginal": 1,
+    "temaId": "esp_45"
   }
 ]
