@@ -52,6 +52,17 @@
       "esp_36"
     ]
   },
+{
+  "id": "cuestionario_temas_1_5",
+  "nombre": "Cuestionario Temas 1 a 5 (Corregido)",
+  "archivo": "cuestionario_temas_1_a_5_completo.json",
+  "tipo": "examen",
+  "temas": [
+    "esp_30",
+    "esp_35",
+    "esp_36"
+  ]
+},
   {
     "id": "esp_45_lrd_completo",
     "nombre": "Tema 45 - LRD y Heridas Crónicas (Caso clínico)",
