@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1101,
+    "numero": 101,
+    "numero_relativo": 1,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Las LRD, antiguamente denominadas úlceras por presión, se engloban en un tipo de lesiones que las define debido a que presentan un factor en común, que es:",
+    "opciones": [
+      "Dependencia de los pacientes que las presentan.",
+      "Alteración de la capacidad funcional.",
+      "Ambas son correctas."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Las Lesiones Relacionadas con la Dependencia (LRD) sustituyen al concepto clásico único de «úlceras por presión» para agrupar diferentes heridas causadas por mecanismos distintos (presión, fricción, cizalla, humedad y sus combinaciones) que comparten un denominador común: la situación de dependencia de la persona y la alteración de su capacidad funcional. Esta limitación impide al paciente reposicionarse, movilizarse o mantener el autocuidado cutáneo de forma autónoma, lo que condiciona directamente tanto la prevención como el plan terapéutico.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Marco conceptual GNEAUPP.",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1102,
+    "numero": 102,
+    "numero_relativo": 2,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Actualmente existen diferentes etiologías de las lesiones que padecen los pacientes dependientes, hasta el 2014 solamente se centraba en la:",
+    "opciones": [
+      "Fricción.",
+      "Presión.",
+      "Humedad."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "Hasta la publicación del documento técnico de categorización de lesiones relacionadas con la dependencia del GNEAUPP en 2014, la mayoría de las heridas cutáneas en pacientes encamados o dependientes se englobaban bajo la denominación única de «úlceras por presión», centrando la etiología exclusivamente en la presión. A partir de 2014 se diferencian formalmente otros agentes causales como la humedad (LESCAH), la fricción y las lesiones combinadas o multifactoriales.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). GNEAUPP (2014).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1103,
+    "numero": 103,
+    "numero_relativo": 3,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": true,
+    "enunciado": "La fuerza que actúa de forma paralela a la piel mediante el deslizamiento del objeto que la causa sobre la piel, se denomina:",
+    "opciones": [
+      "Cizalla.",
+      "Fricción.",
+      "Presión."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la revisión de este bloque del caso clínico, se corrige la respuesta hacia a. Cizalla. Aunque en la terminología general de enfermería la fricción suele describirse como el roce paralelo entre dos superficies, en el planteamiento de este test se asigna la opción Cizalla a la fuerza tangencial/paralela asociada al deslizamiento que provoca el desplazamiento de planos tisulares. Al importar la pregunta en Enfopo, conviene contrastar el enunciado literal con las definiciones de fricción y cizalla de la autora para evitar confusiones en el diagnóstico diferencial: la fricción actúa en sentido contrario/paralelo con daño epidérmico superficial (eritema lineal, flictenas), mientras que la cizalla compromete planos profundos.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1104,
+    "numero": 104,
+    "numero_relativo": 4,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": true,
+    "enunciado": "Indica cuál de las siguientes afirmaciones no es correcta:",
+    "opciones": [
+      "La combinación de presión y cizalla afecta desde las capas más internas de la piel a las más externas.",
+      "La fuerza de presión afecta desde capas más internas de la piel a más externas.",
+      "La fuerza de presión afecta desde las capas más externas de la piel a más internas."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "Tal como se recoge literalmente en Identificación y etiología de las lesiones de personas dependientes, la fuerza de presión afecta desde las capas más externas de la piel hacia las más internas, mientras que la combinación de presión y cizalla actúa en sentido inverso, desde las capas más internas hacia las más externas (lo que explica una mayor profundidad del daño tisular). Por tanto, la afirmación que NO es correcta en el texto de referencia es la b, ya que invierte el sentido de actuación de la fuerza de presión pura.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1105,
+    "numero": 105,
+    "numero_relativo": 5,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Indica cuál de las siguientes etiologías es la más probable de la lesión de la fig. 2:",
+    "opciones": [
+      "Presión.",
+      "Cizalla.",
+      "Fricción."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Fig. 2 (lesión en miembro inferior izquierdo, MII) se observa una alteración cutánea superficial de trayecto lineal y alargado, acompañada de eritema y erosiones discontinuas a lo largo del eje del miembro. Esta morfología es característica del mecanismo de fricción o arrastre contra la ropa de cama u otra superficie, a diferencia de las lesiones por presión que suelen localizarse de forma redondeada y delimitada sobre una prominencia ósea.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 2 (MII).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1106,
+    "numero": 106,
+    "numero_relativo": 6,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": true,
+    "enunciado": "Continuando con la fig 2, según la etiología elegida en qué categoría clasificaría dicha lesión:",
+    "opciones": [
+      "Categoría I.",
+      "Categoría II.",
+      "Categoría III."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la categorización de las lesiones por fricción del documento de referencia (Tabla 7), la Categoría I afecta a la epidermis sin pérdida de integridad cutánea (eritema rosáceo o rojizo); la Categoría II afecta a epidermis y dermis superficial (y en ocasiones dermis profunda) con presencia de flictena sin pérdida de integridad cutánea; y la Categoría III corresponde a la lesión con pérdida de integridad cutánea (erosión/lesión superficial). Observando la Fig. 2 (lesión en MII), existe pérdida de continuidad cutánea en el trayecto lineal, por lo que en este sistema de categorización de fricción se clasifica en Categoría III.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Tabla 7 (Categorización lesiones por fricción).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1107,
+    "numero": 107,
+    "numero_relativo": 7,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Las lesiones que combinan las tres etiologías posibles se determinan como:",
+    "opciones": [
+      "Lesiones multicausales.",
+      "Lesiones combinadas.",
+      "Lesiones mixtas."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Dentro de la taxonomía de LRD del GNEAUPP se distinguen las lesiones monocausales (un único agente causal), las lesiones combinadas o mixtas (cuando confluyen dos etiologías, como presión-humedad o presión-fricción) y las lesiones multicausales, que son aquellas en las que intervienen simultáneamente las tres etiologías principales (presión/cizalla, fricción y humedad).",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Marco conceptual GNEAUPP.",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1108,
+    "numero": 108,
+    "numero_relativo": 8,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Indica cuál de las siguientes lesiones tiene un pronóstico desfavorable:",
+    "opciones": [
+      "Lesiones por presión.",
+      "Lesiones asociadas a la humedad.",
+      "Lesiones de tejidos profundos."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Las lesiones de tejidos profundos presentan un pronóstico desfavorable porque el daño isquémico se origina en las capas profundas bajo una piel inicialmente intacta (con coloración púrpura, violácea o marrón oscura). Esta apariencia oculta la extensión real de la necrosis interna y, con frecuencia, evoluciona rápidamente hacia una pérdida total de espesor de categoría III o IV pese a instaurar medidas de descarga.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1109,
+    "numero": 109,
+    "numero_relativo": 9,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "La presencia de coloración en la piel con eritema rosáceo/rojizo, brillante y zonas blanquecinas, es típico de las lesiones:",
+    "opciones": [
+      "Por fricción.",
+      "Asociadas a la humedad.",
+      "Por presión."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "Las Lesiones Cutáneas Asociadas a la Humedad (LESCAH) se producen por exposición prolongada a fluidos corporales irritantes como orina, heces o sudor. Clínicamente se reconocen por un eritema rosáceo o rojizo de aspecto brillante y bordes difusos, acompañado con frecuencia de áreas blanquecinas debidas a la maceración cutánea y síntomas como prurito o quemazón.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1110,
+    "numero": 110,
+    "numero_relativo": 10,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Cuando los bordes de la lesión presentan restos de piel levantada, sospecharemos de lesiones producidas por:",
+    "opciones": [
+      "Presión.",
+      "De tejidos profundos.",
+      "Por fricción."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El mecanismo tangencial de arrastre o roce de la fricción tiende a despegar la epidermis superficial respecto a la dermis, formando flictenas que al romperse dejan colgajos epidérmicos o restos de piel levantada en los bordes de la erosión. Este hallazgo morfológico permite diferenciarlas de las úlceras por presión puras y de las lesiones de tejidos profundos.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1111,
+    "numero": 111,
+    "numero_relativo": 11,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Las lesiones con forma de eritema lineal, flictena redondeada, ovalada o alargada es típica de las lesiones producida por:",
+    "opciones": [
+      "Asociadas a la humedad.",
+      "Por presión.",
+      "Por fricción."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "La presentación clínica típica de las lesiones por fricción incluye el eritema lineal (siguiendo la dirección del deslizamiento) y la aparición de flictenas redondeadas, ovaladas o alargadas con o sin erosión superficial asociada. En cambio, las LESCAH muestran eritema difuso y brillante, y las lesiones por presión suelen presentar contornos redondeados o irregulares sobre prominencias óseas.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1112,
+    "numero": 112,
+    "numero_relativo": 12,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Indica en qué categoría clasificaría la lesión de la fig. 3:",
+    "opciones": [
+      "Categoría II.",
+      "Categoría III.",
+      "Categoría IV."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Fig. 3 (lesión en trocánter derecho) se aprecia una úlcera muy extensa y profunda con pérdida total del espesor de los tejidos, exposición clara de planos profundos (fascia/músculo) y presencia de tejido esfacelado/desvitalizado en la zona central. Según el sistema de categorización del GNEAUPP/EPUAP, la pérdida total de espesor con afectación o exposición de músculo, tendón o hueso corresponde a la Categoría IV.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 3 (Trocánter derecho).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1113,
+    "numero": 113,
+    "numero_relativo": 13,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "La lesión de la fig. 3, es una lesión típica en las lesiones producidas por:",
+    "opciones": [
+      "Fricción.",
+      "Cizalla.",
+      "Presión."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Tanto la localización anatómica clásica sobre una prominencia ósea (el trocánter mayor derecho, sometido a carga en decúbito lateral) como su morfología cavitada, profunda y de bordes bien delimitados identifican a la lesión de la Fig. 3 como una úlcera causada principalmente por presión.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 3 (Trocánter derecho).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1114,
+    "numero": 114,
+    "numero_relativo": 14,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Indica cuál de las cuatro lesiones del caso que nos ocupa puede estar producida por lesiones asociadas a la humedad en combinación con lesiones producidas por presión:",
+    "opciones": [
+      "Fig. 1.",
+      "Fig. 3.",
+      "Fig. 4."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Fig. 4 (lesión en región sacra) convergen dos factores claros del caso clínico: la presión continua sobre la prominencia del sacro y la exposición a humedad constante por la incontinencia urinaria y fecal (con sonda vesical visible en la imagen). Visualmente se observa eritema difuso, aspecto húmedo/macerado y proximidad al pliegue interglúteo, patrón característico de una lesión combinada por humedad y presión.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 4 (Sacro).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1115,
+    "numero": 115,
+    "numero_relativo": 15,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": true,
+    "enunciado": "La lesión que se observa en la fig. 1 es una lesión de etiología por presión, en qué categoría se clasificaría:",
+    "opciones": [
+      "Categoría II.",
+      "Categoría III.",
+      "Categoría IV."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Fig. 1 (lesión en espalda), aunque presenta un lecho rojizo/granulante, la profundidad y el aspecto de la lesión se ajustan en la plantilla del caso clínico a una Categoría III (pérdida de espesor con mayor compromiso tisular que una erosión superficial de Categoría II, sin llegar a la exposición de planos musculares/óseos profundos ni a la extensión cavitada de la Categoría IV observada en el trocánter derecho de la Fig. 3). Al cargarla en Enfopo, conviene revisar el criterio de graduación local de la lesión en espalda para fijar el matiz diferencial.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas). Caso clínico Fig. 1 (Espalda).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1116,
+    "numero": 116,
+    "numero_relativo": 16,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "La localización común de las lesiones por presión son:",
+    "opciones": [
+      "Sobre una prominencia ósea.",
+      "Sobre tejidos blandos que reciben una presión continua como la originada por dispositivos clínicos.",
+      "Ambas son correctas."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Las lesiones por presión se desarrollan clásicamente sobre prominencias óseas (sacro, talones, trocánteres, maléolos, occipucio), pero también pueden aparecer en tejidos blandos sometidos a compresión sostenida por dispositivos médicos o clínicos (sondas vesicales o nasogástricas, mascarillas de oxígeno, férulas, catéteres). Por ello, ambas afirmaciones son correctas.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1117,
+    "numero": 117,
+    "numero_relativo": 17,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Entre los signos y síntomas de las lesiones asociadas con la humedad, podemos encontrar los siguientes, excepto:",
+    "opciones": [
+      "Tunelizaciones.",
+      "Maceración de bordes.",
+      "Prurito y/o quemazón."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Las lesiones asociadas a la humedad (LESCAH) son lesiones superficiales que cursan con eritema difuso y brillante, maceración de bordes, sensación de prurito, escozor o quemazón. En cambio, las tunelizaciones y cavitaciones profundas son propias de las úlceras por presión o cizalla de espesor total (Categorías III y IV), nunca de una LESCAH pura.",
+    "fuente": "Identificación y etiología de las lesiones de personas dependientes (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1118,
+    "numero": 118,
+    "numero_relativo": 18,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Según el estado del paciente, cuál sería la puntuación obtenida en la Escala Emina:",
+    "opciones": [
+      "9.",
+      "12.",
+      "10."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "La Escala EMINA valora 5 dimensiones de 0 a 3 puntos (rango total 0–15; 8–15 = riesgo alto). Aplicando los datos del paciente: Estado mental (consciente y desorientado, Alzheimer moderado / deterioro agudo): 2 puntos (según criterio de letargia/deterioro; 1 si se valora solo como desorientado); Movilidad (muy limitada, requiere ayuda para cambiar de posición y transferencias): 2 puntos; Humedad R/C incontinencia (incontinencia urinaria y fecal): 3 puntos; Nutrición (pérdida de apetito en las últimas 48 h, deshidratación y albúmina de 2,5 g/dl): 2 puntos; Actividad (dependiente total para las ABVD): 3 puntos. La suma total alcanza 12 puntos (riesgo alto de desarrollar LRD).",
+    "fuente": "Detección del riesgo de lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). Escala EMINA (ICCS / Cataluña).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1119,
+    "numero": 119,
+    "numero_relativo": 19,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Se recomienda realizar cambios posturales a pacientes que no tienen capacidad de realizarlos por sí mismos cada:",
+    "opciones": [
+      "2 horas.",
+      "4 horas en caso de disponer de SEMP.",
+      "Ambas son correctas."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En los pacientes con incapacidad para movilizarse por sí mismos, la recomendación clásica estándar establece los cambios posturales cada 2 horas en colchón convencional. Sin embargo, cuando se dispone de Superficies Especiales para el Manejo de la Presión (SEMP) adecuadas al nivel de riesgo del paciente, el intervalo puede espaciarse hasta cada 4 horas, siempre individualizando según la tolerancia cutánea y el estado clínico general.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas). Guías GNEAUPP.",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  },
+  {
+    "id": 1120,
+    "numero": 120,
+    "numero_relativo": 20,
+    "temaId": "esp_45",
+    "tema": "esp_45",
+    "subtema": "Caso clínico LRD (ulc2)",
+    "corregida": false,
+    "enunciado": "Indica la respuesta incorrecta sobre la aplicación de AGHO:",
+    "opciones": [
+      "Promueven la hidratación y reparación tisular.",
+      "Se deben aplicar suavemente y masajear enérgicamente.",
+      "La pauta de aplicación es de 1 a 3 veces al día en función del riesgo."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "Los ácidos grasos hiperoxigenados (AGHO) ayudan a mantener la hidratación, mejorar la microcirculación y favorecer la renovación epidérmica, aplicándose habitualmente de 1 a 3 veces al día según el riesgo. La afirmación incorrecta es que deban masajearse enérgicamente: siempre deben extenderse suavemente con las yemas de los dedos sin fricción ni masaje vigoroso sobre prominencias óseas o zonas eritematosas, ya que esto podría agravar el daño tisular capilar.",
+    "fuente": "Prevención de las lesiones relacionadas con la dependencia (Beatriz Sánchez Mangas).",
+    "imagen": "assets/img/caso_clinico_lrd.png",
+    "pieImagen": "Figura del caso clínico (ulc2): Fig. 1 (espalda), Fig. 2 (MII), Fig. 3 (trocánter derecho) y Fig. 4 (sacro)."
+  }
+]
