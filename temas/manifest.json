@@ -63,6 +63,21 @@
     "esp_36"
   ]
 },
+{
+  "id": "caso_clinico_101_120",
+  "nombre": "Caso Clínico — Preguntas 101 a 120 (v2)",
+  "archivo": "caso_clinico_101_120_v2_explicaciones_argumentadas.json",
+  "tipo": "caso_clinico",
+  "totalPreguntas": 20,
+  "conteoPorTema": {
+    "esp_30": 11,
+    "esp_36": 9
+  },
+  "temas": [
+    "esp_30",
+    "esp_36"
+  ]
+},  
   {
     "id": "esp_45_lrd_completo",
     "nombre": "Tema 45 - LRD y Heridas Crónicas (Caso clínico)",
