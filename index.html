@@ -639,6 +639,27 @@ let modalidadActual = 'libre';
             return ex ? `${ex}::${base}` : base;
         }
 
+
+        function deduplicarPreguntas(lista) {
+            if (!Array.isArray(lista)) return [];
+            const vistas = new Set();
+            const out = [];
+            for (const q of lista) {
+                if (!q) continue;
+                const claveTexto = normalizarTextoClave(q.enunciado || q.pregunta || '');
+                const claveId = q.id !== undefined && q.id !== null ? `id:${String(q.id).trim()}` : '';
+                const key = claveTexto || claveId;
+                if (!key) {
+                    out.push(q);
+                    continue;
+                }
+                if (vistas.has(key)) continue;
+                vistas.add(key);
+                out.push(q);
+            }
+            return out;
+        }
+
         function esPreguntaValidaParaAleatoriaOImpresion(q) {
             return Boolean(q && !q.anulada && String(q.enunciado || '').trim().length > 0 && Array.isArray(q.opciones) && q.opciones.length > 0);
         }
@@ -1374,7 +1395,7 @@ let modalidadActual = 'libre';
             }
         }
 
-        function actualizarBannerExamenGuardado() {
+function actualizarBannerExamenGuardado() {
             const banner = document.getElementById('banner-examen-guardado');
             const detalle = document.getElementById('detalle-examen-guardado');
             if (!banner || !detalle) return;
@@ -1449,7 +1470,7 @@ let modalidadActual = 'libre';
         function detenerCronometrosQuiz() { if (cronometrosQuizInterval) clearInterval(cronometrosQuizInterval); }
 
         function construirExamenPracticaInteligente(tamanoDeseado = 90) {
-            const fuente = barajarArray([...bancoPreguntasGlobal].filter(esPreguntaValidaParaAleatoriaOImpresion));
+            const fuente = barajarArray(deduplicarPreguntas([...bancoPreguntasGlobal].filter(esPreguntaValidaParaAleatoriaOImpresion)));
             const elegidas = [];
             const usadas = new Set();
 
@@ -1853,7 +1874,7 @@ let modalidadActual = 'libre';
                         seleccion.push(item);
                     }
                 }
-                pool = barajarArray(seleccion).slice(0, limitePreguntas);
+                pool = deduplicarPreguntas(barajarArray(seleccion)).slice(0, limitePreguntas);
                 tituloDocumento = `Examen de Todos los Temas (${pool.length} preguntas)`;
             } else if (tipoPrint === 'tema') {
                 const candidatosTema = temaSeleccionado !== 'todos'
@@ -1874,7 +1895,7 @@ let modalidadActual = 'libre';
                     ? `Examen por Temas (${pool.length} preguntas)`
                     : `Examen — ${CATALOGO_TEMAS[temaSeleccionado]?.label || temaSeleccionado}`;
             } else if (tipoPrint === 'falladas') {
-                pool = [...preguntasFalladasHistorial].filter(esPreguntaValidaParaAleatoriaOImpresion).map((q, idx) => normalizarPregunta({ numero: q?.numero ?? (idx + 1), ...q }));
+                pool = deduplicarPreguntas([...preguntasFalladasHistorial].filter(esPreguntaValidaParaAleatoriaOImpresion).map((q, idx) => normalizarPregunta({ numero: q?.numero ?? (idx + 1), ...q })));
                 if (temaSeleccionado !== 'todos') pool = pool.filter(q => q.temaId === temaSeleccionado);
                 pool = barajarArray(pool).slice(0, limitePreguntas);
                 tituloDocumento = `Examen de Preguntas Falladas (${pool.length})`;
@@ -1972,4 +1993,3 @@ let modalidadActual = 'libre';
     </script>
 </body>
 </html>
-
