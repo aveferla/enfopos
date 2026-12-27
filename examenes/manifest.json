@@ -60,6 +60,12 @@
     "tipo": "real"
   },
   {
+    "id": "sacyl_aplazado_2026_12_19",
+    "nombre": "SACYL Aplazado (19-dic-2026)",
+    "archivo": "examen_sacyl_aplazado_2026_12_19.json",
+    "tipo": "real"
+  },    
+  {
     "id": "sacyl_enfermeria_2019",
     "nombre": "SACYL Enfermería (2019)",
     "archivo": "examen_sacyl_enfermeria_2019.json",
