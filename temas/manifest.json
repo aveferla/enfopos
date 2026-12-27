@@ -25,21 +25,11 @@
     "temas": [
       "esp_3"
     ]
-  },
-{
-  "id": "esp_45_caso_clinico_lrd",
-  "nombre": "Caso Clínico LRD (20 preguntas corregidas)",
-  "archivo": "esp_45_caso_clinico_lrd.json"
 }, 
   {
   "id": "enf_familiar_comunitaria_100",
   "nombre": "enf_familiar_comunitaria_100",
   "archivo": "enf_familiar_comunitaria_100.json"
-}, 
-  {
-  "id": "caso_clinico_mujer_lactancia_vacunacion",
-  "nombre": "caso_clinico_mujer_lactancia_vacunacion",
-  "archivo": "caso_clinico_mujer_lactancia_vacunacion.json"
 }, 
     {
     "id": "ucav_2_5",
@@ -63,16 +53,6 @@
     "esp_36"
   ]
 },
-{
-  "id": "caso_clinico_101_120",
-  "nombre": "Caso Clínico — Preguntas 101 a 120 (v2)",
-  "archivo": "caso_clinico_101_120_v2_explicaciones_argumentadas.json",
-  "tipo": "caso_clinico",
-  "totalPreguntas": 20,
-  "conteoPorTema": {
-    "esp_30": 11,
-    "esp_36": 9
-  },
   "temas": [
     "esp_30",
     "esp_36"
