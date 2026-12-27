@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 2001,
+    "numero": 204,
+    "numero_original": 204,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": true,
+    "pregunta": "La variable que controla la FiO2 es:",
+    "opciones": [
+      "El flujo de O2 (L/min).",
+      "El patrón ventilatorio del paciente.",
+      "El tamaño del reservorio de O2.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). En los sistemas de bajo flujo de oxígeno, dado que no proporcionan suficiente gas para cubrir las demandas inspiratorias totales del paciente y parte del volumen tidal (Vt) se complementa con aire ambiente, la fracción inspirada de oxígeno (FiO2) depende directamente de tres variables fundamentales: 1) el tamaño del reservorio de O2 (como la nasofaringe en cánulas nasales o la propia mascarilla de 100-200 ml), 2) el flujo de O2 administrado en L/min, y 3) el patrón ventilatorio del paciente (frecuencia respiratoria, volumen tidal, flujo inspiratorio, respiración bucal o nasal y volumen minuto). Por ello, es un error asumir que un sistema de bajo flujo garantiza siempre una FiO2 fija y predecible.\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 2.2.2 'Sistemas de bajo flujo de oxígeno', página 34."
+  },
+  {
+    "id": 2002,
+    "numero": 206,
+    "numero_original": 206,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "En cuanto a los efectos indeseables de la oxigenoterapia en humanos, nos encontramos todas las siguientes excepto:",
+    "opciones": [
+      "Hiperventilación.",
+      "Atelectasias por reabsorción.",
+      "Retinopatía en prematuros.",
+      "Toxicidad por oxígeno."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (Hiperventilación). La oxigenoterapia no provoca hiperventilación como complicación potencial, sino todo lo contrario: uno de sus efectos indeseables característicos es la hipoventilación (por efecto sobre el centro respiratorio y alteraciones regionales de la ventilación/perfusión en pacientes con obstrucción crónica al flujo aéreo). El resto de opciones sí figuran expresamente como complicaciones potenciales de la oxigenoterapia: toxicidad por oxígeno, retinopatía en prematuros (fibrodisplasia retrolental), atelectasias por reabsorción, depresión de la función ciliar y/o leucocitaria y alteración en la actividad/producción de surfactante.\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 'Complicaciones potenciales' (sección 2.2.2), página 37."
+  },
+  {
+    "id": 2003,
+    "numero": 209,
+    "numero_original": 209,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "La definición «ventilación con presión continua positiva en vía aérea» corresponde a las siglas:",
+    "opciones": [
+      "BIPAP.",
+      "VCRP.",
+      "CPAP.",
+      "VAPS."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (CPAP). CPAP corresponde a las siglas en inglés de Continuous Positive Airway Pressure (ventilación con presión continua positiva en vía aérea), un modo ventilatorio espontáneo en el que no se ofrecen respiraciones mandatorias y el paciente respira por encima de un nivel de presión positiva establecido (ajustado mediante PEEP). Respecto al resto de siglas: BIPAP es ventilación bilevel (dos niveles de presión: IPAP y EPAP), VCRP es ventilación con volumen controlado regulado por presión, y VAPS es ventilación con volumen de soporte asegurado.\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 3.6 'Modos ventilatorios', páginas 40 y 45."
+  },
+  {
+    "id": 2004,
+    "numero": 207,
+    "numero_original": 207,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "Como indicaciones generales de la intubación de vía aérea e inicio de la ventilación mecánica, nos podemos encontrar:",
+    "opciones": [
+      "Hipoxemia severa.",
+      "Apnea.",
+      "Protección de la vía aérea.",
+      "Todas las anteriores."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas las anteriores). Las indicaciones generales para la intubación de la vía aérea y el inicio de la ventilación mecánica comprenden cinco situaciones principales: 1) Apnea; 2) Fallo ventilatorio agudo (cuando la PCO2 es tan elevada que provoca acidosis con pH < 7,30, o trabajo respiratorio progresivo pese a máximo tratamiento); 3) Hipoxemia severa (cuando se requieren altas concentraciones de O2 > 0,8 o CPAP >= 10); 4) Reducción del trabajo respiratorio; y 5) Protección de la vía aérea.\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 3.2 'Indicaciones generales de la intubación de vía aérea e inicio de la ventilación mecánica', página 38."
+  },
+  {
+    "id": 2005,
+    "numero": 208,
+    "numero_original": 208,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "¿Cuál de los siguientes elementos no forma parte del circuito neumático de un respirador?",
+    "opciones": [
+      "Manómetro para medir presión en el circuito.",
+      "Regulador de flujo inspiratorio.",
+      "Generador de baja presión.",
+      "Humidificador."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Generador de baja presión). Un respirador se compone de un circuito neumático gobernado por un circuito electrónico. El circuito neumático incluye básicamente: un mezclador de gas aire y oxígeno, un generador de ALTA presión (compresor de pistón o fuelle), un circuito con rama inspiratoria y rama espiratoria, válvulas inspiratoria y espiratoria, regulador del flujo inspiratorio, manómetro para medir la presión en el circuito, neumotacógrafo para medir el flujo y un humidificador (normalmente la nariz artificial). Por tanto, lleva un generador de alta presión, no de baja presión.\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 3.5.1 'El circuito neumático', página 39."
+  },
+  {
+    "id": 2006,
+    "numero": 205,
+    "numero_original": 205,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": true,
+    "pregunta": "Indique cuál de los siguientes criterios ventilatorios se debe tener en cuenta para el uso de sistemas de bajo flujo:",
+    "opciones": [
+      "Patrón ventilatorio irregular.",
+      "Frecuencia respiratoria > 25/min.",
+      "Volumen tidal 300-700 ml.",
+      "Todas son correctas."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Volumen tidal 300-700 ml). Para poder emplear un sistema de bajo flujo de manera adecuada (es decir, ofreciendo una FiO2 fiable y predecible), el paciente debe cumplir tres criterios ventilatorios básicos: 1) Volumen tidal (Vt) entre 300 y 700 ml; 2) Frecuencia respiratoria menor de 25 respiraciones por minuto (< 25/min); y 3) Patrón ventilatorio regular. Si el patrón es irregular o la frecuencia respiratoria supera las 25 rpm, está indicado un sistema de alto flujo.\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 'Criterios ventilatorios para el uso de sistemas de bajo flujo' (sección 2.2.2), página 37."
+  },
+  {
+    "id": 2007,
+    "numero": 210,
+    "numero_original": 210,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "Como complicaciones de la ventilación mecánica, podemos encontrar:",
+    "opciones": [
+      "Neumonía.",
+      "Barotrauma.",
+      "Lesiones de vía aérea.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). La ventilación mecánica se asocia a múltiples complicaciones potenciales que enfermería debe vigilar estrechamente: lesiones de la vía aérea (lesión laríngea, estenosis traqueal, traqueomalacia, intubación endobronquial, sinusitis), alteraciones hemodinámicas (compromiso del gasto cardíaco por reducción del retorno venoso), barotrauma/volutrauma/atelectrauma, neumonía asociada a ventilación mecánica (riesgo en torno al 30%, 1%/día) y biotrauma (estrés capilar y respuesta inflamatoria sistémica).\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 'Complicaciones de la ventilación mecánica' (sección 3.6), páginas 47 y 48."
+  },
+  {
+    "id": 2008,
+    "numero": 2008,
+    "numero_original": "S/N",
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "¿Qué cuidado de enfermería no está indicado en un paciente sometido a ventilación mecánica?",
+    "opciones": [
+      "No comprobar ni ajustar las alarmas de los monitores.",
+      "Monitorización cardiaca y pulsioximetría.",
+      "Registrar en su gráfica los valores monitorizados del paciente.",
+      "Reflejar en la gráfica las técnicas realizadas."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (No comprobar ni ajustar las alarmas de los monitores). Dentro de los cuidados generales de enfermería a cualquier paciente crítico sometido a ventilación mecánica, la primera actuación es precisamente comprobar y ajustar las alarmas de los monitores para garantizar la seguridad del paciente. Además, se incluye la monitorización cardíaca y pulsioximetría, registrar en la gráfica los valores monitorizados, reflejar las técnicas realizadas (analíticas extraídas, exploraciones) y realizar el registro gráfico de las alteraciones detectadas.\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 'Cuidados generales' (sección 'Cuidados de enfermería al paciente sometido a ventilación mecánica'), página 50."
+  },
+  {
+    "id": 2009,
+    "numero": 201,
+    "numero_original": 201,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "La hipoxemia puede ser corregida cuando es resultado de:",
+    "opciones": [
+      "Hiperventilación.",
+      "Alteraciones de V/Q.",
+      "Aumento de la tensión alveolar de oxígeno.",
+      "Todas son correctas."
+    ],
+    "correcta": 1,
+    "letraCorrecta": "B",
+    "respuesta_correcta_letra": "B",
+    "explicacion": "La respuesta correcta es la B (Alteraciones de V/Q). La indicación fundamental de la oxigenoterapia es evitar la hipoxia tisular y tratar la hipoxemia. Según el temario, la hipoxemia puede ser corregida mediante oxigenoterapia cuando es resultado de: 1) disminución de la tensión alveolar de oxígeno (no aumento), 2) defectos de difusión, 3) hipoventilación (no hiperventilación), y 4) alteraciones de la relación ventilación/perfusión (V/Q).\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 1 'Cuidados de enfermería y objetivos de la oxigenoterapia', página 31."
+  },
+  {
+    "id": 2010,
+    "numero": 203,
+    "numero_original": 203,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Actuación de enfermería. Oxigenoterapia y ventilación mecánica",
+    "corregida": false,
+    "pregunta": "¿Qué indicación es fundamental para el uso de sistemas de alto flujo?",
+    "opciones": [
+      "Patrón respiratorio regular.",
+      "La necesidad de una FiO2 fiable y predecible.",
+      "La no necesidad de una FiO2 fiable.",
+      "Ninguna es correcta."
+    ],
+    "correcta": 1,
+    "letraCorrecta": "B",
+    "respuesta_correcta_letra": "B",
+    "explicacion": "La respuesta correcta es la B (La necesidad de una FiO2 fiable y predecible). Los sistemas de alto flujo suministran una concentración de oxígeno dada a una tasa de flujo inspiratorio al menos igual al flujo inspiratorio del paciente (mínimo 60 l/min). Sus dos indicaciones fundamentales son: 1) la necesidad de una FiO2 fiable y predecible (que no se vea modificada por el patrón ventilatorio), y 2) pacientes con patrón respiratorio irregular (no regular).\n\nOrigen: Tema 2 (Actuación de enfermería. Oxigenoterapia y ventilación mecánica), apartado 2.1.1 'Sistemas de alto flujo de oxígeno', página 33."
+  },
+  {
+    "id": 2011,
+    "numero": 315,
+    "numero_original": 315,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "El personal de enfermería juega un papel vital, por su directa implicación en el cuidado de las vías tanto de acceso central como periférico. Algunos de estos cuidados son:",
+    "opciones": [
+      "Preparar el material necesario para la colocación del catéter.",
+      "Fijar el catéter a la piel.",
+      "A y b son correctas.",
+      "Colocación del catéter."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (A y b son correctas). En el acceso venoso central, el personal de enfermería es responsable de preparar el material necesario para la colocación, informar al paciente, tomar y registrar constantes, colocar al paciente, colaborar con el facultativo en la preparación del campo estéril y la colocación del catéter, fijar el catéter a la piel, limpiar y cubrir con apósito estéril transparente, comprobar permeabilidad, conectar sueroterapia, desechar material punzante/fungible, retirar el campo estéril y registrar el procedimiento. La inserción o colocación del catéter central la realiza el facultativo con la colaboración de enfermería.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 4 'Vías de acceso vascular', página 65."
+  },
+  {
+    "id": 2012,
+    "numero": 306,
+    "numero_original": 306,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "¿Qué debemos hacer tras dos intentos fracasados en la canalización de una arteria radial?",
+    "opciones": [
+      "Dada la importancia de su canalización, se debe seguir insistiendo hasta conseguirlo.",
+      "Resignarnos ante la imposibilidad y desistir de canalizar una vía arterial.",
+      "Se debe cambiar a otro sitio (cambiar de mano o dirigirnos a la arteria femoral), para disminuir el traumatismo del vaso.",
+      "Ninguna es correcta."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Se debe cambiar a otro sitio para disminuir el traumatismo del vaso). La arteria radial es el sitio preferido para el acceso vascular arterial por ser superficial, fácil de localizar y de mantener limpio, aunque su pequeño calibre favorece la trombosis. Por ello, tras dos intentos fracasados se debe cambiar a otro sitio anatómico con el objetivo de minimizar el traumatismo sobre el vaso y evitar complicaciones isquémicas o trombóticas.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 4.2.1 'Arteria radial', página 67."
+  },
+  {
+    "id": 2013,
+    "numero": 305,
+    "numero_original": 305,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "Indique la respuesta incorrecta con respecto al acceso de vías centrales venosas:",
+    "opciones": [
+      "En la vena subclavia, la vía infraclavicular da mejores resultados y menos complicaciones que la supraclavicular.",
+      "La vena femoral se encuentra a 1-2 cm por dentro de la arteria femoral.",
+      "Para la canalización de la subclavia se coloca al paciente en decúbito lateral.",
+      "El acceso anterior de la vena yugular interna es el más usado por su facilidad y resultados."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta (la afirmación incorrecta) es la C: para la canalización de la vena subclavia NO se coloca al paciente en decúbito lateral, sino en decúbito supino mirando hacia el lado contralateral. El resto de afirmaciones son ciertas: en la vena subclavia la vía infraclavicular obtiene mejores resultados y menor porcentaje de complicaciones; la vena femoral se localiza a 1-2 cm medialmente (por dentro) de la arteria femoral; y en la vena yugular interna el acceso anterior es el más usado por su facilidad para localizar los referentes anatómicos y sus buenos resultados.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartados 4.1.1 'Vena femoral', 4.1.2 'Vena subclavia' y 4.1.3 'Vena yugular interna', páginas 65-67."
+  },
+  {
+    "id": 2014,
+    "numero": 301,
+    "numero_original": 301,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "Según los Centers for Disease Control, ¿qué se debe hacer en caso de pinchazo accidental?",
+    "opciones": [
+      "Comunicarlo al médico de cabecera para que realice la baja laboral si es necesario.",
+      "Comunicarlo al servicio de Medicina Preventiva.",
+      "Comunicarlo al supervisor de la unidad.",
+      "Si el pinchazo es leve no es necesario hacer nada."
+    ],
+    "correcta": 1,
+    "letraCorrecta": "B",
+    "respuesta_correcta_letra": "B",
+    "explicacion": "La respuesta correcta es la B (Comunicarlo al servicio de Medicina Preventiva). Dentro de las precauciones universales para el manejo de sangre y fluidos orgánicos, se debe evitar el reencapuchado de agujas y depositarlas en contenedores específicos. En caso de pinchazo accidental, hay que ponerse en contacto de inmediato con el servicio de Medicina Preventiva para que se valoren y adopten las medidas profilácticas y de seguimiento oportunas.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 2 'Preparación para el acceso vascular', página 60."
+  },
+  {
+    "id": 2015,
+    "numero": 317,
+    "numero_original": 317,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "Para prevenir las complicaciones del acceso vascular, algunos de los cuidados de enfermería son, señale la opción correcta:",
+    "opciones": [
+      "Realizar lavado de manos correcto y minucioso.",
+      "Poner guantes estériles.",
+      "Cambiar los apósitos siempre que estén mojados, sucios o despegados.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). Entre los cuidados del punto de inserción y cambio de apósito para prevenir infecciones y complicaciones vasculares figuran: preparar el material, realizar un lavado de manos correcto y minucioso, colocarse guantes estériles (y cambiarlos tras retirar el apósito oclusivo), inspeccionar el punto de punción, limpiar de forma circular con suero salino y antiséptico, cubrir con apósito estéril de gasa o transparente semipermeable y cambiar siempre los apósitos cuando estén mojados, sucios o despegados.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 'Cuidados del punto de inserción y cambio de apósito' (sección 4.3.3), página 74."
+  },
+  {
+    "id": 2016,
+    "numero": 302,
+    "numero_original": 302,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "Con respecto al alcohol, ¿cuál es la solución de elección?",
+    "opciones": [
+      "Solución al 70%.",
+      "Solución al 96%.",
+      "Solución al 80%.",
+      "Solución al 90%."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (Solución al 70%). El alcohol actúa por desnaturalización proteica y es el antiséptico que proporciona la eliminación más rápida de gérmenes (Gram +, Gram -, Mycobacterium tuberculosis, hongos y virus, aunque no esporas). Para alcanzar sus propiedades antisépticas óptimas debe estar disuelto en agua, siendo la solución de elección al 70%, ya que otras concentraciones (como el 96%) no resultan tan eficaces. Debe aplicarse vigorosamente y dejarse actuar durante un minuto.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 2 'Preparación para el acceso vascular (Alcohol)', página 61."
+  },
+  {
+    "id": 2017,
+    "numero": 307,
+    "numero_original": 307,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "Como consecuencia de una mala colocación del dispositivo intravascular o mala fijación del mismo, ¿qué complicación puede ocurrir?",
+    "opciones": [
+      "Extravasación.",
+      "Oclusión del catéter.",
+      "Tromboflebitis.",
+      "Infección."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (Extravasación). La extravasación consiste en la salida del fluido administrado al tejido celular subcutáneo y, en la mayoría de las ocasiones, se debe a una mala colocación del dispositivo intravascular o a una mala fijación del mismo. Por ello, antes de iniciar cualquier infusión de medicación es fundamental comprobar la permeabilidad del dispositivo. Por su parte, la oclusión suele deberse a la formación progresiva de un trombo o a precipitados por incompatibilidad de fármacos.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 4.3.1 'Complicaciones mecánicas de los accesos vasculares centrales', página 69."
+  },
+  {
+    "id": 2018,
+    "numero": 312,
+    "numero_original": 312,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "Entre las soluciones antisépticas más utilizadas, ¿cuál es la que proporciona más rápida eliminación de los gérmenes?",
+    "opciones": [
+      "Yodóforos.",
+      "Clorhexidina.",
+      "Alcohol.",
+      "Ninguno de los tres."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Alcohol). De los tres antisépticos más utilizados (alcohol, yodóforos y clorhexidina), el alcohol es el que proporciona la eliminación más rápida de los gérmenes por desnaturalización proteica. Los yodóforos (como la povidona yodada) liberan yodo de forma gradual y precisan 2 minutos de contacto, mientras que la clorhexidina destaca por su efecto antimicrobiano persistente (superior a 6 horas tras su aplicación).\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 2 'Preparación para el acceso vascular (Alcohol)', página 60."
+  },
+  {
+    "id": 2019,
+    "numero": 313,
+    "numero_original": 313,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "El catéter sobre guía fue una técnica para el acceso vascular descrita por Seldinger. ¿En qué año?",
+    "opciones": [
+      "1950.",
+      "1930.",
+      "1940.",
+      "1960."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (1950). Según el texto de referencia del temario, el catéter sobre guía fue una técnica para el acceso vascular descrita por Seldinger en 1950. Consiste en acceder al vaso con una aguja de pequeño calibre, introducir una guía metálica de punta flexible en 'J', retirar la aguja, dilatar el trayecto y deslizar el catéter definitivo sobre la guía (sin perder nunca de vista su extremo) para canulación venosa central y arterial.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 3 'Materiales disponibles en el mercado para el acceso vascular', página 62."
+  },
+  {
+    "id": 2020,
+    "numero": 310,
+    "numero_original": 310,
+    "temaId": "esp_36",
+    "tema": "esp_36",
+    "subtema": "Vías de acceso vascular",
+    "corregida": false,
+    "pregunta": "¿Qué otros factores clínicos parecen incrementar el riesgo de infección relacionada con el catéter?",
+    "opciones": [
+      "Ingreso en UCI.",
+      "Monitorización hemodinámica invasiva.",
+      "Ventilación mecánica.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas las anteriores son correctas). Diversos estudios han demostrado que situaciones clínicas como la ventilación mecánica, la monitorización hemodinámica invasiva, cualquier tipo de shock e incluso el propio ingreso en la UCI incrementan el riesgo de infección asociada al catéter en un factor aproximado de 2 a 2,5.\n\nOrigen: Tema 3 (Vías de acceso vascular), apartado 4.3.3 'Complicaciones infecciosas', página 73."
+  },
+  {
+    "id": 2021,
+    "numero": 401,
+    "numero_original": 401,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "La pulsioximetría está indicada para:",
+    "opciones": [
+      "Vigilancia de un paciente durante su traslado.",
+      "Detectar episodios de hipoxemia.",
+      "Ajustar niveles de FiO2 y PEEP.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). La pulsioximetría se basa en la absorción espectrofotométrica de la sangre para determinar la saturación arterial de oxígeno (SaO2). Sus indicaciones principales son: 1) detectar episodios de hipoxemia potencialmente peligrosos; 2) ajustar los niveles de FiO2 y de PEEP; y 3) permitir una mejor vigilancia y seguridad durante la desconexión de la ventilación mecánica y durante el transporte del enfermo.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 1.3 'Pulsioximetría', página 80."
+  },
+  {
+    "id": 2022,
+    "numero": 415,
+    "numero_original": 415,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "Algunas causas de dificultad para la intubación son:",
+    "opciones": [
+      "Fijación del tubo.",
+      "Rotura dental.",
+      "Obstrucción de vía respiratoria.",
+      "Todas son verdaderas."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Obstrucción de vía respiratoria). Las causas de dificultad para la intubación se clasifican en: anatómicas (cuello corto, macroglosia, micrognatia, espondilitis, cervicoartrosis), obstrucción de vía respiratoria (epiglotitis, cuerpo extraño), traumatismos (fracturas maxilofaciales, lesión cervical) y generales (material inadecuado, situación, inexperiencia). La fijación del tubo es un paso de la técnica y la rotura dental es una complicación inmediata.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 3.4 'Causas de dificultad para intubación', página 87."
+  },
+  {
+    "id": 2023,
+    "numero": 408,
+    "numero_original": 408,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "¿Qué cuidados de enfermería realizaremos en un paciente con traqueostomía?",
+    "opciones": [
+      "El apósito del estoma lo mantendremos siempre limpio, con suero fisiológico.",
+      "La cánula interna se cambia cada vez que se precise, para evitar la obstrucción.",
+      "La cánula completa se cambia cada 7 días o según el protocolo de cada servicio.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). Dentro del mantenimiento y cuidados de enfermería de la traqueostomía se establece que: el apósito del estoma debe permanecer siempre limpio (limpiando con suero fisiológico); la cánula interna se cambiará cada vez que sea preciso para evitar su obstrucción; y la cánula completa (interna y externa) se cambiará cada 7 días o según el protocolo de cada servicio (salvo mal funcionamiento que obligue a adelantarlo).\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 6.2 'Mantenimiento, observaciones y cuidados de enfermería', página 90."
+  },
+  {
+    "id": 2024,
+    "numero": 411,
+    "numero_original": 411,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "Previo al cambio de cánula de traqueostomía por parte del personal de enfermería, será necesario:",
+    "opciones": [
+      "Aspirar al paciente secreciones si lo precisa.",
+      "Comprobar que el balón no tiene fugas.",
+      "Revisión del sistema de oxígeno y todas sus conexiones.",
+      "Todas las anteriores."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas las anteriores). Antes de proceder al cambio de cánula de traqueostomía, enfermería debe realizar lavado de manos, revisar el sistema de oxígeno y sus conexiones, aspirar secreciones si precisa, preparar el material en mesa auxiliar, administrar oxígeno durante unos minutos, comprobar que el balón de la nueva cánula no tiene fugas, colocarse guantes estériles y preparar la cánula con lubricante hidrosoluble y cinta de sujeción.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 'Cambio de cánula' (sección 6.2), página 91."
+  },
+  {
+    "id": 2025,
+    "numero": 414,
+    "numero_original": 414,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": true,
+    "pregunta": "La medición del electrocardiógrafo se puede alterar por:",
+    "opciones": [
+      "Mala conexión a piel.",
+      "Irritación cutánea.",
+      "Malas conexiones de cables de derivaciones.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). La monitorización electrocardiográfica registra los potenciales eléctricos generados por la actividad cardíaca. Según el temario, su medición puede verse alterada por mala colocación de los electrodos, mala conexión a la piel, irritación cutánea, movimientos del paciente y malas conexiones de los cables de las derivaciones.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 2.7 'Monitorización electrocardiográfica', página 83."
+  },
+  {
+    "id": 2026,
+    "numero": 407,
+    "numero_original": 407,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "¿Cuál de los siguientes materiales no es necesario para la intubación endotraqueal?",
+    "opciones": [
+      "Fonendoscopio para comprobar la correcta colocación del tubo.",
+      "Laringoscopio con palas curvas y rectas de distintos tamaños.",
+      "Pinzas Allis para extracción de cuerpos extraños o dirigir el tubo.",
+      "Fiadores semirrígidos para dar forma al tubo."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Pinzas Allis). Para la extracción de cuerpos extraños o para dirigir el tubo durante la intubación endotraqueal se utilizan las pinzas de Magill (o Magyll), no las pinzas de Allis (que son pinzas quirúrgicas de prensión tisular). El fonendoscopio, el laringoscopio con palas curvas y rectas y los fiadores semirrígidos sí forman parte del material necesario para la intubación.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 3.2 'Material necesario', páginas 84-85."
+  },
+  {
+    "id": 2027,
+    "numero": 402,
+    "numero_original": 402,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": true,
+    "pregunta": "Uno de los factores que puede alterar la medición mediante capnografía sería:",
+    "opciones": [
+      "Vasoconstricción.",
+      "Disminución del gasto cardíaco.",
+      "Intubación selectiva.",
+      "Todas son correctas."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "¡ATENCIÓN, PREGUNTA CORREGIDA! La respuesta correcta es la C (Intubación selectiva). Según el texto literal del Tema 4, la medición de la capnografía se puede alterar por: alteraciones hemodinámicas (VASODILATACIÓN y AUMENTO del gasto cardíaco, no vasoconstricción ni disminución), actividad metabólica aumentada o disminuida, y alteración del intercambio gaseoso (atelectasia, INTUBACIÓN SELECTIVA, desconexión del respirador). Por tanto, la única opción correcta es la C (intubación selectiva), y no 'Todas son correctas'.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 1.4 'Capnografía', página 81."
+  },
+  {
+    "id": 2028,
+    "numero": 409,
+    "numero_original": 409,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "¿Qué ventajas presenta la intubación nasal?",
+    "opciones": [
+      "Menor riesgo de sinusitis.",
+      "Mayor estabilidad del tubo y mayor confort del enfermo.",
+      "Menor longitud de la sonda endotraqueal.",
+      "Se evita el traumatismo de la mucosa nasal."
+    ],
+    "correcta": 1,
+    "letraCorrecta": "B",
+    "respuesta_correcta_letra": "B",
+    "explicacion": "La respuesta correcta es la B (Mayor estabilidad del tubo y mayor confort del enfermo). Entre las ventajas de la intubación nasal frente a la orotraqueal destacan: facilidad para asegurar la sonda, mayor estabilidad del tubo, mayor confort del paciente, sedación innecesaria y nulo riesgo de obstrucción por mordedura. Las demás opciones son precisamente sus desventajas: mayor longitud y menor calibre de la sonda, traumatismo de la mucosa nasal y mayor riesgo de sinusitis y otitis.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 5 'Intubación nasal', página 89."
+  },
+  {
+    "id": 2029,
+    "numero": 404,
+    "numero_original": 404,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "Con respecto a la medición de la tensión arterial, es falso que:",
+    "opciones": [
+      "El inicio de los latidos indica la tensión arterial diastólica.",
+      "El manguito debe colocarse en el mismo plano horizontal que el ventrículo izquierdo.",
+      "La tensión arterial sistólica también se puede medir mediante la palpación de la arteria distal.",
+      "La desaparición de los latidos nos indicará la tensión arterial diastólica."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta (la afirmación falsa) es la A: el inicio de los latidos (ruidos de Korotkoff) indica la tensión arterial SISTÓLICA, no la diastólica. Es la desaparición de los latidos la que indica la tensión arterial diastólica. El resto de afirmaciones son ciertas: el manguito debe situarse en el mismo plano horizontal que el ventrículo izquierdo para evitar lecturas erróneas, y la tensión arterial sistólica también puede estimarse por palpación de la arteria distal (sobre todo radial) al deshinchar el manguito.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 2.6 'Medición de la tensión arterial', página 82."
+  },
+  {
+    "id": 2030,
+    "numero": 405,
+    "numero_original": 405,
+    "temaId": "esp_35",
+    "tema": "esp_35",
+    "subtema": "Monitorización no invasiva, intubación endotraqueal y traqueostomía",
+    "corregida": false,
+    "pregunta": "El método de elección para apertura y aislamiento de la vía aérea, así como aspirado de secreciones y ventilación artificial es:",
+    "opciones": [
+      "Traqueostomía.",
+      "Intubación nasal.",
+      "Intubación endotraqueal.",
+      "Ninguna de las anteriores."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Intubación endotraqueal). El temario define expresamente la intubación endotraqueal como el 'método de elección para la apertura y aislamiento de la vía aérea, además de facilitar la aspiración de secreciones y la ventilación artificial'. Permite además colocar tubos de mayor calibre que la intubación nasal, ofrece más fácil acceso a la vía aérea y evita la distensión gástrica.\n\nOrigen: Tema 4 (Monitorización no invasiva, intubación endotraqueal y traqueostomía), apartado 3 'Intubación endotraqueal', página 84 (también mencionado en Tema 1, página 13)."
+  },
+  {
+    "id": 2031,
+    "numero": 501,
+    "numero_original": 501,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "¿Cuál de los siguientes fármacos es más susceptible de producir erosión gástrica?",
+    "opciones": [
+      "Ketorolaco.",
+      "Morfina.",
+      "Tramadol.",
+      "Fentanilo."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (Ketorolaco). El ketorolaco (Toradol®) es un analgésico no opiáceo (AINE). Entre los efectos secundarios característicos de los analgésicos no opiáceos destacan la erosión gástrica (relacionada con ulceraciones gástricas), alteraciones de la hemostasia y nefropatía intersticial. Morfina, tramadol y fentanilo son analgésicos opiáceos.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.1.2 'Analgésicos no opiáceos', páginas 97-98."
+  },
+  {
+    "id": 2032,
+    "numero": 522,
+    "numero_original": 522,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "La aparición de hipo/hiperglucemia puede originar una serie de complicaciones si no existe un buen control de la glucemia. Estas son:",
+    "opciones": [
+      "Mala cicatrización de las heridas.",
+      "Mayor frecuencia de infección.",
+      "Mayor mortalidad.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). La aparición de un estado de hipo o hiperglucemia en un paciente crítico empeora su situación clínica. Un buen control de la glucosa reduce complicaciones tales como la mala cicatrización de las heridas, la mayor frecuencia de infección y una mayor mortalidad.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 11 'Estados de hiper/hipoglucemia', página 124."
+  },
+  {
+    "id": 2033,
+    "numero": 513,
+    "numero_original": 513,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "El Diacepam se conoce también con el nombre comercial de:",
+    "opciones": [
+      "Ativan.",
+      "Valium.",
+      "Nolotil.",
+      "Dolantina."
+    ],
+    "correcta": 1,
+    "letraCorrecta": "B",
+    "respuesta_correcta_letra": "B",
+    "explicacion": "La respuesta correcta es la B (Valium®). El diacepam es una benzodiacepina comercializada como Valium®. Por su parte, Ativan® es loracepam, Nolotil® es metamizol magnésico y Dolantina® es meperidina.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.2.1 'Benzodiacepinas', página 99."
+  },
+  {
+    "id": 2034,
+    "numero": 515,
+    "numero_original": 515,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "Los fármacos que se utilizan como relajantes musculares son:",
+    "opciones": [
+      "Atracurio.",
+      "Vecuronio.",
+      "Benzodiacepinas.",
+      "A y b son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (A y b son correctas). Los relajantes musculares se dividen en dos grupos: despolarizantes (succinilcolina) y no despolarizantes (atracurio, pancuronio y vecuronio). Las benzodiacepinas (diacepam, loracepam, midazolam) pertenecen al grupo de los sedantes.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.3 'Relajantes musculares', página 102."
+  },
+  {
+    "id": 2035,
+    "numero": 511,
+    "numero_original": 511,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "¿Cuál de las siguientes precauciones a la hora de administrar potasio es falsa?",
+    "opciones": [
+      "No diluir más de 40 mEq en 500 cc de SF.",
+      "Administrar IV directamente.",
+      "No pasar nunca más de 40 mEq en una hora.",
+      "Todas son falsas."
+    ],
+    "correcta": 1,
+    "letraCorrecta": "B",
+    "respuesta_correcta_letra": "B",
+    "explicacion": "La respuesta correcta (la precaución falsa) es la B (Administrar IV directamente). El cloruro potásico (2M; vial 20 ml = 40 mEq) NUNCA debe administrarse por vía intravenosa directa por riesgo mortal de parada cardíaca. Además, no se debe pasar nunca más de 40 mEq en una hora ni diluir más de 40 mEq en 500 cc de suero fisiológico o glucosado al 5%.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 13 'Trastornos electrolíticos (e. Potasio)', página 126."
+  },
+  {
+    "id": 2036,
+    "numero": 502,
+    "numero_original": 502,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "¿Cuál de las siguientes características presentan las benzodiacepinas intravenosas?",
+    "opciones": [
+      "Efectos sedantes más pronunciados en estados de debilidad general.",
+      "Se metabolizan en el hígado.",
+      "Presentan cierta liposolubilidad.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas las anteriores son correctas). Todas las benzodiacepinas de uso intravenoso (diacepam, loracepam y midazolam) comparten estas tres características: presentan cierta liposolubilidad, se metabolizan en el hígado (y se excretan por orina), y sus efectos sedantes son más pronunciados en ancianos y en estados de debilidad general, insuficiencia cardíaca o insuficiencia hepática.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.2.1 'Benzodiacepinas', página 98."
+  },
+  {
+    "id": 2037,
+    "numero": 523,
+    "numero_original": 523,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "Dentro de los protectores gástricos, los fármacos más utilizados son (señale la opción incorrecta):",
+    "opciones": [
+      "Enalapril.",
+      "Omeprazol.",
+      "Ranitidina.",
+      "Cimetidina."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta (la opción incorrecta) es la A (Enalapril). El enalapril es un antihipertensivo (IECA), no un protector gástrico. Los protectores gástricos estudiados en el tema son omeprazol (Mopral®), ranitidina (Zantac®), sucralfato (Urbal®) y cimetidina (Tagamet®).\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 12 'Protectores gástricos', página 125 (y tabla de antihipertensivos, página 114)."
+  },
+  {
+    "id": 2038,
+    "numero": 504,
+    "numero_original": 504,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "En un paciente con inestabilidad hemodinámica, ¿qué fármaco se aconseja administrar para inducción del sueño?",
+    "opciones": [
+      "Etomidato.",
+      "Propofol.",
+      "Pentothal sódico.",
+      "Clorpromazina."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (Etomidato). El etomidato (Hipnomidate®) es el hipnótico de elección en pacientes con inestabilidad hemodinámica (dosis de inducción: 0,3 mg/kg). El propofol y el pentothal sódico producen mayor depresión cardiovascular, y la clorpromazina es un neuroléptico.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.2.3 'Hipnóticos (c. Etomidato)', página 101."
+  },
+  {
+    "id": 2039,
+    "numero": 503,
+    "numero_original": 503,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "En el caso de una intoxicación por benzodiacepinas, ¿qué antídoto administraría?",
+    "opciones": [
+      "Ativan®.",
+      "Haloperidol®.",
+      "Anexate®.",
+      "Hipnomidate®."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Anexate®). El antídoto específico de las benzodiacepinas es el flumazenilo, comercializado como Anexate® (dosis habitual: 0,2 mg / 2 ml en bolo IV de 30 segundos). Ativan® es loracepam, Haloperidol® es un neuroléptico y Hipnomidate® es etomidato.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.2.1 'Benzodiacepinas (a. Diacepam)', página 99."
+  },
+  {
+    "id": 2040,
+    "numero": 507,
+    "numero_original": 507,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": true,
+    "pregunta": "El nitroprusiato está indicado en situación de:",
+    "opciones": [
+      "HTA grave acompañada de bajo gasto cardíaco.",
+      "HTA grave asociada con gasto cardíaco normal.",
+      "Situaciones de bajo gasto ocasionado por insuficiencia cardíaca sistólica.",
+      "Shock cardiogénico."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (HTA grave acompañada de bajo gasto cardíaco). Dada su alta toxicidad (intoxicación por cianuro y tiocianato), el nitroprusiato (Nitroprussiat Fides®) solo se emplea cuando no hay otra alternativa, siendo útil para el tratamiento de la hipertensión grave acompañada de un estado de bajo gasto cardíaco. En cambio, la HTA grave con gasto cardíaco normal o suficiente es indicación del labetalol (Trandate®).\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 3.8 'Nitroprusiato', página 108."
+  },
+  {
+    "id": 2041,
+    "numero": 521,
+    "numero_original": 521,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "Los diuréticos DE ASA presentan efectos secundarios que ha de controlar el personal de enfermería (señale la opción incorrecta):",
+    "opciones": [
+      "Discrasias sanguíneas.",
+      "Hiperglucemia.",
+      "Hiperlipemia.",
+      "Hipouricemia."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta (la opción incorrecta) es la D (Hipouricemia). Los diuréticos de asa (como la furosemida, Seguril®) producen HIPERuricemia, no hipouricemia. Sus demás efectos secundarios descritos son: alcalosis metabólica hipoclorémica hipopotasémica, ototoxicidad, pancreatitis, hiperglucemia, hiperlipemia, discrasias sanguíneas y lupus eritematoso.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 9.1 'Diuréticos de asa', página 122."
+  },
+  {
+    "id": 2042,
+    "numero": 506,
+    "numero_original": 506,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "¿Qué droga vasoactiva se caracteriza por inhibir específicamente a la fosfodiesterasa III cardíaca?",
+    "opciones": [
+      "Dobutamina.",
+      "Milrinona.",
+      "Dopamina.",
+      "Adrenalina."
+    ],
+    "correcta": 1,
+    "letraCorrecta": "B",
+    "respuesta_correcta_letra": "B",
+    "explicacion": "La respuesta correcta es la B (Milrinona). La milrinona (Corotrope®) es un potente agente inotrópico positivo y vasodilatador que actúa inhibiendo específicamente la fosfodiesterasa III cardíaca.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 3.1 'Milrinona', página 103."
+  },
+  {
+    "id": 2043,
+    "numero": 512,
+    "numero_original": 512,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "¿Qué fármacos de los mencionados pertenecen al grupo de analgésicos opiáceos?",
+    "opciones": [
+      "Ketorolaco.",
+      "Fentanilo.",
+      "Tramadol.",
+      "B y c son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (B y c son correctas). Tanto el fentanilo (Fentanest®) como el tramadol (Adolonta®) pertenecen al grupo de los analgésicos opiáceos (junto con la morfina y la meperidina). El ketorolaco (Toradol®) es un analgésico no opiáceo (AINE).\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.1.1 'Analgésicos opiáceos', páginas 96-97."
+  },
+  {
+    "id": 2044,
+    "numero": 510,
+    "numero_original": 510,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "En el trauma medular, la dosis empleada de corticoides será de:",
+    "opciones": [
+      "Bolo inicial de 2 mg/kg.",
+      "Perfusión de 30 mg/kg.",
+      "Perfusión de 2 mg/kg.",
+      "Bolo inicial de 30 mg/kg."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Bolo inicial de 30 mg/kg). En el tratamiento antiinflamatorio con corticoides (metilprednisolona, Urbason®) para el trauma medular, la pauta indicada en el temario es un bolo inicial de 30 mg/kg, seguido de una perfusión de 5,4 mg/kg/h durante 23 horas.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 8.2 'Tratamiento antiinflamatorio: corticoides', página 121."
+  },
+  {
+    "id": 2045,
+    "numero": 519,
+    "numero_original": 519,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": true,
+    "pregunta": "Dentro de los antiarrítmicos, ¿qué fármaco está indicado en la fibrilación auricular y flúter auricular, especialmente cuando coexiste disfunción ventricular sistólica?",
+    "opciones": [
+      "Adenosina.",
+      "Amiodarona.",
+      "Diltiacem.",
+      "Ninguno de los tres."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Ninguno de los tres). El fármaco cuya indicación exacta es la fibrilación auricular y el flúter auricular sobre todo cuando coexiste disfunción ventricular sistólica es la DIGOXINA. Como la digoxina no figura entre las opciones propuestas (adenosina, amiodarona, diltiacem), la opción correcta es 'Ninguno de los tres'.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 4.6 'Digoxina', páginas 110-111."
+  },
+  {
+    "id": 2046,
+    "numero": 505,
+    "numero_original": 505,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "¿Qué efecto de los siguientes puede aparecer al administrar relajantes musculares?",
+    "opciones": [
+      "Taquicardia.",
+      "Disminución de la presión intraocular.",
+      "Parálisis y apnea absoluta.",
+      "Todas las anteriores son ciertas."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (Parálisis y apnea absoluta). Entre los efectos secundarios generales de los relajantes musculares destacan: bradicardia (no taquicardia) y leve aumento de la TA, reacción alérgica por liberación de histamina, aumento (no disminución) de la presión intraocular, intragástrica y del peristaltismo intestinal, fasciculaciones, y parálisis y apnea absoluta (por lo que requieren soporte ventilatorio).\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.3 'Relajantes musculares', página 102."
+  },
+  {
+    "id": 2047,
+    "numero": 509,
+    "numero_original": 509,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": true,
+    "pregunta": "Uno de los efectos secundarios de los fármacos agonistas beta-adrenérgicos es:",
+    "opciones": [
+      "Hipopotasemia.",
+      "Sequedad de boca.",
+      "Cefalea.",
+      "Todas las anteriores."
+    ],
+    "correcta": 0,
+    "letraCorrecta": "A",
+    "respuesta_correcta_letra": "A",
+    "explicacion": "La respuesta correcta es la A (Hipopotasemia). Según el temario, los principales efectos secundarios de los agonistas beta-2 adrenérgicos (como el salbutamol, Ventolín®) son el temblor, la estimulación cardíaca y la hipopotasemia. La sequedad de boca y la cefalea corresponden a los efectos adversos de los antagonistas colinérgicos (bromuro de ipratropio, Atrovent®).\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 8.1 'Tratamiento broncodilatador (a. Agonistas beta-adrenérgico y b. Antagonistas colinérgicos)', página 120."
+  },
+  {
+    "id": 2048,
+    "numero": 508,
+    "numero_original": 508,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "¿Qué indicación tiene el uso diagnóstico con adenosina?",
+    "opciones": [
+      "Flúter auricular con conducción 2:1.",
+      "Taquicardias supraventriculares cuyo mecanismo de reentrada no incluya el nodo AV o se originen por aumento del automatismo.",
+      "Taquicardias con QRS ancho (> 0,12 seg).",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). Terapéuticamente, la adenosina (Adenocor®) se emplea en taquicardias supraventriculares cuyo mecanismo de reentrada incluya el nodo AV. Diagnósticamente, se utiliza en las tres situaciones citadas: flúter auricular con conducción 2:1, taquicardias supraventriculares cuyo mecanismo de reentrada no incluya el nodo AV (o se originen por aumento del automatismo) y taquicardias con QRS ancho (> 0,12 seg).\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 4.1 'Adenosina', página 108."
+  },
+  {
+    "id": 2049,
+    "numero": 514,
+    "numero_original": 514,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "Los neurolépticos son empleados en:",
+    "opciones": [
+      "La inducción del sueño.",
+      "Para relajar al paciente.",
+      "En psiquiatría, como antipsicóticos.",
+      "En la sedación a corto plazo."
+    ],
+    "correcta": 2,
+    "letraCorrecta": "C",
+    "respuesta_correcta_letra": "C",
+    "explicacion": "La respuesta correcta es la C (En psiquiatría, como antipsicóticos). Los neurolépticos (como haloperidol y clorpromazina) son empleados en psiquiatría como antipsicóticos y para las crisis de agitación. Pueden producir hipotensión y efectos extrapiramidales.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 2.2.2 'Neurolépticos', página 100."
+  },
+  {
+    "id": 2050,
+    "numero": 518,
+    "numero_original": 518,
+    "temaId": "esp_30",
+    "tema": "esp_30",
+    "subtema": "Fármacos de uso habitual para Enfermería de UCI",
+    "corregida": false,
+    "pregunta": "Respecto a la amiodarona, es cierto que:",
+    "opciones": [
+      "Está indicada en taquicardias supra y ventriculares.",
+      "Se diluye en suero glucosado al 5%.",
+      "Es un antiarrítmico del grupo III.",
+      "Todas son correctas."
+    ],
+    "correcta": 3,
+    "letraCorrecta": "D",
+    "respuesta_correcta_letra": "D",
+    "explicacion": "La respuesta correcta es la D (Todas son correctas). La amiodarona (Trangorex®) es un antiarrítmico del grupo III (bloquea la salida de potasio en fase 3, alargando el PAT, el período refractario y el QT). Está indicada en taquicardias supraventriculares y ventriculares (útil en el síndrome de WPW), y tanto su bolo inicial (300 mg en 100 cc) como su perfusión de mantenimiento (300 mg/8 h en 250 cc) se diluyen en suero glucosado al 5%.\n\nOrigen: Tema 5 (Fármacos de uso habitual para Enfermería de UCI), apartado 4.2 'Amiodarona', página 109."
+  }
+]
