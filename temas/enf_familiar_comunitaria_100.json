@@ -1,0 +1,1902 @@
+[
+  {
+    "id": 2001,
+    "numero": 1,
+    "codigo": 314,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "No son vacunas víricas:",
+    "opciones": [
+      "Rabia",
+      "Hepatitis B",
+      "Fiebre amarilla.",
+      "Difteria-Tétanos."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "En la clasificación microbiológica de las vacunas recogida en el Tema 3, las vacunas se dividen en bacterianas y víricas según el agente infeccioso frente al que inducen inmunidad. La vacuna Difteria-Tétanos es una vacuna bacteriana de tipo toxoide (genera inmunidad frente a las toxinas bacterianas de Corynebacterium diphtheriae y Clostridium tetani, produciendo una respuesta potente y duradera). Por el contrario, la rabia (inactivada entera), la hepatitis B (inactivada de subunidades) y la fiebre amarilla (atenuada entera) son vacunas víricas.\n\nIndicadores / Escala / Baremo resumido: Vacunas VÍRICAS (Tabla 1, Tema 3): Atenuadas enteras (triple vírica, varicela, rotavirus, fiebre amarilla, polio oral) | Inactivadas enteras (polio parenteral, hepatitis A, rabia, encefalitis) | Subunidades (hepatitis B, VPH, gripe) | Ingeniería genética (COVID). | Vacunas BACTERIANAS: Enteras (fiebre tifoidea oral, cólera oral, BCG) | Polisacáridas (VNP23, fiebre tifoidea parenteral) | Conjugadas (VNC13, VNC20, MenC, MenACWY, Hib) | Toxoides (Difteria-Tétanos) | Acelulares (tosferina acelular) | Ingeniería genética (MenB).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2002,
+    "numero": 2,
+    "codigo": 239,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "En la pirámide de alimentos, los derivados lácteos los encontramos:",
+    "opciones": [
+      "Parte inferior",
+      "Parte intermedia",
+      "Parte superior",
+      "Todas son falsas"
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Pirámide de la Dieta Mediterránea (Fundación Dieta Mediterránea) incluida en el Tema 2, los alimentos se organizan de abajo arriba según su frecuencia recomendada de consumo. Los derivados lácteos se encuentran exactamente en la parte intermedia de la pirámide, recomendándose un consumo diario de 2 raciones. Por debajo se sitúan los alimentos de consumo en cada comida principal y los frutos secos/especias diarios; por encima se ubican las fuentes proteicas semanales, las carnes rojas/procesadas y, en el vértice superior, los dulces.\n\nIndicadores / Escala / Baremo resumido: Pirámide Dieta Mediterránea (de base a vértice): 1) Cada comida principal: frutas (1-2 rac.), verduras (≥2 rac.), aceite de oliva (1-2 rac.), cereales integrales/pan/pasta/arroz integrales (1-2 rac.). 2) Cada día: frutos secos/semillas/aceitunas (1-2 rac.), especias/hierbas/ajo/cebolla (evitar sal). 3) Parte intermedia diaria: derivados lácteos (2 rac./día). 4) Semanal: carnes blancas (2 rac.), pescados/mariscos (≥2 rac.), huevos (2-4 rac.), legumbres (≥2 rac.), patatas frescas (≤3 rac.), carnes rojas (<2 rac.), carnes procesadas (≤1 rac.). 5) Vértice superior: dulces/bollería/galletas (≤2 rac./semana).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2003,
+    "numero": 3,
+    "codigo": 218,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "¿Cuál de los siguientes patrones está incluidos para hacer una valoración integral del paciente adulto abordando la esfera física, emocional y social?",
+    "opciones": [
+      "Patrón percepción/manejo de la salud",
+      "Patrón actividad/ejercicio",
+      "A y b son correctas",
+      "A y b son falsas"
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El Tema 2 recoge el abordaje de la valoración integral del paciente adulto mediante los Patrones Funcionales de Marjory Gordon, que permiten evaluar de forma esquemática y fluida las esferas física, emocional y social. Tanto el patrón percepción/manejo de la salud (que explora cómo percibe el paciente su salud, automedicación, uso de recursos y hábitos tóxicos) como el patrón actividad/ejercicio (que mide intensidad y tipo de ejercicio, implicación física laboral y ocio) están incluidos expresamente en esta valoración.\n\nIndicadores / Escala / Baremo resumido: Patrones de Gordon recogidos en Tema 2: 1) Percepción/manejo de la salud. 2) Nutricional/metabólico. 3) Actividad/ejercicio. 4) Eliminación. 5) Sueño/descanso. 6) Autopercepción/autoconcepto. 7) Afrontamiento/tolerancia al estrés. 8) Rol/relaciones. 9) Sexualidad/reproducción.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2004,
+    "numero": 4,
+    "codigo": 132,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "El niño sabe pedalear, dibuja un monigote y explica lo que pasa empleando frases cuando el desarrollo psicomotor es adecuado a los:",
+    "opciones": [
+      "4 años.",
+      "2 meses.",
+      "2 años.",
+      "1,5 años."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 11 (Revisión 4 años) del Tema 1, en el desarrollo psicomotor esperado a los 4 años el niño sabe pedalear, dibuja un monigote, explica lo que pasa empleando frases y juega con otros niños. En esa misma revisión se vigilan como signos de alarma la incapacidad para desarrollar juego simbólico y el lenguaje incomprensible. A los 2 meses sonríe (sonrisa social); a los 18 meses anda solo, garabatea y señala con el dedo; a los 2 años lanza la pelota, dibuja círculos y hace frases de dos palabras.\n\nIndicadores / Escala / Baremo resumido: Hitos psicomotores clave (Tema 1): 1 mes: sostén cefálico, sigue luz. 2 meses: sonrisa social, levanta cabeza. 4 meses: ríe a carcajadas, sostiene cabeza y tórax, coge cubo. 6 meses: sedestación en silla, parlotea, pasa objetos de mano. 9-10 meses: se sienta sin apoyo, gatea, responde a su nombre. 12 meses: camina con apoyo, dice una palabra con significado. 18 meses: anda solo, garabatea, señala (cribado autismo). 2 años: frases de 2 palabras, dibuja círculos. 4 años: pedalea, dibuja monigote, explica con frases.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2005,
+    "numero": 5,
+    "codigo": 426,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Dentro de la valoración de un buen inicio en la lactancia materna tenemos que tener en cuenta excepto:",
+    "opciones": [
+      "Transferencia adecuada.",
+      "Informar a la madre sobre control semanal de peso del RN y que debe de subir peso.",
+      "Buen agarre.",
+      "Postura cómoda."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En el apartado 2.1 del Tema 4 ('Valoración de un buen inicio de la lactancia'), los pilares esenciales son la buena postura (posición cómoda para ambos), el buen agarre (boca bien abierta, labio inferior evertido en ángulo de 120º, menos areola visible debajo de la barbilla, sin dolor), la transferencia adecuada (succiones profundas con deglución visible/audible, ambos pechos, reflejo de oxitocina y saciedad), la valoración de la madre, la valoración del recién nacido y la monitorización del peso (donde se vigila no superar una pérdida del 7% en los 4 primeros días y recuperar el peso al nacer en 10-14 días, con ganancia media de 20-35 g/día desde el 4.º día). No se establece como criterio de buen inicio informar genéricamente de un control semanal rígido.\n\nIndicadores / Escala / Baremo resumido: Criterios de buen inicio (Tema 4): Buena postura | Buen agarre (ángulo labial ~120º, barbilla toca pecho, nariz libre) | Transferencia adecuada (≥8 tomas/24h sin ayuno >6h, deglución visible/audible) | Peso: pérdida >7% en primeros 4 días exige evaluación estrecha; recuperación del peso al nacer en 10-14 días; ganancia 20-35 g/día desde el 4.º día.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2006,
+    "numero": 6,
+    "codigo": 405,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "En mujeres con diabetes gestacional previa:",
+    "opciones": [
+      "Están contraindicados los anticonceptivos hormonales combinados.",
+      "Sólo se recomiendan el uso de los anticonceptivos de progestágenos.",
+      "Puede utilizarse cualquier anticonceptivo.",
+      "Sólo se recomiendan los anticonceptivos hormonales combinados."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Según la Tabla 1 del Tema 4 ('Criterios de elección de método anticonceptivo hormonal'), el antecedente de diabetes gestacional previa no constituye contraindicación ni restricción para ningún método anticonceptivo, por lo que puede utilizarse cualquier anticonceptivo. Diferente es el caso de la diabetes mellitus establecida con afectación vascular (nefropatía, retinopatía, neuropatía, vasculopatía o larga evolución), donde los anticonceptivos hormonales combinados sí están contraindicados.\n\nIndicadores / Escala / Baremo resumido: Criterios AHC en Diabetes (Tabla 1, Tema 4): Diabetes gestacional previa → Cualquier anticonceptivo | DM sin enfermedad vascular → Cualquier anticonceptivo (preferiblemente DIU de cobre) | DM con nefropatía, retinopatía, neuropatía, vasculopatía o larga evolución → AHC CONTRAINDICADOS.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2007,
+    "numero": 7,
+    "codigo": 305,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "No es característico de la inmunidad adquirida.",
+    "opciones": [
+      "Incluye aquella que procede de la transferencia de anticuerpos desde otro organismo.",
+      "Incluye aquella que procede de la administración de fármacos como inmunoglobulinas.",
+      "Surge durante el ciclo vital ante la exposición de agentes extraños que refuerzan el estado inmunitario",
+      "La inmunidad adquirida es la primera barrera defensiva de nuestro organismo."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "El Tema 3 diferencia claramente entre inmunidad innata e inmunidad adquirida. La afirmación falsa respecto a la inmunidad adquirida es que sea la primera barrera defensiva de nuestro organismo: esa función corresponde a la inmunidad innata (constituida por piel, sistema linfático, médula ósea, bazo y timo). La inmunidad adquirida surge a lo largo del ciclo vital ante la exposición a agentes extraños (respuesta adaptativa) e incluye tanto la transferencia de anticuerpos desde otro organismo (pasiva natural) como la administración de inmunoglobulinas o anticuerpos monoclonales (pasiva artificial).\n\nIndicadores / Escala / Baremo resumido: Clasificación de la inmunidad (Tema 3): 1) Innata: primera barrera defensiva (piel, sistema linfático, médula ósea, bazo, timo). 2) Adquirida Activa: Natural (infección) | Artificial (vacunación). 3) Adquirida Pasiva: Natural (placenta, lactancia materna) | Artificial (inmunoglobulinas, anticuerpos monoclonales).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2008,
+    "numero": 8,
+    "codigo": 126,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Método Baby Led Weaning:",
+    "opciones": [
+      "Consiste en la autorregulación de la alimentación por el propio niño, que es quien lleva los alimentos a la boca.",
+      "Consiste en evitar autorregulación de la alimentación por el propio niño.",
+      "Consiste en la autorregulación de la alimentación por el personal de enfermería sólo.",
+      "No es un método real."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Tabla 6 del Tema 1, el método Baby Led Weaning (BLW) o alimentación complementaria guiada por el bebé se define literalmente como la autorregulación de la alimentación por el propio niño, que es quien lleva los alimentos a la boca. En lugar de triturados, se ofrecen alimentos sólidos en trozos adaptados ('finger foods') con texturas blandas aplastables con el paladar y encías, respetando siempre su apetito y preferencias.\n\nIndicadores / Escala / Baremo resumido: Requisitos inicio BLW (Tema 1): Sedestación estable y autónoma, cabeza erguida, ausencia de reflejo de extrusión, autonomía para coger alimentos y coordinación visual-manual-orofaríngea. Evitar alto riesgo de atragantamiento: zanahoria/apio/manzana crudas, frutos secos/desecados, uvas/cherry/guisantes enteros, caramelos, palomitas, corte circular (salchichas).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2009,
+    "numero": 9,
+    "codigo": 328,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Según las directrices del calendario general como es el de la Asociación Española de Pediatría (AEP) la vacuna del Haemophilus influenzae tipo b (Hib) está recomendada ponerla en:",
+    "opciones": [
+      "A los 2 meses, 4 meses y 11 meses.",
+      "A los 2 meses, 4 meses, 11 meses y 6 años.",
+      "A los 2 meses y 4 meses.",
+      "A los 4 meses y 11 meses."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 6 (Calendario de vacunación infantil AEP 2025) del Tema 3, la vacuna frente a Haemophilus influenzae tipo b (Hib), que se administra formando parte de la vacuna hexavalente (DTPa+VPI+Hib+HB), tiene su pauta recomendada sistemática a los 2 meses, 4 meses y 11 meses de edad (esquema 2+1).\n\nIndicadores / Escala / Baremo resumido: Pauta sistemática AEP 2025 (Tabla 6, Tema 3): HB, DTPa, VPI y Hib → 2m, 4m, 11m (DTPa/dTpa refuerzo a los 6a y Tdpa/Td a los 14a). MenC a los 4m; MenACWY a los 12m y 12a. SRP y Var a los 12-15m y 3-4a. VPH a los 12a.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2010,
+    "numero": 10,
+    "codigo": 431,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Si se producen grietas o dolor en el pezón durante la lactancia debemos:",
+    "opciones": [
+      "Mejorar la técnica de postura y agarre: la boca del bebé tiene que abarcar el pezón y parte de la areola.",
+      "Aplicar calor húmedo antes de la toma y frío seco después",
+      "Vaciar completamente el pecho en las tomas.",
+      "Si es necesario vaciado manual."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 8 del Tema 4 ('Problemas relacionados con la lactancia'), las grietas y el dolor en el pezón son heridas superficiales en el pezón y la areola cuya causa principal suele ser un mal agarre. Por ello, la medida fundamental es mejorar la técnica de postura y agarre asegurando que la boca del bebé abarque el pezón y parte de la areola, además de mantener la zona seca y aplicar gotas de leche materna o lanolina para favorecer la epitelización. El calor húmedo antes y frío seco después y el vaciado manual se reservan para ingurgitación y obstrucción del conducto.\n\nIndicadores / Escala / Baremo resumido: Manejo de alteraciones en la lactancia (Tabla 8, Tema 4): Ingurgitación → vaciado completo, calor húmedo antes y frío seco después, masaje/vaciado manual | Grietas/dolor pezón → mejorar postura y agarre, zona seca, gotas de leche + lanolina | Obstrucción conducto → sujetador sin comprimir, calor húmedo/frío seco, barbilla bebé hacia zona afectada | Mastitis → continuar vaciado, higiene, drenaje/antibiótico oral si precisa | Escasa producción → ofrecer más tomas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2011,
+    "numero": 11,
+    "codigo": 429,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "En la valoración del establecimiento eficaz de la lactancia tendríamos en cuenta los siguientes parámetros excepto:",
+    "opciones": [
+      "La madre tiene sensación de suficiente leche.",
+      "El recién nacido toma lactancia materna y suplementos de leche artificial.",
+      "El recién nacido se agarra al pecho fácilmente y en posición adecuada.",
+      "El recién nacido presenta un patrón de micciones y deposiciones adecuado a su edad."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En el apartado 2.2 del Tema 4 ('Valoración del establecimiento eficaz de la lactancia'), se evalúa tanto a la madre (se siente segura y satisfecha, tiene sensación de suficiente producción de leche, responde a señales de hambre a demanda, NO precisa suplementos de fórmula artificial y no refiere dolor) como al recién nacido (succiona tranquilo, se agarra fácilmente en posición adecuada, presenta un patrón de micciones y deposiciones adecuado a su edad y ganancia adecuada de peso y talla). Por lo tanto, tomar suplementos de leche artificial es precisamente lo contrario de un establecimiento eficaz exclusivo.\n\nIndicadores / Escala / Baremo resumido: Valoración madre (eficaz): Segura/satisfecha, sensación de leche suficiente, ofrece pecho a demanda, sin suplementos de fórmula, sin dolor. | Valoración RN (eficaz): Succiona tranquilo y relajado tras toma, agarre fácil y posición adecuada, micciones/deposiciones y curva de peso/talla adecuadas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2012,
+    "numero": 12,
+    "codigo": 402,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Los anticonceptivos hormonales combinados estarían contraindicados en:",
+    "opciones": [
+      "Mujer fumadora <35 años.",
+      "Mujeres con migraña.",
+      "Lactancia materna.",
+      "Postparto."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 1 del Tema 4 ('Criterios de elección de método anticonceptivo hormonal'), la migraña constituye una contraindicación absoluta para los anticonceptivos hormonales combinados (AHC) por el incremento del riesgo cerebrovascular/tromboembólico. En cambio, en una mujer fumadora menor de 35 años no existe contraindicación; en el postparto sin lactancia se pueden iniciar a las 3 semanas; y en lactancia materna se contemplan a partir de las 6 semanas una vez establecida la lactancia.\n\nIndicadores / Escala / Baremo resumido: Contraindicaciones destacadas de AHC (Tema 4): Cáncer de mama | Antecedentes/presencia de tromboembolismo | ≥2 factores de riesgo cardiovascular | Migraña | Tabaquismo >35 años | HTA ≥160/≥100 mmHg | DM con afectación vascular o larga evolución.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2013,
+    "numero": 13,
+    "codigo": 404,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Los anticonceptivos hormonales combinados estarían no recomendados o incluso contraindicados en caso de:",
+    "opciones": [
+      "Hipertensión arterial.",
+      "Edad avanzada.",
+      "Aborto previo.",
+      "Postparto."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 1 del Tema 4, en la hipertensión arterial los anticonceptivos hormonales combinados no se recomiendan cuando existe buen control (TA 140-159/90-99 mmHg), recomendándose elegir anticonceptivos de progestágenos; y están directamente contraindicados si la TA es ≥160/≥100 mmHg o existe alteración vascular. En cambio, tras un aborto previo del primer o segundo trimestre puede aplicarse cualquier anticonceptivo, y en edad avanzada sin factores de riesgo pueden usarse hasta los 50 años.\n\nIndicadores / Escala / Baremo resumido: HTA y AHC (Tabla 1, Tema 4): TA 140-159/90-99 mmHg (buen control) → No se recomiendan AHC; elegir progestágenos | TA ≥160/≥100 mmHg o alteración vascular → AHC contraindicados; considerar progestágenos.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2014,
+    "numero": 14,
+    "codigo": 101,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "El primer elemento de un proceso permanente de asistencia sanitaria cuyo ámbito de actuación es la persona, la familia y la comunidad es la:",
+    "opciones": [
+      "Atención secundaria.",
+      "Atención primaria.",
+      "Atención especializada.",
+      "Todas son falsas."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "El Tema 1 abre definiendo la Atención Primaria de Salud (APS) como el primer nivel de atención y contacto de los individuos, la familia y la comunidad con el sistema sanitario, constituyendo el primer elemento de un proceso permanente de asistencia sanitaria cuyo ámbito de actuación es la persona, la familia y la comunidad. Este nivel fue impulsado tras la Asamblea Mundial de la Salud de 1977 y consolidado en la Conferencia Internacional de Alma-Ata de 1978.\n\nIndicadores / Escala / Baremo resumido: Hitos históricos APS (Tema 1): Asamblea Mundial de la Salud (1977) → Meta salud para vida productiva | Conferencia de Alma-Ata (1978) → APS clave central del SNS | Estrategia salud para todos en el año 2000 (1981) → Objetivos y plan de acción.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2015,
+    "numero": 15,
+    "codigo": 107,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "El Marco Estratégico para la Atención Primaria y Comunitaria en España se publicó en:",
+    "opciones": [
+      "1970.",
+      "1989.",
+      "2019.",
+      "2010."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En el Tema 1 se especifica que el Marco Estratégico para la Atención Primaria y Comunitaria en España se publicó en el año 2019 (Resolución de 26 de abril de 2019). Consta de 100 propuestas de acción incorporadas en 6 líneas estratégicas y 23 objetivos orientados a fortalecer el liderazgo de la Atención Primaria. Debido al retraso provocado por la pandemia de COVID-19, posteriormente se creó el Plan de Acción de Atención Primaria y Comunitaria 2022-2023.\n\nIndicadores / Escala / Baremo resumido: Estructura Marco Estratégico (2019): 100 propuestas de acción | 6 líneas estratégicas | 23 objetivos. (Nota: 2010 fue el año de la primera promoción EIR de Enfermería Familiar y Comunitaria).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2016,
+    "numero": 16,
+    "codigo": 219,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "El programa PAPPS incluye a todos los grupos de población, desde el recién nacido, niño adolescente y adulto.",
+    "opciones": [
+      "VERDADERO",
+      "FALSO",
+      "También incluye hasta el paciente mayor",
+      "Incluye pacientes frágiles"
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El apartado 4 del Tema 2 afirma literalmente que el programa PAPPS (Programa de Actividades Preventivas y de Promoción de la Salud) incluye a todos los grupos de población, desde el recién nacido, niño, adolescente, adulto hasta el paciente mayor. En el adulto mayor de 14 años se centra en cuatro grandes áreas: prevención cardiovascular, prevención del cáncer, prevención de enfermedades infecciosas y prevención de patologías de salud mental.\n\nIndicadores / Escala / Baremo resumido: Áreas PAPPS en >14 años (Tema 2): 1) Enfermedades cardiovasculares (HTA, hipercolesterolemia, DM, obesidad, sedentarismo, tabaquismo). 2) Cáncer. 3) Enfermedades infecciosas (vacunación). 4) Salud mental (ansiedad, depresión, violencia pareja, suicidio).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2017,
+    "numero": 17,
+    "codigo": 327,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Se recomienda la desinfección de la zona de punción de las vacunas con:",
+    "opciones": [
+      "No está indicada la aplicación de antiséptico.",
+      "Clorhexidina acuosa al 2%.",
+      "Clorhexidina alcohólica al 2%.",
+      "Para la administración de vacunas lo más recomendable es la desinfección con alcohol."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Dentro de los aspectos controvertidos para la técnica de administración de vacunas del Tema 3, se establece expresamente que no está indicada la aplicación de antiséptico en el lugar de inyección. Basta con la limpieza previa utilizando suero salino fisiológico o agua destilada si la zona está sucia, ya que el alcohol puede inactivar las vacunas de organismos vivos.\n\nIndicadores / Escala / Baremo resumido: Reglas técnicas de vacunación (Tema 3): Guantes → no necesarios salvo riesgo fluidos/lesiones manos/PRL | Antiséptico → no indicado (solo SSF o agua destilada) | Aspirar → no recomendado | Masajear tras punción → no masajear (altera absorción y aumenta reactogenicidad).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2018,
+    "numero": 18,
+    "codigo": 217,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "La enfermera utilizará la entrevista motivacional para:",
+    "opciones": [
+      "Valorar el grado de dependencia del paciente",
+      "Valorar el grado psicológico del paciente",
+      "Valorar el grado de adaptación del paciente",
+      "Llevará a cabo intervenciones relacionadas con la prevención de la salud."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "El Tema 2 indica textualmente que para llevar a cabo intervenciones relacionadas con la prevención de la salud, la enfermera de familia tiene que ser conocedora y manejar de forma resolutiva la entrevista motivacional. Esta herramienta guía la valoración completa y por patrones funcionales de Gordon, abordando todas las esferas de forma esquemática y fluida.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2019,
+    "numero": 19,
+    "codigo": 214,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "La prevención de patologías concretas prevalentes en diferentes grupos de población con mayor riesgo de pacerlas, con el objeto de identificarlas cuanto antes y así mejorar el pronóstico y retrasas o atajar el problema, pertenece a:",
+    "opciones": [
+      "Prevención primaria",
+      "Prevención terciaria",
+      "Prevención de la salud",
+      "Todas son falsas"
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "[PREGUNTA REVISADA Y CORREGIDA] El enunciado reproduce de forma literal la definición de PREVENCIÓN SECUNDARIA del Tema 2 ('hace referencia a la prevención de patologías concretas prevalentes en diferentes grupos de población con mayor riesgo de padecerlas, con el objeto de identificarlas cuanto antes y así mejorar el pronóstico y retrasar o atajar el problema'). Como entre las opciones solo figuran prevención primaria (a), prevención terciaria (b) y prevención de la salud (c), ninguna coincide con prevención secundaria, por lo que la respuesta correcta es la d) Todas son falsas.\n\nIndicadores / Escala / Baremo resumido: Niveles de prevención (Tema 2): Primaria → ausencia de enfermedad, reduce incidencia (vacunas, educación para la salud). Secundaria → detección precoz en grupos de riesgo, reduce prevalencia (cribados: talón, citología, mamografía, SOH). Terciaria → enfermedad ya presente, tratamiento/rehabilitación para evitar complicaciones y mantener la mejor calidad de vida.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2020,
+    "numero": 20,
+    "codigo": 425,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "El anticonceptivo de urgencia de ulipristal oral hay que tomarlo:",
+    "opciones": [
+      "Lo antes posible, antes de los 5 días después de mantener la relación sexual.",
+      "Lo antes posible, antes de las 24 h después de mantener la relación sexual.",
+      "Lo antes posible, antes de los 3 días después de mantener la relación sexual.",
+      "Lo antes posible, antes de las 48h después de mantener la relación sexual."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Tabla 7 del Tema 4 ('Anticoncepción de urgencia'), se establece que el comprimido oral de acetato de ulipristal debe tomarse lo antes posible, con un límite máximo de antes de los 5 días (120 horas) después de mantener la relación sexual sin protección. Sus efectos adversos más frecuentes son cefalea, náuseas y alteraciones menstruales.\n\nIndicadores / Escala / Baremo resumido: Anticoncepción de urgencia (Tabla 7, Tema 4): Levonorgestrel oral → antes de 3 días (72 h) | Ulipristal oral → antes de 5 días (120 h) | DIU de cobre → antes de 5 días (120 h), método de mayor efectividad. (Preferible en todos los casos dentro de las primeras 12 h).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2021,
+    "numero": 21,
+    "codigo": 322,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Durante la vacuna es necesario:",
+    "opciones": [
+      "Información al paciente o familia.",
+      "En pediatría, importante sujeción correcta.",
+      "Si reacción local, administración de frío local",
+      "Recomendaciones postvacunales."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 3 del Tema 3 ('Procedimiento para una correcta vacunación'), el acto vacunal se divide en tres fases: ANTES, DURANTE y DESPUÉS. En la fase DURANTE se incluye expresamente: comprobar los correctos (vacuna, paciente, edad, vía, dosis, registro), reconstituir si procede, mantener en pediatría una sujeción correcta y administrar por vía intramuscular o subcutánea según corresponda. La información al paciente/familia es propia del ANTES, y el frío local y recomendaciones postvacunales corresponden al DESPUÉS.\n\nIndicadores / Escala / Baremo resumido: Fases vacunación (Tabla 3, Tema 3): ANTES → frío 2-8ºC, medicación reacciones, información, consentimiento verbal, revisar calendario y contraindicaciones, registro, preparar material y zona/aguja. DURANTE → comprobar correctos, reconstituir, sujeción correcta en pediatría, vía IM/SC. DESPUÉS → recomendaciones, esperar 30 min, no paracetamol profiláctico; si fiebre ≥38ºC paracetamol (niños 0,15 ml/kg; adultos 10-15 mg/kg c/4-6-8h, máx 4g/24h); si reacción local frío local 10 min sin contacto directo.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2022,
+    "numero": 22,
+    "codigo": 303,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La inmunidad adquirida activa tiene lugar:",
+    "opciones": [
+      "Cuando el sistema inmunitario no responde a un agente infeccioso",
+      "Cuando el sistema inmunitario responde a la vacuna.",
+      "Cuando el sistema inmunitario es reforzado con otros anticuerpos que proceden de un organismo ajeno.",
+      "Cuando el sistema inmunitario responde por sí solo cuando detecta el agente extraño."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "El Tema 3 define la inmunidad adquirida activa como aquella que tiene lugar cuando el sistema inmunitario responde por sí solo al detectar un agente extraño. Esta respuesta activa se divide en natural (cuando hay una infección presente) y artificial (cuando responde frente a la vacunación con un antígeno). Por tanto, la opción b solo describe la subcategoría artificial, mientras que la d recoge la definición general.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2023,
+    "numero": 23,
+    "codigo": 216,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "El mantenimiento de la mejor calidad de vida para el paciente la encontramos en la prevención:",
+    "opciones": [
+      "Primaria",
+      "Secundaria",
+      "Terciaria",
+      "Cuaternaria"
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Según el Tema 2, la prevención terciaria se basa en el manejo acertado del tratamiento de una patología ya presente y en la rehabilitación posterior, teniendo como meta prevenir todas las complicaciones de la patología para mantener la mejor calidad de vida posible para el paciente (ejemplos: control del paciente hipertenso o rehabilitación de una reagudización de EPOC).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2024,
+    "numero": 24,
+    "codigo": 119,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Sonríe (Sonrisa social) es indicador del desarrollo psicomotor del:",
+    "opciones": [
+      "2º mes.",
+      "5º mes.",
+      "11º mes.",
+      "7º mes."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Tabla 3 (Revisión 2 meses) del Tema 1, dentro del apartado 'Desarrollo psicomotor 2º mes', figuran exactamente: levanta la cabeza en decúbito, sigue objetos de colores, se sobresalta al oír un ruido y sonríe (sonrisa social). Además, en la revisión de los 4 meses se recuerda que la falta de sonrisa social constituye un signo de alarma.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2025,
+    "numero": 25,
+    "codigo": 313,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Dentro de la clasificación por grupos del tipo de vacunas se encuentran:",
+    "opciones": [
+      "Naturales.",
+      "Víricas",
+      "Artificiales.",
+      "Procedentes de ingeniería artificial."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En el Tema 3, los grupos de clasificación de las vacunas son: bacterianas y víricas; atenuadas/vivas e inactivadas/muertas; monocomponentes y multicomponentes/combinadas; monovalentes y polivalentes; de alta carga (mayúsculas, p. ej., DTP) y de baja carga (minúsculas, p. ej., dTp); microorganismos enteros y subunidades (polisacáridas, conjugadas, acelulares); toxoides; y procedentes de ingeniería genética.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2026,
+    "numero": 26,
+    "codigo": 136,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Desarrollo puberal: Escala de Tanner, se aplicará en la revisión de los:",
+    "opciones": [
+      "19 años.",
+      "9 años.",
+      "5 años.",
+      "3 años."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En el Tema 1, la valoración del desarrollo puberal mediante la Escala de Tanner se incorpora en la exploración física a partir de la revisión de los 9 años (Tabla 13), y continúa realizándose en la revisión de los 12 años (Tabla 14, junto con la menarquia) y en la de los 14 años y adolescente (Tabla 15).\n\nIndicadores / Escala / Baremo resumido: Estadios de Tanner (resumen clínico): evalúa el desarrollo puberal del estadio I (prepuberal) al V (maduro adulto) atendiendo al desarrollo mamario y vello púbico en niñas, y volumen testicular/genitales y vello púbico en niños. Revisiones Niño Sano que la incluyen: 9, 12 y 14 años.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2027,
+    "numero": 27,
+    "codigo": 225,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Los cánceres más prevalentes en los que el estilo de vida juega un papel destacable son:",
+    "opciones": [
+      "Cáncer de mama",
+      "Cáncer de cérvix",
+      "Cáncer de próstata",
+      "Todas son correctas"
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "En el apartado 4.2 del Tema 2 ('Prevención del cáncer'), se enumeran expresamente los cánceres más prevalentes en los que el estilo de vida desempeña un papel destacable: cáncer de mama, cáncer de cérvix, cáncer de endometrio y ovario, cáncer colorrectal, cáncer de próstata, cáncer de pulmón, cáncer de piel, cáncer de hígado y cáncer de páncreas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2028,
+    "numero": 28,
+    "codigo": 304,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Señale la incorrecta.",
+    "opciones": [
+      "La Inmunidad innata se constituye por todos los elementos que forman el sistema inmune, como el sistema linfático, la piel, la médula ósea, el bazo o el timo.",
+      "La inmunidad innata forma la primera barrera defensiva de nuestro organismo.",
+      "La inmunidad innata es la primera barrera de nuestro organismo siempre junto con la inmunidad adquirida ante la exposición de agentes extraños",
+      "La inmunidad innata es un tipo de inmunidad."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "La opción incorrecta es la c porque atribuye a la inmunidad innata actuar 'siempre junto con la inmunidad adquirida ante la exposición de agentes extraños' como primera barrera. En realidad, la inmunidad innata constituye por sí sola la primera barrera defensiva del organismo (piel, sistema linfático, médula ósea, bazo y timo), mientras que la inmunidad adquirida surge durante el ciclo vital como respuesta adaptativa ante agentes extraños.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2029,
+    "numero": 29,
+    "codigo": 401,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "La planificación familiar engloba intervenciones excepto:",
+    "opciones": [
+      "Educación sanitaria métodos anticonceptivos.",
+      "Seguimiento de mujeres con tratamiento anticonceptivo.",
+      "Prevención de infecciones de transmisión sexual.",
+      "Prevención de embarazos no deseados."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El apartado 1 del Tema 4 distingue entre planificación familiar (prácticas destinadas a controlar la fertilidad: educación sanitaria en anticonceptivos, seguimiento de mujeres con tratamiento anticonceptivo y prevención de embarazos no deseados) y la prevención de infecciones de transmisión sexual, que se engloba dentro del concepto más amplio de salud sexual.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2030,
+    "numero": 30,
+    "codigo": 105,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Atención directa es una de las funciones de:",
+    "opciones": [
+      "Equipo de atención primaria.",
+      "Enfermería exclusivamente.",
+      "TCAE sólo.",
+      "Todas son correctas."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 1 establece que las funciones del Equipo de Atención Primaria (incluidas las de enfermería comunitaria) se dividen en atención directa (asistencial a demanda/programada/urgente, promoción de la salud, preventiva y rehabilitadora) y atención indirecta (administradora/gestión y docente/investigadora).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2031,
+    "numero": 31,
+    "codigo": 106,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Promoción de la Salud incluye:",
+    "opciones": [
+      "Actividades de educación para la salud individual solamente.",
+      "Actividades de educación para la salud individual y grupal, así como participación en campañas educativas dirigidas a grupos de riesgo.",
+      "Actividades de educación para la salud grupal solamente.",
+      "Actividades de educación para la salud no individual y grupal sin participación en campañas educativas dirigidas a grupos de riesgo."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "Dentro de la atención directa del Equipo de Atención Primaria descrita en el Tema 1, la función de Promoción de la salud incluye textualmente las actividades de educación para la salud individual y grupal, así como la participación en campañas educativas dirigidas a grupos de riesgo.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2032,
+    "numero": 32,
+    "codigo": 315,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Señale la vacuna bacteriana:",
+    "opciones": [
+      "Neumococo 13 valente.",
+      "Hepatitis A.",
+      "Varicela",
+      "Poliomielitis parenteral"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 1 del Tema 3, la vacuna Neumococo 13 valente (VNC13) es una vacuna bacteriana de tipo conjugada. Por el contrario, Hepatitis A (inactivada entera), Varicela (atenuada entera) y Poliomielitis parenteral (inactivada entera) pertenecen al grupo de vacunas víricas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2033,
+    "numero": 33,
+    "codigo": 410,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Los anticonceptivos en presentación de parche transdérmico:",
+    "opciones": [
+      "Se pega a la piel durante 4 semanas.",
+      "Se pega a la piel durante tres semanas y se retira durante una semana en presencia del sangrado menstrual.",
+      "Se pega a la piel y requiere cambio semanal.",
+      "Se pega a la piel y requiere cambio cada 3 semanas."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "La Tabla 2 del Tema 4 define el parche transdérmico combinado como un parche adhesivo que se pega a la piel durante tres semanas y se retira durante una semana en presencia del sangrado menstrual. Sus ventajas son facilidad de uso, mejor cumplimiento y menos interacciones; sus desventajas son irritación cutánea y mayor dismenorrea.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2034,
+    "numero": 34,
+    "codigo": 333,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "En el adulto la vacuna antineumocócica polisacárida 23.valente (VNP23):",
+    "opciones": [
+      "Está recomendada a partir de los 18 años.",
+      "1 dosis a partir de los 65 años.",
+      "1 dosis a partir de los 60 años.",
+      "2 dosis a partir de los 65 años."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 13 del Tema 3 (Calendario de vacunación adulto sano 2025), la vacuna antineumocócica polisacárida 23-valente (VNP23) se recomienda como 1 dosis a partir de los 65 años. En algunas CCAA se ha implantado también la conjugada 13 o 20 valente desde los 60 años.\n\nIndicadores / Escala / Baremo resumido: Calendario adulto sano 2025 (Tabla 13, Tema 3): Td (completar hasta 5 dosis en 19-64a + 1 dosis ≥65a) | VNP23 (1 dosis ≥65a) | Gripe (1 dosis anual ≥60a) | SRP y Var (completar hasta 2 dosis si susceptible) | Herpes zóster (2 dosis: 65, 66 y 80a) | COVID (1 dosis anual ≥60a).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2035,
+    "numero": 35,
+    "codigo": 112,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "El fin de las competencias prioritarias referidas a la enfermera de familia es:",
+    "opciones": [
+      "Establecer y dirigir redes centinelas de epidemiología de los cuidados.",
+      "Dejar de identificar las necesidades de salud de la población y proporcionar la correcta respuesta de cuidados de los servicios de salud a los ciudadanos.",
+      "No desarrollar indicadores de actividad y criterios de calidad de los cuidados en el ámbito familiar y comunitario.",
+      "Evitar aumentar el seguimiento y la atención longitudinal al valorar al individuo y la familia."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 1 recoge como competencia prioritaria de la especialidad de Enfermería Familiar y Comunitaria establecer y dirigir redes centinelas de epidemiología de los cuidados, además de identificar las necesidades de salud, desarrollar indicadores de actividad/calidad y aumentar el seguimiento y la atención longitudinal.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2036,
+    "numero": 36,
+    "codigo": 223,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "¿De qué tanto % hablamos respecto del genoma humano para determinar el riesgo de padecer cáncer?:",
+    "opciones": [
+      "1-5%",
+      "5-10%",
+      "10-15%",
+      "5-9%"
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "El apartado 4.2 del Tema 2 señala que aproximadamente tan solo un 5-10% de la probabilidad de padecer cáncer corresponde al genoma humano (herencia genética), mientras que el 90-95% restante corresponde a la epigenética, que sí es modificable mediante cambios en el estilo de vida.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2037,
+    "numero": 37,
+    "codigo": 238,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "En la pirámide de alimentos, de manera semanal incluiremos:",
+    "opciones": [
+      "Carnes blancas como pollo, pavo o conejo 2 raciones",
+      "Frutos secos, semillas y aceitunas 4 raciones",
+      "Derivados lácteos 2 raciones",
+      "Carnes rojas como cerdo, ternera, cordero más de 2 raciones"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 4 del Tema 2 (Frecuencia de consumo pirámide dieta mediterránea), de forma semanal se incluyen 2 raciones de carnes blancas (pollo, pavo y conejo). Los frutos secos/semillas/aceitunas (1-2 raciones) y los derivados lácteos (2 raciones) son de consumo diario, y las carnes rojas deben ser menos de 2 raciones semanales.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2038,
+    "numero": 38,
+    "codigo": 440,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "En la violencia de género en la fase de reconciliación-luna de miel es característico:",
+    "opciones": [
+      "Sentimientos ambivalentes.",
+      "Soledad.",
+      "Evitación.",
+      "Hostilidad."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Figura 1 del Tema 4 ('Ciclo de la violencia'), la fase de reconciliación o luna de miel se caracteriza por promesas y refuerzo positivo por parte del agresor, sentimientos ambivalentes, duda, esperanza e ilusión. La hostilidad corresponde a la fase de acumulación de tensión; la evitación a la explosión; y la soledad a la fase de distanciamiento.\n\nIndicadores / Escala / Baremo resumido: Ciclo de la violencia (Figura 1, Tema 4): 1) Acumulación de tensión: conflictos, hostilidad, ciclos cada vez más cortos. 2) Explosión: malos tratos, ansiedad, miedo, evitación. 3) Distanciamiento: miedo, soledad, impotencia, dolor, vergüenza, búsqueda de ayuda, toma de decisiones. 4) Reconciliación/luna de miel: promesas, refuerzo positivo agresor, sentimientos ambivalentes, duda, esperanza, ilusión.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2039,
+    "numero": 39,
+    "codigo": 413,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Entre las desventajas de la utilización del anticonceptivo anillo vaginal:",
+    "opciones": [
+      "Menos efectos secundarios.",
+      "Mejor cumplimiento.",
+      "Incomodidad para la mujer.",
+      "Sangrado intermenstrual."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "La Tabla 2 del Tema 4 recoge únicamente el sangrado intermenstrual como desventaja del anillo vaginal, mientras que señala el mejor cumplimiento y los menores efectos secundarios como sus ventajas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2040,
+    "numero": 40,
+    "codigo": 321,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Antes de la vacunación no es necesario:",
+    "opciones": [
+      "El Consentimiento verbal.",
+      "Revisión del calendario vacunal",
+      "Preparación de la medicación y material en caso de reacción adversa inmediata.",
+      "Administrar un antitérmico en lactantes si previamente ha tenido febrícula con alguna vacuna."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "El Tema 3 contraindica administrar paracetamol o antitérmicos de forma profiláctica antes de vacunar. Antes de vacunar sí es obligatorio obtener el consentimiento verbal, revisar el calendario vacunal, verificar ausencia de contraindicaciones y tener preparada la medicación y material de urgencia ante una eventual reacción adversa inmediata.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2041,
+    "numero": 41,
+    "codigo": 435,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Entre los síntomas asociados al climaterio a corto plazo no se encuentra:",
+    "opciones": [
+      "Parestesias y calambres en miembros inferiores.",
+      "Sudoración.",
+      "Palpitaciones.",
+      "Osteoporosis."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "En la Tabla 9 del Tema 4 ('Sintomatología asociada al climaterio'), la osteoporosis (junto con las enfermedades cardiovasculares) se clasifica como una complicación a largo plazo, no a corto plazo.\n\nIndicadores / Escala / Baremo resumido: Síntomas climaterio (Tabla 9, Tema 4): Corto plazo → sofocos, sudoración, palpitaciones, parestesias/calambres, aumento peso, insomnio, vértigo, cefalea, irritabilidad, astenia, disminución deseo sexual. Medio plazo → sequedad vaginal, dispareunia, síndrome uretral/ITU repetición, alteraciones cutáneas. Largo plazo → osteoporosis y enfermedades cardiovasculares.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2042,
+    "numero": 42,
+    "codigo": 307,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "En la inmunidad adquirida pasiva ocurre:",
+    "opciones": [
+      "Tiene lugar si el sistema inmunitario responde por sí solo cuando detecta el agente extraño.",
+      "Tiene lugar si el sistema inmunitario es reforzado con otros anticuerpos que proceden de un organismo ajeno.",
+      "Tiene lugar cuando hay una infección presente.",
+      "Consiste en la respuesta de nuestro sistema inmune frente a la vacunación con un antígeno"
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "El Tema 3 define la inmunidad adquirida pasiva como aquella en la que el sistema inmunitario es reforzado con anticuerpos procedentes de un organismo ajeno. Puede ser natural (placenta y lactancia materna) o artificial (inmunoglobulinas o anticuerpos monoclonales).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2043,
+    "numero": 43,
+    "codigo": 334,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "En el embarazo la vacuna SRP:",
+    "opciones": [
+      "Está indicada a todas las embarazadas en la semana 30.",
+      "Está indicada en las embarazas que no estén vacunadas.",
+      "Está contraindicada.",
+      "Está indicada en las embarazadas que hayan tenido contacto con un paciente con rubeola."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Las vacunas de virus vivos atenuados, como la triple vírica (SRP: sarampión, rubeola y parotiditis) y la varicela, están contraindicadas durante el embarazo según el Tema 3 por el riesgo teórico para el feto.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2044,
+    "numero": 44,
+    "codigo": 324,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La elección de la zona anatómica para la administración de vacunas parenterales va a depender:",
+    "opciones": [
+      "La edad y la masa muscular del paciente",
+      "Edad y recomendación del fabricante.",
+      "La masa muscular del paciente exclusivamente.",
+      "La edad exclusivamente."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En el Tema 3 se especifica que la elección de la zona anatómica para la administración de vacunas parenterales depende de la edad y de la masa muscular del paciente.\n\nIndicadores / Escala / Baremo resumido: Zonas anatómicas y agujas (Tabla 4, Tema 3): IM <12m (vasto externo, 25G 16mm o 25mm) | IM 1 año (vasto externo, 25G 25mm) | IM 2 años (deltoides o vasto externo según masa muscular, 25G 25mm) | IM ≥3 años (deltoides, 25G o 23G 25mm) | SC <12m (cara anterolateral muslo, 25G 16mm) | SC ≥12m (tríceps/deltoides, 25G o 23G 16mm).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2045,
+    "numero": 45,
+    "codigo": 232,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "La realización de 150-300 minutos de ejercicio aeróbico a la semana, reduce:",
+    "opciones": [
+      "De un 40 a 50% el riesgo de padecer cáncer de colon",
+      "Un 27% el riesgo de mortalidad por cáncer de colon",
+      "De un 30 a 35% el riesgo de padecer cáncer de mama",
+      "Un 14% el riesgo de mortalidad por cáncer de mama"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En el Tema 2 se detalla que practicar 150-300 minutos semanales de ejercicio aeróbico moderado reduce: de un 40 a un 50% el riesgo de cáncer de colon, un 28% su mortalidad, de un 30 a un 40% el riesgo de cáncer de mama y un 24% su mortalidad, además de reducir el malestar psicológico durante el tratamiento.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2046,
+    "numero": 46,
+    "codigo": 138,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "El desarrollo madurativo a los 12 años es valorado por:",
+    "opciones": [
+      "Todas ciertas.",
+      "Adaptación al medio.",
+      "Trastornos de comportamiento.",
+      "Relaciones familiares, escolares y sociales saludables."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 14 (Revisión 12 años) del Tema 1, en el apartado 'Desarrollo madurativo' se valoran: rendimiento escolar, adaptación al medio, trastornos de comportamiento, relaciones familiares/escolares/sociales saludables, autoestima/autopercepción/imagen corporal e influencia de la opinión social, y problemas de conducta alimentaria.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2047,
+    "numero": 47,
+    "codigo": 234,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "¿Qué cantidad de vino y cerveza se consumen de forma habitual en nuestro entorno?:",
+    "opciones": [
+      "Una copa de vino de 13 grados tiene, aproximadamente, 10g de alcohol",
+      "Una lata de cerveza de 5 grados tiene, aproximadamente, 13g de alcohol",
+      "A y B son falsas",
+      "A y B son correctas"
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "El Tema 2 establece ambas equivalencias literalmente para comprender los umbrales de riesgo de alcohol (30 g/día para cáncer colorrectal y 45 g/día para cáncer de páncreas): una copa de vino de 13º contiene aproximadamente 10 g de alcohol y una lata de cerveza de 5º contiene aproximadamente 13 g de alcohol.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2048,
+    "numero": 48,
+    "codigo": 302,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La inmunidad adquirida se clasifica en:",
+    "opciones": [
+      "Activa y pasiva",
+      "Humoral y artificial",
+      "Innata y natural.",
+      "Adquirida y artificial."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 3 clasifica la inmunidad adquirida en dos grandes ramas: activa (el propio sistema inmune responde) y pasiva (recibe anticuerpos de un organismo ajeno), subdividiéndose cada una en natural y artificial.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2049,
+    "numero": 49,
+    "codigo": 419,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "El dispositivo intrauterino o DIU hormonal:",
+    "opciones": [
+      "Tiene una duración de 3 a 5 años.",
+      "Mejora el sueño.",
+      "Menor sangrado.",
+      "A y c son correctas."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "Según la Tabla 3 del Tema 4, el DIU hormonal tiene forma de T, dura de 3 a 5 años y ofrece como ventajas la larga duración y un menor sangrado (o amenorrea). Entre sus desventajas figuran las alteraciones del sueño y emocionales (no la mejora del sueño).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2050,
+    "numero": 50,
+    "codigo": 133,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Al hacer la valoración de la fimosis, es fisiológica hasta los:",
+    "opciones": [
+      "8 años.",
+      "3 años.",
+      "17 años.",
+      "40 años."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "La Tabla 11 (Revisión 4 años) del Tema 1 indica textualmente en la exploración física que la fimosis es fisiológica hasta los 3 años.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2051,
+    "numero": 51,
+    "codigo": 125,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Señale la correcta sobre las recomendaciones específicas de las frutas en el niño en la revisión de los 6 meses:",
+    "opciones": [
+      "No comenzar con papillas.",
+      "Introducirlas de golpe no aprovechando los productos de temporada.",
+      "Se pueden mezclar con cereales.",
+      "Se recomienda añadir azúcar ni miel."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Tabla 6 del Tema 1 se indica que las frutas deben iniciarse en papillas, poco a poco, aprovechando productos de temporada, pudiéndose mezclar con cereales y sin añadir azúcar ni miel. Además, los zumos tienen escaso aporte nutritivo y no deben sustituir la fruta entera.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2052,
+    "numero": 52,
+    "codigo": 207,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "¿Cuáles fueron las patologías con mayor mortalidad en el año 2022?:",
+    "opciones": [
+      "Tumores y cardiovasculares",
+      "Tumores y renales",
+      "Tumores y neurodegenerativas",
+      "Tumores e ictus"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 2 recoge que las enfermedades del sistema cardiovascular y los tumores constituyeron las principales causas de muerte en España (causando aproximadamente la mitad de todas las muertes en 2021).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2053,
+    "numero": 53,
+    "codigo": 407,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Entre los factores que tenemos que tener en cuenta para recomendar un anticonceptivo a la mujer no estaría:",
+    "opciones": [
+      "Coste.",
+      "Patologías.",
+      "Preferencias de la mujer y de su pareja.",
+      "Facilidad de uso."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El Tema 4 enumera como criterios de elección: condiciones de salud/patologías, efectividad, efectos adversos, facilidad de uso, planificación de futuros embarazos, coste, control de sintomatología específica (como acné) y la preferencia de la mujer (no la de su pareja).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2054,
+    "numero": 54,
+    "codigo": 135,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "En la revisión de los 6 años se controlarán cuidados tales como:",
+    "opciones": [
+      "Alimentación equilibrada y variada, rica en fruta, verdura, legumbre y pescado.",
+      "Se va solo a la cama.",
+      "Rutina de aseo y vestirse solo.",
+      "Todas son correctas."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "Todos los puntos citados aparecen incluidos literalmente en el apartado 'Cuidados generales' de la Tabla 12 (Revisión 6 años) del Tema 1.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2055,
+    "numero": 55,
+    "codigo": 123,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Entre las recomendaciones generales en el niño sobre alimentación complementaria en la revisión de los 6 meses destaca:",
+    "opciones": [
+      "Vigilar signos de alergia.",
+      "Usar medidas disuasorias en el acto de comer.",
+      "No utilizar cuchara.",
+      "Evitar respetar el apetito, hay que forzar y engañar."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Tabla 6 del Tema 1 se indica vigilar signos de alergia, introducir alimentos de uno en uno dejando 3-5 días entre alimentos nuevos, respetar el apetito sin forzar ni engañar, evitar medidas disuasorias y utilizar cuchara.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2056,
+    "numero": 56,
+    "codigo": 411,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Entre las desventajas de la utilización de anticonceptivos en parches transdérmicos encontraríamos:",
+    "opciones": [
+      "Mayor dismenorrea.",
+      "Mejor cumplimiento.",
+      "Menos interacciones.",
+      "Facilidad de uso."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según la Tabla 2 del Tema 4, las desventajas del parche transdérmico son la irritación cutánea y una mayor dismenorrea; las otras tres opciones son ventajas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2057,
+    "numero": 57,
+    "codigo": 337,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Para el personal sanitario está indicada la administración de las vacunas:",
+    "opciones": [
+      "Gripe y Hib",
+      "Gripe y HB.",
+      "Gripe y HA.",
+      "Gripe y VNP23."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 14 del Tema 3 ('Calendario de vacunación en adultos con condiciones de riesgo 2025'), para el personal sanitario figuran indicadas Hepatitis B (HB) y Gripe (entre otras según la matriz de riesgo).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2058,
+    "numero": 58,
+    "codigo": 209,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "¿Dónde se producen más casos de cáncer?:",
+    "opciones": [
+      "Países desarrollados como Estados Unidos o Canadá, así como en Europa.",
+      "África y continente Asiático.",
+      "China y Japón",
+      "Australia y Sur América"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 2 destaca que la incidencia de cáncer es mayor en países desarrollados como Estados Unidos, Canadá y Europa, frente a países con menos recursos donde los estilos de vida tradicionales se han modificado menos.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2059,
+    "numero": 59,
+    "codigo": 222,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Dentro de la prevención de enfermedades cardiovasculares, en la exploración física realizaremos:",
+    "opciones": [
+      "Toma de tensión arterial",
+      "Toma de glucemia basal",
+      "Toma de frecuencia cardiaca",
+      "Toma de frecuencia respiratorio en reposo"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En el Tema 2, la exploración física básica para la prevención cardiovascular incluye la toma de tensión arterial y el cálculo del índice de masa corporal (IMC), además del cálculo del riesgo cardiovascular mediante la escala SCORE (o REGICOR en España).\n\nIndicadores / Escala / Baremo resumido: Escala SCORE (Tema 2, riesgo cardiovascular fatal a 10 años): Ítems: edad (40-70 años), sexo, colesterol total, tabaquismo y TA sistólica. Baremos: Bajo (<1%) | Moderado (1% - <5%) | Alto (5% - <10%) | Muy alto (≥10%).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2060,
+    "numero": 60,
+    "codigo": 339,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Respecto a la técnica de administración de vacunas es recomendable:",
+    "opciones": [
+      "Uso de guantes.",
+      "Desinfección de la zona de punción.",
+      "Aspirar antes de administrar.",
+      "Una vez retirada la aguja, no masajear la zona."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "El Tema 3 indica expresamente no masajear la zona una vez retirada la aguja para no alterar la absorción ni aumentar la reactogenicidad. En cambio, no se recomienda aspirar, no está indicada la aplicación de antiséptico y no son necesarios los guantes de forma rutinaria.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2061,
+    "numero": 61,
+    "codigo": 206,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "¿Cuál de los siguientes aspectos respecto a la prevención de la salud tiene su enfoque en la enfermedad?:",
+    "opciones": [
+      "Detección tardía de enfermedades.",
+      "Cribados poblacionales de detección tardía.",
+      "A y B son correctas",
+      "A y B son falsas"
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "El apartado 3.1 del Tema 2 define la prevención de la salud incluyendo la detección PRECOZ y los cribados poblacionales de detección PRECOZ, no tardía. Por eso ambas opciones son falsas.\n\nIndicadores / Escala / Baremo resumido: Cribados poblacionales en España (Tabla 6, Tema 2): Cáncer de mama (mujeres 50-69 años, mamografía c/2 años) | Cáncer de cérvix (mujeres 25-34 años: citología c/3 años; 35-65 años: VPH alto riesgo c/5 años si negativo, y si positivo + citología negativa: c/año) | Cáncer colorrectal (hombres y mujeres 50-69 años, SOH c/2 años).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2062,
+    "numero": 62,
+    "codigo": 409,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Entre las ventajas de los anticonceptivos hormonales combinados no estaría:",
+    "opciones": [
+      "Mejora la dismenorrea.",
+      "Pauta diaria. Mayor riesgo de olvidos.",
+      "Menor sangrado.",
+      "Menor cefalea."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "La Tabla 2 del Tema 4 señala como desventaja de los comprimidos orales combinados la pauta diaria y el mayor riesgo de olvidos; las otras tres opciones son ventajas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2063,
+    "numero": 63,
+    "codigo": 336,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La vacuna del VPH está indicada:",
+    "opciones": [
+      "En mujeres hasta los 45 años.",
+      "Hombres que realizan prácticas sexuales de riesgo con hombres",
+      "En mujeres en general.",
+      "Solo está indicada en niñas de 12 años."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 14 del Tema 3 (vacunación en adultos con condiciones de riesgo 2025), la vacuna del VPH figura indicada para hombres que realizan prácticas sexuales de riesgo con hombres.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2064,
+    "numero": 64,
+    "codigo": 231,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Cuál de las siguientes opciones no es correcta respecto a los beneficios del ejercicios físico frente al cáncer, tanto para la prevención como para la mejora de los síntomas:",
+    "opciones": [
+      "Aumento de los niveles de las hormonas sexuales",
+      "Reducción del nivel de insulina",
+      "Reducción de la grasa corporal",
+      "Reducción de la inflamación"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 2 indica que el ejercicio físico produce una DISMINUCIÓN de los niveles de hormonas sexuales, no un aumento. Además reduce la insulina, la grasa corporal y la inflamación, y mejora el sistema inmune (los paseos en naturaleza aumentan células natural killer).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2065,
+    "numero": 65,
+    "codigo": 338,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Según las directrices del calendario general como es el de la Asociación Española de Pediatría (AEP) está recomendada la vacunación MenB:",
+    "opciones": [
+      "3 dosis 2, 4 y 6 meses.",
+      "4 dosis 2, 4, 12 y 15 meses.",
+      "3 dosis 4, 12 y 15 meses.",
+      "3 dosis 2, 4 y 20 meses."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 6 del Tema 3 (Calendario vacunación infantil AEP 2025), MenB figura recomendada a los 2m, 4m y refuerzo entre los 12 y 15 meses (3 dosis en total en la tabla 2025/2024; la opción b es la que incluye el rango completo 2, 4, 12 y 15 meses).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2066,
+    "numero": 66,
+    "codigo": 335,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La vacuna contra la gripe está contraindicada en:",
+    "opciones": [
+      "En el embarazo.",
+      "En pacientes inmunodeprimidos.",
+      "En pacientes incluidos en hemodiálisis.",
+      "Ninguna es correcta."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "Según la Tabla 14 del Tema 3, la vacuna antigripal está expresamente recomendada e indicada en embarazo, inmunodepresión y enfermedad renal crónica avanzada/hemodiálisis; no está contraindicada en ninguno de estos grupos.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2067,
+    "numero": 67,
+    "codigo": 427,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "En la valoración del RN de un buen inicio de la lactancia materna tendremos en cuenta:",
+    "opciones": [
+      "Da señales de disposición para mamar al menos 6 veces al día: bostezos, movimientos oculares",
+      "Muestra un buen agarre realizando succiones efectivas y se le oye tragar.",
+      "Las primeras 48 h es normal signos de deshidratación.",
+      "La falta de deposiciones en los primeros días no es indicio de una inadecuada lactancia materna."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "El apartado 2.1 del Tema 4 señala que el RN debe mostrar un buen agarre realizando succiones efectivas y oírse tragar. Las señales de disposición deben producirse al menos 8 veces al día (no 6) y la falta de deposiciones puede indicar ingesta calórica insuficiente.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2068,
+    "numero": 68,
+    "codigo": 201,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Respecto al término promoción de la salud; ¿dónde podemos afirmar que nació?:",
+    "opciones": [
+      "En la conferencia de Ottawa",
+      "En la conferencia de Canadá",
+      "En el primer coloquio de Estados Unidos",
+      "En el primer coloquio de Europa"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 2 sitúa el nacimiento del concepto de promoción de la salud en la Conferencia de Ottawa de 1986, vinculándolo a los cuatro determinantes de salud descritos por Lalonde (estilo de vida, biología humana, medio ambiente y sistema sanitario).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2069,
+    "numero": 69,
+    "codigo": 120,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Dentro de la exploración física de los 2 meses no está:",
+    "opciones": [
+      "Ojos: Falso estrabismo.",
+      "Audición: Reconoce a los padres.",
+      "Administración de suplemento de vitamina D.",
+      "Boca: Coloración e higiene."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Tabla 3 (Revisión 2 meses) del Tema 1, la administración de suplemento de vitamina D pertenece al apartado de Educación para la salud, mientras que ojos (falso estrabismo), audición (reconoce a los padres) y boca (coloración e higiene) pertenecen a Exploración física.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2070,
+    "numero": 70,
+    "codigo": 103,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Entre los principios de la atención primaria de salud no están:",
+    "opciones": [
+      "Inactiva.",
+      "Integrada.",
+      "Participativa.",
+      "Esencial."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 1 describe la Atención Primaria de Salud como esencial, pertinente, universal, participativa, integral, integrada, continuada y permanente, activa (no inactiva), accesible, multidisciplinar, comunitaria, programada/evaluable y docente/investigadora.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2071,
+    "numero": 71,
+    "codigo": 118,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Respecto al llanto, en la revisión de los dos meses:",
+    "opciones": [
+      "Destacar que no siempre es por hambre.",
+      "Destacar que siempre es por hambre.",
+      "Destacar que siempre es por sed.",
+      "No tiene importancia nunca."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Tabla 3 (Revisión 2 meses) del Tema 1 se indica literalmente en el apartado de llanto: destacar que no siempre es por hambre.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2072,
+    "numero": 72,
+    "codigo": 121,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Que el niño ríe a carcajadas entra en el desarrollo psicomotor de:",
+    "opciones": [
+      "Primera semana.",
+      "Cuarto mes.",
+      "Primer día.",
+      "Segunda semana."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 4 (Revisión 4 meses) del Tema 1 se incluye 'ríe a carcajadas' dentro de los hitos del desarrollo psicomotor del 4.º mes (junto con sostener cabeza y tórax, gritar para llamar la atención, devolver la sonrisa y coger un cubo).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2073,
+    "numero": 73,
+    "codigo": 320,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La temperatura de conservación de las vacunas es:",
+    "opciones": [
+      "En frío 1º y 6º C.",
+      "En frío entre 2º y 6 º C.",
+      "En frío entre 2º y 8 º C.",
+      "En frío entre 0º y 4º C."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Tabla 3 del Tema 3 se especifica que las vacunas se conservan en frío entre 2 ºC y 8 ºC, debiendo comprobarse el mantenimiento correcto de la cadena de frío antes de la administración.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2074,
+    "numero": 74,
+    "codigo": 212,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "La prevención secundaria según el nivel de afectación de la salud de la persona, hace referencia a:",
+    "opciones": [
+      "Reducción de las cifras de prevalencia o número de casos diagnosticado de patologías",
+      "Reducción de las cifras de incidencia o número de casos diagnosticados de patologías",
+      "Aumento de las cifras de prevalencia o número de casos diagnosticados de patologías",
+      "Aumento de las cifras de incidencia o número de casos diagnosticados de patologías."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 2 establece que la prevención primaria reduce la incidencia (nuevos casos) y la prevención secundaria trabaja en reducir las cifras de prevalencia o número de casos diagnosticados mediante detección precoz y cribados.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2075,
+    "numero": 75,
+    "codigo": 430,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Durante la lactancia materna en caso de ingurgitación mamaria no estaría indicado:",
+    "opciones": [
+      "Vaciar completamente el pecho con tomas más largas.",
+      "Aplicar calor seco antes de la toma y frío húmedo después.",
+      "Aplicar masaje.",
+      "Aplicar vaciado manual."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 8 del Tema 4 se invierte el tipo de frío/calor en la opción b: lo indicado ante ingurgitación mamaria es aplicar calor HÚMEDO antes de la toma y frío SECO después, junto con vaciar completamente el pecho con tomas más largas y aplicar masaje o vaciado manual.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2076,
+    "numero": 76,
+    "codigo": 406,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "En mujer con diabetes mellitus con nefropatía estarían contraindicados:",
+    "opciones": [
+      "Los anticonceptivos hormonales combinados.",
+      "Anticonceptivos de barrera.",
+      "Anticonceptivos de progestágenos.",
+      "DIU de cobre."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Tabla 1 del Tema 4, ante diabetes mellitus acompañada de nefropatía, retinopatía, neuropatía, vasculopatía o diabetes de larga evolución, están contraindicados los anticonceptivos hormonales combinados.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2077,
+    "numero": 77,
+    "codigo": 428,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Entre los signos y síntomas de una ingesta calórica insuficiente no estaría:",
+    "opciones": [
+      "Falta de deposiciones.",
+      "Micciones escasas, rojizas o de color amarillo intenso después del tercer día de vida.",
+      "Una curva ponderal ascendente, con una ganancia media de 20-35 gramos al día a partir del cuarto día.",
+      "Una curva ponderal ascendente, con una ganancia media de 10-20 gramos al día a partir del cuarto día."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El Tema 4 indica que una curva ponderal ascendente con una ganancia media de 20-35 g/día a partir del cuarto día asegura una ingesta ADECUADA, por lo que no es signo de ingesta insuficiente.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2078,
+    "numero": 78,
+    "codigo": 127,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "En el desarrollo psicomotor 9-10º mes:",
+    "opciones": [
+      "No se mantiene sentado sin apoyo.",
+      "Evita el gateo.",
+      "No juega con la pelota.",
+      "Responde a su nombre."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "En la Tabla 7 (Revisión 9 meses) del Tema 1 figuran como hitos del desarrollo psicomotor del 9-10.º mes: se mantiene sentado sin apoyo, inicia el gateo, juega con la pelota, emite cadenas silábicas, responde a su nombre y sonríe/toca su imagen en el espejo.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2079,
+    "numero": 79,
+    "codigo": 418,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Los anticonceptivos hormonales de progestágeno en comprimidos orales:",
+    "opciones": [
+      "Se toman cada 24 horas durante 24 días.",
+      "Se toman cada 24 horas durante 26 días y, durante los 4 días siguientes, se toman comprimidos placebo.",
+      "Se toman cada 24 horas durante 24 días y, durante los 4 días siguientes, se toman comprimidos placebo.",
+      "Se toman cada 24 horas en blíster para 30 días."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "La Tabla 3 del Tema 4 especifica que los comprimidos orales de progestágeno se toman cada 24 horas durante 24 días y, durante los 4 días siguientes, se toman comprimidos placebo.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2080,
+    "numero": 80,
+    "codigo": 332,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "En el adulto se recomienda de forma general la vacunación de la gripe:",
+    "opciones": [
+      "A partir de los 55 años, 1 dosis anual.",
+      "A partir de los 65 años, 1 dosis anual.",
+      "Está recomendada actualmente a toda la población.",
+      "A partir de los 60 años, 1 dosis anual"
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "En la Tabla 13 del Tema 3 (Calendario de vacunación adulto sano 2025), la vacuna frente a la gripe se recomienda como 1 dosis anual a partir de los 60 años.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2081,
+    "numero": 81,
+    "codigo": 113,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "El programa de actividades preventivas y de promoción de la salud (PAPPS) en la infancia y adolescencia incluye la atención y revisiones del Niño Sano y se basa en los siguientes principios:",
+    "opciones": [
+      "Promoción de hábitos no saludables.",
+      "Seguimiento del desarrollo.",
+      "Detección tardía de problemas.",
+      "Evitar vacunación."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "El apartado 2 del Tema 1 establece cuatro principios básicos para el PAPPS en la infancia y adolescencia: promoción de hábitos saludables, seguimiento del desarrollo, detección precoz de problemas y vacunación.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2082,
+    "numero": 82,
+    "codigo": 323,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Después de la vacunación no se recomienda:",
+    "opciones": [
+      "Si fiebre (≥38 ºC) está indicado paracetamol vía oral una o dos dosis.",
+      "En lactantes si febrícula (37º-37,9ºC) administrar paracetamol oral una o dos dosis.",
+      "Si reacción local, administración de frío local.",
+      "Permanecer 30 minutos en el centro sanitario por posibles reacciones inmediatas."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 3 del Tema 3 se recomienda paracetamol vía oral una o dos dosis únicamente si existe fiebre (≥38 ºC), nunca ante febrícula (37-37,9 ºC). Sí se recomienda permanecer 30 minutos en el centro y aplicar frío local ante reacción local.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2083,
+    "numero": 83,
+    "codigo": 226,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Señale la opción incorrecta respecto a los factores evitables y que conllevan un riesgo de padecer cáncer y que se relacionan con todos aquellos que producen inflamación:",
+    "opciones": [
+      "Alimentación mediterránea",
+      "Estrés",
+      "Depresión",
+      "Sedentarismo"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 2 enumera como factores evitables proinflamatorios de riesgo la alimentación occidental (harinas refinadas, azúcares simples y grasas saturadas), el estrés, el mal control de emociones, la depresión, el sedentarismo, el tabaco, el alcohol y la contaminación/radiaciones. La dieta mediterránea es justamente una medida protectora.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2084,
+    "numero": 84,
+    "codigo": 117,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Se valorará para tener en cuenta signos de alarma:",
+    "opciones": [
+      "Está por debajo del percentil 10 de incremento de peso al mes de vida.",
+      "La ganancia de peso durante el primer mes es de 150 g a la semana y 600 g al mes.",
+      "Plan de cuidados según necesidades identificadas.",
+      "Todas son correctas."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "[PREGUNTA REVISADA Y CORREGIDA] En la Tabla 2 (Revisión 1 mes) del Tema 1, dentro de la celda literal 'Detección de signos de alarma', aparecen exactamente los tres enunciados de las opciones a, b y c: 'Está por debajo del percentil 10 de incremento de peso al mes de vida', el recuadro aclaratorio 'La ganancia de peso durante el primer mes es de 150 g a la semana y 600 g al mes' y 'Plan de cuidados según necesidades identificadas'. Por ello, en la plantilla del test la respuesta correcta es d) Todas son correctas.\n\nIndicadores / Escala / Baremo resumido: Ganancia de peso fisiológica (Tema 1): Primer mes: 20 g/día, 150 g/semana, 600 g/mes (pérdida fisiológica inicial 5-10%, recuperación a los 7-10 días) | 2.º mes: 600 g/mes | 4.º y 6.º mes: 500 g/mes | 7.º-9.º mes: 400 g/mes | 10.º-12.º mes: 300 g/mes | A partir del año hasta 14 años: 2-2,5 kg/año.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2085,
+    "numero": 85,
+    "codigo": 110,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "La enfermera de familia y comunitaria es el profesional del equipo de Atención Primaria que:",
+    "opciones": [
+      "No facilita herramientas que promocionan su salud en los diferentes entornos de la vida.",
+      "No tiene capacidad para implementar funciones de docencia.",
+      "Tiene capacidad para implementar funciones de docencia, gestión e investigación en el ámbito de esta disciplina.",
+      "Tiene incapacidad para implementar funciones de docencia, gestión e investigación en el ámbito de esta disciplina."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El Tema 1 define a la Enfermera Familiar y Comunitaria como la profesional que acompaña de forma holística a las personas desde su nacimiento hasta los últimos días de vida, facilitando herramientas de promoción de la salud y teniendo capacidad para implementar funciones de docencia, gestión e investigación.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2086,
+    "numero": 86,
+    "codigo": 215,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Según el nivel de afectación de la salud de la persona; ¿cuál va dirigido a evitar el daño de la salud?:",
+    "opciones": [
+      "Prevención primaria",
+      "Prevención secundaria",
+      "Prevención terciaria",
+      "Todas son falsas"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "El Tema 2 indica textualmente que la prevención primaria es el primer nivel de prevención en ausencia de enfermedad y va dirigida a evitar el daño de la salud, reduciendo la incidencia o nuevos casos de patologías.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2087,
+    "numero": 87,
+    "codigo": 318,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "De forma general entre las contraindicaciones de las vacunas no está:",
+    "opciones": [
+      "Reacción anafiláctica previa",
+      "Presencia de enfermedad febril o infección aguda.",
+      "Edad mínima y máxima según ficha técnica de las vacunas.",
+      "Febrícula en relación a las vacunas."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "Las contraindicaciones generales recogidas en el Tema 3 son: reacción anafiláctica previa, hipersensibilidad a principio activo/excipientes, enfermedad febril o infección aguda, patología aguda moderada o grave, y edad mínima/máxima según ficha técnica. La febrícula no es una contraindicación.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2088,
+    "numero": 88,
+    "codigo": 421,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "De estos métodos anticonceptivos todos son barrera excepto:",
+    "opciones": [
+      "Preservativo femenino.",
+      "Diafragma.",
+      "Anillo vaginal.",
+      "Preservativo masculino."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El anillo vaginal es un anticonceptivo hormonal combinado (Tabla 2, Tema 4). Los métodos de barrera (Tabla 4, Tema 4) son preservativo masculino, preservativo femenino y diafragma.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2089,
+    "numero": 89,
+    "codigo": 317,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "Dentro de las vacunas no compatibles no están:",
+    "opciones": [
+      "Neumococo 13 Valente (VNC13) y Neumococo 23 Valente (VNP23).",
+      "Rotavirus y polio oral",
+      "Triple vírica y fiebre amarilla.",
+      "Covid y gripe."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "En la Tabla 2 del Tema 3 ('Incompatibilidades para la administración simultánea de vacunas') figuran VNC13 con VNP23, triple vírica/tetravírica con fiebre amarilla, rotavirus con polio oral, cólera oral con otras orales y Menactra con VNC13/DTPa. COVID y gripe sí son compatibles.\n\nIndicadores / Escala / Baremo resumido: Intervalos de incompatibilidades (Tabla 2, Tema 3): VNC13 + VNP23 → niños 8 sem; adultos 8 sem (si VNC13 primero) o 12 meses (si VNP23 primero) | SRP/SRPV + fiebre amarilla → 28 días | Cólera oral + otras orales → 1 hora | Menactra + VNC13 → 28 días | DTPa + Menactra → 6 meses.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2090,
+    "numero": 90,
+    "codigo": 235,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Según la agencia internacional del cáncer (AICR) se puede afirmar que:",
+    "opciones": [
+      "Un alto índice glucémico de los alimentos se relaciona con mayor incidencia de cáncer",
+      "Alimentos y bebidas con sacarosa aumentan el riesgo de cáncer de próstata",
+      "Alimentos pobres en hierro aumenta el riesgo de cáncer colorrectal",
+      "Los pescados blancos y azules aumentan el riesgo de varios cánceres"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Según los datos de la AICR recogidos en el Tema 2, un alto índice glucémico de los alimentos se relaciona con mayor incidencia de cáncer. En cambio, son alimentos con fructosa los que aumentan el riesgo de cáncer de próstata, los ricos en hierro el de cáncer colorrectal, y los pescados blancos/azules disminuyen el riesgo de varios cánceres.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2091,
+    "numero": 91,
+    "codigo": 137,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Pertenecen a la revisión de los 12 años, cuidados generales como:",
+    "opciones": [
+      "Control de esfínteres.",
+      "Llanto: con desconocidos.",
+      "Hábitos tóxicos y sexualidad.",
+      "A y b correctas."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Tabla 14 (Revisión 12 años) del Tema 1, 'Hábitos tóxicos y sexualidad' forma parte de los cuidados generales. El control de esfínteres es de 2, 4 y 6 años, y el llanto con desconocidos es de la revisión de los 9 meses.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2092,
+    "numero": 92,
+    "codigo": 124,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "Señale la correcta sobre las recomendaciones específicas de los lácteos en el niño en la revisión de los 6 meses:",
+    "opciones": [
+      "Si lactancia materna, 9 o 10 tomas de pecho diarias.",
+      "Introducir leche de vaca hasta los 4 meses.",
+      "Los yogures naturales y el queso fresco pueden introducirse entre los 10 y 12 meses.",
+      "Si fórmula artificial, mínimo 5.000 ml al día de leche."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "En la Tabla 6 del Tema 1 se indica literalmente que los yogures naturales y el queso fresco pueden introducirse entre los 10 y 12 meses. En lactancia materna son 4 o 5 tomas diarias, en fórmula artificial mínimo 500 ml/día (no 5.000 ml) y la leche de vaca no se introduce hasta los 12 meses.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2093,
+    "numero": 93,
+    "codigo": 128,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "La ganancia de peso durante el 7º-9º mes es de:",
+    "opciones": [
+      "4.000 g al mes.",
+      "400 g al mes.",
+      "40 g al mes.",
+      "4.006 mg al mes."
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "En la Tabla 7 (Revisión 9 meses) del Tema 1 se indica literalmente que la ganancia de peso durante el 7.º-9.º mes es de 400 g al mes.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2094,
+    "numero": 94,
+    "codigo": 306,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La inmunidad adquirida activa puede ser",
+    "opciones": [
+      "Natural y humoral",
+      "Natural e innata.",
+      "Natural y artificial",
+      "Artificial y humoral."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "El Tema 3 divide la inmunidad adquirida activa en natural (infección presente) y artificial (vacunación con un antígeno).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2095,
+    "numero": 95,
+    "codigo": 436,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "Entre las recomendaciones en la atención a la mujer en el climaterio no se encuentra:",
+    "opciones": [
+      "Técnicas de relajación.",
+      "Educación acerca del impacto de la reducción de los estrógenos en la respuesta sexual.",
+      "Consumir alimentos ricos en vitamina E.",
+      "Aumentar el consumo de grasas saturadas."
+    ],
+    "correctaOriginal": 3,
+    "respuesta": "d",
+    "explicacion": "En la Tabla 9 del Tema 4 se recomienda consumir grasas saludables (junto con cereales integrales y proteínas saludables), alimentos ricos en vitamina E (reducen sofocos), vitamina B6 (mejora ánimo/cansancio), técnicas de relajación y educación sobre el impacto de la reducción estrogénica en la respuesta sexual.\n\nIndicadores / Escala / Baremo resumido: Ejercicios de Kegel (Tabla 10, Tema 4): Contraer simultáneamente alrededor del recto, vagina y uretra hacia dentro | Mantener 5-10 seg y relajar completamente | Repetir 5-10 contracciones cortas/rápidas descansando 5-10 seg | Realizar 3 veces al día (no contener respiración, no empujar hacia abajo, no contraer abdomen/glúteos/cuádriceps).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2096,
+    "numero": 96,
+    "codigo": 114,
+    "temaId": "esp_18",
+    "tema": "esp_18",
+    "enunciado": "La principal medida preventiva sobre la muerte súbita del lactante es:",
+    "opciones": [
+      "Postura al dormir en decúbito supino con la cabeza lateralizada hacia un lado, nunca decúbito prono y evitar decúbito lateral porque puede terminar en prono.",
+      "No evitar decúbito lateral porque puede terminar en prono.",
+      "Evitar la cabeza lateralizada.",
+      "Todas son falsas."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En la Tabla 1 del Tema 1 (Revisión RN-15 días), la recomendación literal para prevenir el síndrome de muerte súbita del lactante es colocar al bebé al dormir en decúbito supino con la cabeza lateralizada hacia un lado, nunca en decúbito prono y evitando el decúbito lateral porque puede acabar girándose a prono.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 1: Atención Primaria, Infancia y Adolescencia",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2097,
+    "numero": 97,
+    "codigo": 224,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Respecto a la prevención del cáncer, ¿qué tanto % se corresponde con la epigenética?:",
+    "opciones": [
+      "95-100%",
+      "90-95%",
+      "85-90%",
+      "80-85%"
+    ],
+    "correctaOriginal": 1,
+    "respuesta": "b",
+    "explicacion": "[PREGUNTA REVISADA Y CONFIRMADA CON EL PDF] En el apartado 4.2 del Tema 2 ('Prevención del cáncer', página 40) se afirma textualmente: 'aproximadamente tan solo un 5-10% de probabilidad se corresponde con el mismo [el genoma humano]. Por el contrario, el 90-95% restante se corresponde con la epigenética'. Por tanto, según el temario oficial, la opción correcta es b) 90-95%.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2098,
+    "numero": 98,
+    "codigo": 233,
+    "temaId": "esp_8",
+    "tema": "esp_8",
+    "enunciado": "Señala la opción correcta:",
+    "opciones": [
+      "Consumos de 30g al día de alcohol aumentan el riesgo de padecer cáncer colorrectal",
+      "Consumos de 40g al día de alcohol aumentan el riesgo de padecer cáncer colorrectal",
+      "Consumos de 46g al día de alcohol aumentan el riesgo de padecer cáncer de páncreas",
+      "Consumos de 44g al día de alcohol aumentan el riesgo de padecer cáncer de páncreas"
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "En el Tema 2 se especifica textualmente que consumos de 30 g/día de alcohol aumentan el riesgo de cáncer colorrectal y consumos de 45 g/día aumentan el riesgo de cáncer de páncreas.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 2: Promoción de Estilos de Vida Saludable en el Adulto",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2099,
+    "numero": 99,
+    "codigo": 326,
+    "temaId": "esp_9",
+    "tema": "esp_9",
+    "enunciado": "La utilización de guantes en la vacunación no es necesaria si:",
+    "opciones": [
+      "Siempre es necesaria.",
+      "Si hay mayor riesgo de contacto con fluidos o mucosas.",
+      "Presencia de lesiones del enfermero/a en las manos.",
+      "Por recomendación de riesgos laborales."
+    ],
+    "correctaOriginal": 0,
+    "respuesta": "a",
+    "explicacion": "Nota técnica sobre el enunciado: el Tema 3 establece que NO es necesaria la utilización de guantes EXCEPTO si hay mayor riesgo de contacto con fluidos o mucosas (como rotavirus oral o gripe intranasal), presencia de lesiones en las manos del profesional o recomendación de riesgos laborales. Como las opciones b, c y d describen los casos en los que SÍ es obligatorio usar guantes, por descarte la opción diferenciada en el test es la a).",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 3: Vacunación Sistemática en la Infancia, Adulto y Comunidad",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  },
+  {
+    "id": 2100,
+    "numero": 100,
+    "codigo": 416,
+    "temaId": "esp_16",
+    "tema": "esp_16",
+    "enunciado": "El anticonceptivo en presentación de implante subdérmico:",
+    "opciones": [
+      "Se inserta en la cara interna del brazo por personal sanitario, con una duración de tres meses.",
+      "Se inserta en la cara interna del brazo por personal sanitario, con una duración de cinco años.",
+      "Se inserta en la cara interna del brazo por personal sanitario, con una duración de tres años.",
+      "Se inserta en la cara interna del brazo por personal sanitario, con una duración de 1 año."
+    ],
+    "correctaOriginal": 2,
+    "respuesta": "c",
+    "explicacion": "Según la Tabla 3 del Tema 4, el implante subdérmico es un dispositivo de pequeño tamaño que se inserta en la cara interna del brazo por personal sanitario, con una duración de tres años. Destacan como ventajas su larga duración, reversión rápida de la fertilidad tras su retirada y compatibilidad con la lactancia materna.",
+    "fuente": "Enfermería Familiar y Comunitaria - Tema 4: Atención a la Mujer",
+    "origen": "Banco Enfermería Familiar y Comunitaria"
+  }
+]
