@@ -26,6 +26,11 @@
       "esp_3"
     ]
   },
+{
+  "id": "esp_45_caso_clinico_lrd",
+  "nombre": "Caso Clínico LRD (20 preguntas corregidas)",
+  "archivo": "esp_45_caso_clinico_lrd.json"
+}, 
   {
     "id": "esp_45_lrd_completo",
     "nombre": "Tema 45 - LRD y Heridas Crónicas (Caso clínico)",
