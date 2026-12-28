@@ -1,4 +1,3 @@
-
 {
   "version": 1,
   "carpeta": "casos_clinicos",
@@ -24,10 +23,13 @@
       ]
     },
     {
-  {
-  "id": "caso_clinico_mujer_lactancia_vacunacion",
-  "nombre": "caso_clinico_mujer_lactancia_vacunacion",
-  "archivo": "caso_clinico_mujer_lactancia_vacunacion.json"
+      "id": "caso_clinico_mujer_lactancia_vacunacion",
+      "nombre": "Mujer · Lactancia y vacunación",
+      "archivo": "caso_clinico_mujer_lactancia_vacunacion.json",
+      "tipo": "caso_clinico",
+      "temas": [
+        "esp_30",
+        "esp_36"
       ]
     }
   ]
