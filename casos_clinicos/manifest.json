@@ -22,6 +22,17 @@
         "esp_45"
       ]
     },
+ {
+    "id": "caso_clinico_accidente_trafico",
+    "nombre": "Caso Clínico: Accidente de Tráfico con Múltiples Víctimas",
+    "archivo": "ENFOPOS_caso_clinico_politraumatizado.json",
+    "tipo": "caso_clinico",
+    "temas": [
+      "Tema 2",
+      "Tema 3",
+      "Tema 4"
+    ]
+  },    
     {
       "id": "caso_clinico_mujer_lactancia_vacunacion",
       "nombre": "Mujer · Lactancia y vacunación",
