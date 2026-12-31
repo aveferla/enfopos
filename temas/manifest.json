@@ -85,7 +85,7 @@
     {
     "id": "esp_politraumatizado_shock",
     "nombre": "Paciente Politraumatizado y Shock (Temas 2–5)",
-    "archivo": "ENFOPOS_caso_clinico_politraumatizado-v2",
+    "archivo": "ENFOPOS_preguntas_politraumatizado.json",
     "tipo": "test",
     "temas": [
       "Tema 2",
