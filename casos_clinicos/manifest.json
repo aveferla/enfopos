@@ -50,18 +50,7 @@
         "esp_28",
         "esp_27",
         "esp_30"
-      ]
-    },
-    {
-      "id": "preguntas_politraumatizado_v3",
-      "nombre": "Banco Politraumatizado v3",
-      "archivo": "ENFOPOS_preguntas_politraumatizado-v3.json",
-      "tipo": "test",
-      "total_preguntas": 80,
-      "temas": [
-        "esp_27",
-        "esp_28",
-        "esp_30"
+ 
       ]
     }
   ]
