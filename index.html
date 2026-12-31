@@ -349,27 +349,24 @@
 
         <!-- VISTA CASOS CLÍNICOS (APARTE) -->
         <div id="view-casos" class="hidden space-y-4">
-            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-5">
                 <div class="flex flex-wrap justify-between items-center gap-3 border-b pb-4">
                     <div>
-                        <h2 class="text-lg sm:text-xl font-bold text-slate-900">Casos Clínicos (Apartado Dedicado)</h2>
-                        <p id="casos-estado-txt" class="text-xs text-slate-600 mt-0.5">Cargando casos_clinicos/manifest.json...</p>
+                        <h2 class="text-lg sm:text-xl font-bold text-slate-900">Casos Clínicos</h2>
+                        <p id="casos-estado-txt" class="text-xs text-slate-600 mt-0.5">Selecciona un caso para iniciar el quiz o carga un JSON.</p>
                     </div>
-                    <div class="flex items-center gap-2 flex-wrap">
-                        <button type="button" onclick="iniciarQuizCasosFiltrados()" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">Hacer en modo Quiz</button>
-                        <button type="button" onclick="volverMenu()" class="text-sm text-indigo-600 hover:text-indigo-800 font-bold px-2">← Volver al Menú</button>
-                    </div>
+                    <button type="button" onclick="volverMenu()" class="text-sm text-indigo-600 hover:text-indigo-800 font-bold px-2">← Volver al Menú</button>
                 </div>
-                <div class="flex flex-wrap gap-2 items-center">
-                    <select id="select-caso-archivo" onchange="renderizarCasosClinicosView()" class="bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold"></select>
-                    <select id="select-caso-tema" onchange="renderizarCasosClinicosView()" class="bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold">
-                        <option value="ALL">Todos los temas</option>
+                <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
+                    <select id="select-caso-archivo" onchange="seleccionarCasoClinicoQuiz(this.value)" class="flex-1 bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm font-bold text-slate-900">
+                        <option value="">-- Selecciona un caso clínico --</option>
+                        <option value="ALL">Todos los casos</option>
                     </select>
-                    <label class="text-xs font-bold text-slate-700 bg-slate-100 border border-slate-300 rounded-xl px-3 py-2 cursor-pointer">
-                        Cargar JSON: <input type="file" accept=".json" multiple onchange="cargarCasosDesdeArchivo(event)" class="hidden">
+                    <label class="text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 border border-slate-300 rounded-xl px-4 py-3 cursor-pointer text-center transition shrink-0">
+                        Cargar JSON
+                        <input type="file" accept=".json" multiple onchange="cargarCasosDesdeArchivo(event)" class="hidden">
                     </label>
                 </div>
-                <div id="lista-casos-clinicos" class="space-y-3"></div>
             </div>
         </div>
 
@@ -1339,7 +1336,7 @@ let modalidadActual = 'libre';
                   selectPrint.appendChild(opt);
               });
           }
-                function renderizarAcordeonesTemas() {
+                 function renderizarAcordeonesTemas() {
             const totalesBloque = { 'bloque-gen': 0, 'bloque-esp-1': 0, 'bloque-esp-2': 0, 'bloque-esp-3': 0 };
             Object.entries(CATALOGO_TEMAS).forEach(([temaId, info]) => {
                 if (Object.prototype.hasOwnProperty.call(totalesBloque, info.bloque)) {
@@ -2158,63 +2155,67 @@ let modalidadActual = 'libre';
 
         function poblarFiltrosCasosClinicos() {
             const selArch = document.getElementById('select-caso-archivo');
-            const selTema = document.getElementById('select-caso-tema');
-            if (!selArch || !selTema) return;
+            if (!selArch) return;
+            const previo = selArch.value;
             const mapaCasos = new Map();
             casosClinicosCargados.forEach(q => {
                 if (q._archivoCaso && !mapaCasos.has(q._archivoCaso)) {
                     mapaCasos.set(q._archivoCaso, q._nombreCaso || q._archivoCaso.replace(/\.json$/i, '').replace(/[_-]+/g, ' '));
                 }
             });
-            selArch.innerHTML = '<option value="ALL">Todos los casos</option>' +
+            selArch.innerHTML =
+                '<option value="">-- Selecciona un caso clínico --</option>' +
+                '<option value="ALL">Todos los casos</option>' +
                 [...mapaCasos.entries()].map(([arch, nom]) => `<option value="${arch}">${nom}</option>`).join('');
-            const temas = [...new Set(casosClinicosCargados.map(q => q.temaId).filter(Boolean))].sort();
-            selTema.innerHTML = '<option value="ALL">Todos los temas</option>' +
-                temas.map(t => `<option value="${t}">${t}</option>`).join('');
+            if (previo && (previo === 'ALL' || mapaCasos.has(previo))) {
+                selArch.value = previo;
+            }
         }
 
-        function obtenerCasosFiltrados() {
-            const arch = document.getElementById('select-caso-archivo')?.value || 'ALL';
-            const tema = document.getElementById('select-caso-tema')?.value || 'ALL';
-            return casosClinicosCargados.filter(q =>
-                (arch === 'ALL' || q._archivoCaso === arch) &&
-                (tema === 'ALL' || q.temaId === tema)
-            );
+        function obtenerCasosPorSeleccion(seleccion) {
+            if (!seleccion) return [];
+            if (seleccion === 'ALL') return [...casosClinicosCargados];
+            return casosClinicosCargados.filter(q => q._archivoCaso === seleccion);
         }
 
-        function renderizarCasosClinicosView() {
-            const lista = obtenerCasosFiltrados();
-            const estado = document.getElementById('casos-estado-txt');
-            if (estado) estado.textContent = `Casos únicos cargados: ${casosClinicosCargados.length} · Mostrando: ${lista.length} · También integrados dentro de Temas.`;
-            const cont = document.getElementById('lista-casos-clinicos');
-            if (!cont) return;
+        function seleccionarCasoClinicoQuiz(valor) {
+            if (!valor) return;
+            const lista = obtenerCasosPorSeleccion(valor).filter(esPreguntaValidaParaAleatoriaOImpresion);
             if (!lista.length) {
-                cont.innerHTML = '<div class="p-4 rounded-xl bg-slate-50 border text-sm text-slate-600">No hay casos clínicos cargados por fetch (puedes usar "Cargar JSON").</div>';
+                alert('No hay preguntas válidas en el caso clínico seleccionado.');
+                const sel = document.getElementById('select-caso-archivo');
+                if (sel) sel.value = '';
                 return;
             }
-            cont.innerHTML = lista.slice(0, 60).map((q, i) => `
-                <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2">
-                    <div class="flex justify-between text-xs text-slate-600 font-bold">
-                        <span>#${q.numero || i + 1} · ${q.temaId || 'general'}</span>
-                        <span>${q._nombreCaso || q._archivoCaso || ''}</span>
-                    </div>
-                    <p class="text-sm font-bold text-slate-900">${q.enunciado}</p>
-                    ${q.explicacion ? `<p class="text-xs text-slate-700 bg-white p-2.5 rounded-xl border">${q.explicacion}</p>` : ''}
-                </div>
-            `).join('');
+            const sel = document.getElementById('select-caso-archivo');
+            const nombreCaso = valor === 'ALL'
+                ? 'Todos los casos clínicos'
+                : (sel?.selectedOptions?.[0]?.textContent || valor);
+
+            examenEnCursoId = null;
+            preguntasActivas = JSON.parse(JSON.stringify(lista));
+            barajarArray(preguntasActivas);
+            prepararPreguntasYRespuestas();
+            arrancarQuizUI(`${nombreCaso} (${preguntasActivas.length} preguntas)`);
+            document.getElementById('quiz-timer').parentElement.classList.add('hidden');
+            segundosAcumuladosTest = 0;
+            segundosPreguntaActual = 0;
+            iniciarCronometrosQuiz();
         }
 
         async function cargarCasosDesdeArchivo(ev) {
             const files = [...(ev.target.files || [])];
             if (!files.length) return;
             const nuevas = [];
+            let ultimoArchivo = '';
             for (const f of files) {
                 try {
                     const arr = extraerArrayPreguntas(JSON.parse(await f.text()));
+                    ultimoArchivo = f.name;
                     arr.forEach((q, idx) => {
                         const normQ = normalizarPregunta(
                             { numero: q?.numero ?? (idx + 1), ...q },
-                            { origen: 'Caso clínico', _archivoCaso: f.name, esCasoClinico: true }
+                            { origen: 'Caso clínico', _archivoCaso: f.name, _nombreCaso: f.name.replace(/\.json$/i, '').replace(/[_-]+/g, ' '), esCasoClinico: true }
                         );
                         if (normQ.imagen) {
                             const baseImg = String(normQ.imagen).split('/').pop().split('\\').pop();
@@ -2227,21 +2228,12 @@ let modalidadActual = 'libre';
             casosClinicosCargados = deduplicarPreguntas([...casosClinicosCargados, ...nuevas]);
             consolidarBancoUnico();
             poblarFiltrosCasosClinicos();
-            renderizarCasosClinicosView();
             renderizarAcordeonesTemas();
-        }
-
-        function iniciarQuizCasosFiltrados() {
-            const lista = obtenerCasosFiltrados().filter(esPreguntaValidaParaAleatoriaOImpresion);
-            if (!lista.length) return alert('No hay preguntas de casos clínicos para iniciar el quiz.');
-            examenEnCursoId = null;
-            preguntasActivas = JSON.parse(JSON.stringify(lista));
-            barajarArray(preguntasActivas);
-            prepararPreguntasYRespuestas();
-            arrancarQuizUI(`Casos Clínicos (${preguntasActivas.length} preguntas)`);
-            document.getElementById('quiz-timer').parentElement.classList.add('hidden');
-            segundosAcumuladosTest = 0; segundosPreguntaActual = 0;
-            iniciarCronometrosQuiz();
+            const estado = document.getElementById('casos-estado-txt');
+            if (estado) estado.textContent = `Cargados ${nuevas.length} ítems desde JSON. Selecciona un caso para empezar el quiz.`;
+            const sel = document.getElementById('select-caso-archivo');
+            if (sel && ultimoArchivo) sel.value = '';
+            ev.target.value = '';
         }
 
         function mostrarPantallaCasosClinicos() {
@@ -2250,14 +2242,22 @@ let modalidadActual = 'libre';
             });
             document.getElementById('view-casos').classList.remove('hidden');
             actualizarBarraNavegacion('casos');
-            renderizarCasosClinicosView();
+            poblarFiltrosCasosClinicos();
+            const sel = document.getElementById('select-caso-archivo');
+            if (sel) sel.value = '';
+            const estado = document.getElementById('casos-estado-txt');
+            if (estado) {
+                estado.textContent = casosClinicosCargados.length
+                    ? `Casos disponibles: ${new Set(casosClinicosCargados.map(q => q._archivoCaso).filter(Boolean)).size} · Elige uno para empezar en modo Quiz.`
+                    : 'No hay casos cargados por fetch; usa "Cargar JSON" o elige una opción cuando esté disponible.';
+            }
         }
 
         function renderizarEscalasView() {
             const cats = ['Todas', ...new Set(ESCALAS_CATALOGO.map(e => e.cat))];
-            const catsEl = document.getElementById('filtros-cat-escalas');
-            if (catsEl) {
-                catsEl.innerHTML = cats.map(c =>
+            const filtEl = document.getElementById('filtros-cat-escalas');
+            if (filtEl) {
+                filtEl.innerHTML = cats.map(c =>
                     `<button type="button" onclick="catEscalaActiva='${c}';renderizarEscalasView();" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${c === catEscalaActiva ? 'bg-teal-600 text-white border-teal-600' : 'bg-slate-50 text-slate-800 border-slate-300'}">${c}</button>`
                 ).join('');
             }
@@ -2305,8 +2305,6 @@ let modalidadActual = 'libre';
     </script>
 </body>
 </html>
-
-
 
 
  
