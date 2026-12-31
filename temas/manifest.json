@@ -82,6 +82,18 @@
       "esp_45"
     ]
   },
+    {
+    "id": "esp_politraumatizado_shock",
+    "nombre": "Paciente Politraumatizado y Shock (Temas 2–5)",
+    "archivo": "ENFOPOS_preguntas_politraumatizado.js",
+    "tipo": "test",
+    "temas": [
+      "Tema 2",
+      "Tema 3",
+      "Tema 4",
+      "Tema 5"
+    ]
+  },
   {
     "id": "caso_clinico_mujer_lactancia_vacunacion",
     "nombre": "Mujer · Lactancia y vacunación",
