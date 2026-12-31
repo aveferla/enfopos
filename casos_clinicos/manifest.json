@@ -18,19 +18,7 @@
         "esp_9"
       ]
     },
-    {
-      "id": "caso_clinico_mujer_lactancia_vacunacion",
-      "nombre": "Mujer · Lactancia y vacunación",
-      "archivo": "caso_clinico_mujer_lactancia_vacunacion.json",
-      "tipo": "caso_clinico",
-      "total_preguntas": 20,
-      "temas": [
-        "esp_16",
-        "esp_17",
-        "esp_9"
-      ]
-    },
-    {
+       {
       "id": "esp_45_lrd",
       "nombre": "Lesiones relacionadas con la Dependencia (Tema 45)",
       "archivo": "esp_45_caso_clinico_lrd.json",
