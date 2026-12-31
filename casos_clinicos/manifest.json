@@ -15,7 +15,7 @@
     },
     {
       "id": "esp_45_lrd",
-      "nombre": "Caso Clínico LRD (esp_45)",
+      "nombre": "Lesiones relacionadas con la Dependencia",
       "archivo": "esp_45_caso_clinico_lrd.json",
       "tipo": "caso_clinico",
       "temas": [
@@ -24,7 +24,7 @@
     },
  {
     "id": "caso_clinico_accidente_trafico",
-    "nombre": "Caso Clínico: Accidente de Tráfico con Múltiples Víctimas",
+    "nombre": "Accidente de Tráfico con Múltiples Víctimas",
     "archivo": "ENFOPOS_caso_clinico_politraumatizado.json",
     "tipo": "caso_clinico",
     "temas": [
