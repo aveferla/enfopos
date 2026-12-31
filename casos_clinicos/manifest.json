@@ -63,16 +63,6 @@
         "esp_28",
         "esp_30"
       ]
-    },
-    {
-      "id": "preguntas_cronicidad_tabaquismo_v2",
-      "nombre": "Cronicidad y Tabaquismo v2",
-      "archivo": "ENFOPOS_preguntas_cronicidad_tabaquismo-v2.json",
-      "tipo": "test",
-      "total_preguntas": 100,
-      "temas": [
-        "gen_1"
-      ]
     }
   ]
 }
