@@ -4,7 +4,7 @@
   "tipo": "test",
   "version": "3.0",
   "convocatoria": "Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025)",
-  "nota_temario": "Se retiran las etiquetas 'Tema 2–5' de origen externo y se unifican bajo el bloque de Parte específica alineado con la oposición SACYL (Orden SAN/1396/2025), conservando la trazabilidad original en oposicion.trazabilidad_cuestionario y manteniendo tema_numero como pendiente de confirmar en el Anexo II.",
+  "nota_temario": "Se retiran las etiquetas 'Tema 2–5' de origen externo y se unifican bajo el bloque de Parte específica alineado con la oposición SACYL (Orden SAN/1396/2025), conservando la trazabilidad original en oposicion.trazabilidad_cuestionario y manteniendo tema_numero como pendiente de confirmar en el Anexo II. Se añade temaId por trazabilidad interna (traz_trauma_t2..t5) para evitar colisiones en la app hasta confirmar el Anexo II.",
   "preguntas": [
     {
       "id": 1,
@@ -25,7 +25,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 2,
@@ -46,7 +47,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 3,
@@ -67,7 +69,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 4,
@@ -88,7 +91,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 5,
@@ -109,7 +113,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 6,
@@ -130,7 +135,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 7,
@@ -151,7 +157,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 8,
@@ -172,7 +179,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 9,
@@ -193,7 +201,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 10,
@@ -214,7 +223,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 11,
@@ -235,7 +245,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 12,
@@ -256,7 +267,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 13,
@@ -277,7 +289,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 14,
@@ -298,7 +311,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 15,
@@ -319,7 +333,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 16,
@@ -340,7 +355,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 17,
@@ -361,7 +377,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 18,
@@ -382,7 +399,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 19,
@@ -403,7 +421,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 20,
@@ -424,7 +443,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 21,
@@ -445,7 +465,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 22,
@@ -466,7 +487,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 23,
@@ -487,7 +509,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 24,
@@ -508,7 +531,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 25,
@@ -529,7 +553,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 26,
@@ -550,7 +575,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 27,
@@ -571,7 +597,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 28,
@@ -592,7 +619,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 29,
@@ -613,7 +641,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 30,
@@ -634,7 +663,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 31,
@@ -655,7 +685,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 32,
@@ -676,7 +707,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 33,
@@ -697,7 +729,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 34,
@@ -718,7 +751,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 35,
@@ -739,7 +773,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 36,
@@ -760,7 +795,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 37,
@@ -781,7 +817,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 38,
@@ -802,7 +839,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 39,
@@ -823,7 +861,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 40,
@@ -844,7 +883,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 41,
@@ -865,7 +905,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 42,
@@ -886,7 +927,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 43,
@@ -907,7 +949,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 44,
@@ -928,7 +971,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 45,
@@ -949,7 +993,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 46,
@@ -970,7 +1015,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 47,
@@ -991,7 +1037,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 48,
@@ -1012,7 +1059,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 49,
@@ -1033,7 +1081,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 50,
@@ -1054,7 +1103,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 51,
@@ -1075,7 +1125,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 52,
@@ -1096,7 +1147,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 53,
@@ -1117,7 +1169,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 54,
@@ -1138,7 +1191,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 55,
@@ -1159,7 +1213,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 56,
@@ -1180,7 +1235,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 57,
@@ -1201,7 +1257,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 58,
@@ -1222,7 +1279,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 59,
@@ -1243,7 +1301,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 60,
@@ -1264,7 +1323,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 61,
@@ -1285,7 +1345,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 62,
@@ -1306,7 +1367,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 63,
@@ -1327,7 +1389,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 64,
@@ -1348,7 +1411,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 65,
@@ -1369,7 +1433,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 66,
@@ -1390,7 +1455,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 67,
@@ -1411,7 +1477,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 68,
@@ -1432,7 +1499,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 69,
@@ -1453,7 +1521,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 70,
@@ -1474,7 +1543,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 71,
@@ -1495,7 +1565,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 72,
@@ -1516,7 +1587,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 73,
@@ -1537,7 +1609,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Seguridad en escena, transporte sanitario, inmovilización y monitorización",
         "trazabilidad_cuestionario": "Tema 3"
-      }
+      },
+      "temaId": "traz_trauma_t3"
     },
     {
       "id": 74,
@@ -1558,7 +1631,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 75,
@@ -1579,7 +1653,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 76,
@@ -1600,7 +1675,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
     {
       "id": 77,
@@ -1621,7 +1697,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Epidemiología del trauma, fases asistenciales y triaje",
         "trazabilidad_cuestionario": "Tema 2"
-      }
+      },
+      "temaId": "traz_trauma_t2"
     },
     {
       "id": 78,
@@ -1642,9 +1719,10 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     },
-    {
+  {
       "id": 79,
       "pregunta": "148.- Ante un shock hipovolémico no debemos utilizar soluciones:",
       "opciones": {
@@ -1663,7 +1741,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Estados de shock, reposición de líquidos y cuidados críticos",
         "trazabilidad_cuestionario": "Tema 5"
-      }
+      },
+      "temaId": "traz_trauma_t5"
     },
     {
       "id": 80,
@@ -1684,7 +1763,8 @@
         "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
         "area_tematica": "Manejo de la vía aérea, ventilación e intubación",
         "trazabilidad_cuestionario": "Tema 4"
-      }
+      },
+      "temaId": "traz_trauma_t4"
     }
   ]
 }
