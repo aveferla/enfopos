@@ -6,7 +6,6 @@
   "preguntas": [
     {
       "id": 1,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "101.- Según los datos obtenidos, indica a cuál de las siguientes víctimas atendería en primer lugar el equipo de emergencias:",
       "opciones": {
         "a": "Conductor del vehículo 1.",
@@ -15,11 +14,19 @@
         "d": "Conductor del vehículo 3."
       },
       "respuesta": "a",
-      "explicacion": "El conductor del vehículo 1 presenta criterios de prioridad roja (inmediata): está inconsciente, con sangrado abundante y pulso radial rápido y superficial, pero aún ventila espontáneamente (paciente recuperable con riesgo vital inminente). El conductor del vehículo 2 está en parada cardiorrespiratoria sin pulso ni respiración en un escenario de múltiples víctimas (prioridad negra/expectante), la acompañante del vehículo 3 tiene una fractura cerrada/aislada (amarilla) y el conductor del vehículo 3 está ileso/ansioso (verde)."
+      "explicacion": "El conductor del vehículo 1 presenta criterios de prioridad roja (inmediata): está inconsciente, con sangrado abundante y pulso radial rápido y superficial, pero aún ventila espontáneamente (paciente recuperable con riesgo vital inminente). El conductor del vehículo 2 está en parada cardiorrespiratoria sin pulso ni respiración en un escenario de múltiples víctimas (prioridad negra/expectante), la acompañante del vehículo 3 tiene una fractura cerrada/aislada (amarilla) y el conductor del vehículo 3 está ileso/ansioso (verde).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 2,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "102.- Según el ABC del plan de actuación del paciente politraumatizado, lo que primero se debe evaluar es:",
       "opciones": {
         "a": "Circulación.",
@@ -28,11 +35,19 @@
         "d": "Exponer las lesiones."
       },
       "respuesta": "c",
-      "explicacion": "En la secuencia ABCDE del paciente politraumatizado, el primer paso (A) es asegurar la permeabilización de la vía aérea con control cervical."
+      "explicacion": "En la secuencia ABCDE del paciente politraumatizado, el primer paso (A) es asegurar la permeabilización de la vía aérea con control cervical.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 3,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "103.- Los signos de obstrucción de la vía aérea incluyen:",
       "opciones": {
         "a": "Traumatismo maxilofacial severo.",
@@ -41,11 +56,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "El traumatismo maxilofacial severo, la presencia de estridor y los cuerpos extraños son signos o causas directas de obstrucción de la vía aérea."
+      "explicacion": "El traumatismo maxilofacial severo, la presencia de estridor y los cuerpos extraños son signos o causas directas de obstrucción de la vía aérea.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 4,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "104.- Indica cuál de las siguientes lesiones pueden comprometer severamente la ventilación:",
       "opciones": {
         "a": "Neumotórax abierto.",
@@ -54,11 +77,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "El neumotórax abierto, el volet costal con contusión pulmonar y el neumotórax a tensión son lesiones torácicas que comprometen gravemente la ventilación."
+      "explicacion": "El neumotórax abierto, el volet costal con contusión pulmonar y el neumotórax a tensión son lesiones torácicas que comprometen gravemente la ventilación.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 5,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "105.- La víctima que estamos evaluando presenta un pulso rápido (134 lpm) superficial, esto es indicativo de:",
       "opciones": {
         "a": "Alteración cardíaca.",
@@ -67,11 +98,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "b",
-      "explicacion": "Nota: Revisar clave oficial del test (marcada como fallo al elegir la opción b). En la clínica del trauma la taquicardia superficial orienta a hipovolemia (shock hipovolémico), aunque conviene comprobar si la plantilla del curso la asigna a otra opción (como a: Alteración cardíaca o c: Normovolemia)."
+      "explicacion": "Nota: Revisar clave oficial del test (marcada como fallo al elegir la opción b). En la clínica del trauma la taquicardia superficial orienta a hipovolemia (shock hipovolémico), aunque conviene comprobar si la plantilla del curso la asigna a otra opción (como a: Alteración cardíaca o c: Normovolemia).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 6,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "106.- Indica cuál de las siguientes actuaciones incluye el examen neurológico:",
       "opciones": {
         "a": "Nivel de consciencia.",
@@ -80,11 +119,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "Nota: Revisar clave oficial del test (marcada como fallo al elegir la opción d). La evaluación neurológica básica comprende el nivel de consciencia y la respuesta pupilar y movimientos oculares; comprueba si el corrector excluye la valoración de traumatismos craneales, faciales o cervicales por considerarla parte de la inspección general."
+      "explicacion": "Nota: Revisar clave oficial del test (marcada como fallo al elegir la opción d). La evaluación neurológica básica comprende el nivel de consciencia y la respuesta pupilar y movimientos oculares; comprueba si el corrector excluye la valoración de traumatismos craneales, faciales o cervicales por considerarla parte de la inspección general.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 7,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "107.- En todo paciente con inestabilidad circulatoria se debe canalizar:",
       "opciones": {
         "a": "Una vía venosa periférica.",
@@ -93,11 +140,19 @@
         "d": "Ninguna es correcta."
       },
       "respuesta": "c",
-      "explicacion": "Ante cualquier paciente traumatizado con inestabilidad circulatoria se recomienda canalizar dos vías venosas periféricas cortas y de grueso calibre."
+      "explicacion": "Ante cualquier paciente traumatizado con inestabilidad circulatoria se recomienda canalizar dos vías venosas periféricas cortas y de grueso calibre.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 8,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "108.- Las mejores vías de acceso venoso periférico en el adulto son todas las siguientes excepto:",
       "opciones": {
         "a": "Vena antecubital.",
@@ -106,11 +161,19 @@
         "d": "Otras venas del antebrazo."
       },
       "respuesta": "b",
-      "explicacion": "La vena subclavia es una vía de acceso venoso central, no periférico (a diferencia de la vena antecubital y otras venas del antebrazo)."
+      "explicacion": "La vena subclavia es una vía de acceso venoso central, no periférico (a diferencia de la vena antecubital y otras venas del antebrazo).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 9,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "109.- La extricación del paciente incluye:",
       "opciones": {
         "a": "Inmovilización del paciente.",
@@ -119,11 +182,19 @@
         "d": "A y C son correctas."
       },
       "respuesta": "d",
-      "explicacion": "La extricación engloba las maniobras de inmovilización del paciente y su movilización/extracción hasta el medio de transporte (siendo la estabilización un objetivo paralelo o previo a la extracción)."
+      "explicacion": "La extricación engloba las maniobras de inmovilización del paciente y su movilización/extracción hasta el medio de transporte (siendo la estabilización un objetivo paralelo o previo a la extracción).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 10,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "110.- La inmovilización y extricación depende de varios factores como por ejemplo:",
       "opciones": {
         "a": "Distancia hasta el medio de transporte.",
@@ -132,11 +203,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "La técnica y velocidad de inmovilización y extricación dependen de la gravedad del paciente, los obstáculos existentes y la distancia hasta el medio de transporte."
+      "explicacion": "La técnica y velocidad de inmovilización y extricación dependen de la gravedad del paciente, los obstáculos existentes y la distancia hasta el medio de transporte.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 11,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "111.- El examen secundario de la víctima no se iniciará hasta que:",
       "opciones": {
         "a": "Se haya iniciado la resucitación resolviendo las urgencias vitales.",
@@ -145,11 +224,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "La evaluación secundaria no debe iniciarse hasta haber completado la valoración inicial, haber iniciado la resucitación resolviendo las amenazas vitales y haber reevaluado el ABC comprobando la estabilidad del paciente."
+      "explicacion": "La evaluación secundaria no debe iniciarse hasta haber completado la valoración inicial, haber iniciado la resucitación resolviendo las amenazas vitales y haber reevaluado el ABC comprobando la estabilidad del paciente.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 12,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "112.- Mediante la auscultación y percusión de ambos hemitórax se valorará y revevaluará:",
       "opciones": {
         "a": "Contusión pulmonar.",
@@ -158,11 +245,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "La auscultación y percusión comparativa de ambos hemitórax permite detectar y reevaluar contusiones pulmonares, neumotórax y hemotórax."
+      "explicacion": "La auscultación y percusión comparativa de ambos hemitórax permite detectar y reevaluar contusiones pulmonares, neumotórax y hemotórax.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 13,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "113.- La mejor valoración de una resucitación adecuada se realiza por la obtención de parámetros físicos cuantificables, como por ejemplo:",
       "opciones": {
         "a": "Saturación de O2.",
@@ -171,11 +266,19 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "La eficacia de la resucitación se controla mediante parámetros objetivos y cuantificables como la saturación de oxígeno, el pulso y la tensión arterial."
+      "explicacion": "La eficacia de la resucitación se controla mediante parámetros objetivos y cuantificables como la saturación de oxígeno, el pulso y la tensión arterial.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 14,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "114.- Dentro de los analgésicos opiáceos encontramos todos los siguientes excepto:",
       "opciones": {
         "a": "Morfina.",
@@ -184,11 +287,19 @@
         "d": "Tramadol."
       },
       "respuesta": "b",
-      "explicacion": "El metamizol es un analgésico no opiáceo (pirazolona), mientras que la morfina, el fentanilo y el tramadol son opiáceos."
+      "explicacion": "El metamizol es un analgésico no opiáceo (pirazolona), mientras que la morfina, el fentanilo y el tramadol son opiáceos.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     },
     {
       "id": 15,
-      "tema": "Caso clínico - Politraumatizado",
       "pregunta": "115.- Los efectos secundarios de las benzodiacepinas incluyen:",
       "opciones": {
         "a": "Disminución de la TA.",
@@ -197,7 +308,351 @@
         "d": "Todas son correctas."
       },
       "respuesta": "d",
-      "explicacion": "Las benzodiacepinas pueden provocar disminución de la tensión arterial, depresión del sistema nervioso central y depresión respiratoria."
+      "explicacion": "Las benzodiacepinas pueden provocar disminución de la tensión arterial, depresión del sistema nervioso central y depresión respiratoria.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
     }
-  ]
+  ],
+  "version": "2.0",
+  "convocatoria": "Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025)",
+  "nota_temario": "Se sustituye la etiqueta genérica 'Caso clínico - Politraumatizado' por el bloque de Parte específica alineado con la oposición SACYL (Orden SAN/1396/2025), manteniendo el número exacto de tema (1-54) como pendiente de confirmar en el Anexo II literal."
+}
+
+ENFOPOS_caso_clinico_politraumatizado-v3_2
+
+Exportar
+
+
+{
+  "id": "caso_clinico_accidente_trafico",
+  "nombre": "Caso Clínico: Accidente de Tráfico con Múltiples Víctimas",
+  "tipo": "caso_clinico",
+  "enunciado": "A las 18 horas recibimos una llamada en la sala de emergencias en la que nos alertan de un accidente de tráfico a 2 km en la que se han visto implicados 3 vehículos con varias víctimas. Nos dirigimos al lugar del accidente y a nuestra llegada los agentes de tráfico desplazados hacia el lugar del siniestro nos informan rápidamente que uno de los vehículos (vehículo 1) se ha salido de la vía invadiendo el carril contrario y chocando frontalmente contra un vehículo que circulaba en sentido contrario (vehículo 2), el otro vehículo implicado (vehículo 3) no ha podido frenar y ha colisionado por detrás contra el vehículo 2. En el lugar de la escena encontramos lo siguiente:\n• Varón de 40 años conductor del vehículo 3, se encuentra fuera del vehículo caminando nervioso, con las manos en la cabeza y claros signos de ansiedad.\n• Mujer de 38 años, acompañante del vehículo 3, que se encuentra sentada en el arcén llorando y gritando agarrándose la pierna izquierda en la que presenta deformidad e impotencia funcional.\n• Varón de 52 años, conductor del vehículo 2, se encuentra atrapado en el vehículo, no respira y no tiene pulso.\n• Varón de 23 años, conductor del vehículo 1, se encuentra dentro del vehículo atrapado sobre el volante inconsciente, presenta la cara y cabeza cubierta de sangre así como el abdomen, pulso radial rápido superficial, ventila espontáneamente.",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "101.- Según los datos obtenidos, indica a cuál de las siguientes víctimas atendería en primer lugar el equipo de emergencias:",
+      "opciones": {
+        "a": "Conductor del vehículo 1.",
+        "b": "Acompañante del vehículo 3.",
+        "c": "Conductor del vehículo 2.",
+        "d": "Conductor del vehículo 3."
+      },
+      "respuesta": "a",
+      "explicacion": "El conductor del vehículo 1 presenta criterios de prioridad roja (inmediata): está inconsciente, con sangrado abundante y pulso radial rápido y superficial, pero aún ventila espontáneamente (paciente recuperable con riesgo vital inminente). El conductor del vehículo 2 está en parada cardiorrespiratoria sin pulso ni respiración en un escenario de múltiples víctimas (prioridad negra/expectante), la acompañante del vehículo 3 tiene una fractura cerrada/aislada (amarilla) y el conductor del vehículo 3 está ileso/ansioso (verde).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 2,
+      "pregunta": "102.- Según el ABC del plan de actuación del paciente politraumatizado, lo que primero se debe evaluar es:",
+      "opciones": {
+        "a": "Circulación.",
+        "b": "Respiración.",
+        "c": "Permeabilización de la vía aérea con control cervical.",
+        "d": "Exponer las lesiones."
+      },
+      "respuesta": "c",
+      "explicacion": "En la secuencia ABCDE del paciente politraumatizado, el primer paso (A) es asegurar la permeabilización de la vía aérea con control cervical.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 3,
+      "pregunta": "103.- Los signos de obstrucción de la vía aérea incluyen:",
+      "opciones": {
+        "a": "Traumatismo maxilofacial severo.",
+        "b": "Presencia de estridor.",
+        "c": "Presencia de cuerpos extraños.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "El traumatismo maxilofacial severo, la presencia de estridor y los cuerpos extraños son signos o causas directas de obstrucción de la vía aérea.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 4,
+      "pregunta": "104.- Indica cuál de las siguientes lesiones pueden comprometer severamente la ventilación:",
+      "opciones": {
+        "a": "Neumotórax abierto.",
+        "b": "Volet costal con contusión pulmonar.",
+        "c": "Neumotórax a tensión.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "El neumotórax abierto, el volet costal con contusión pulmonar y el neumotórax a tensión son lesiones torácicas que comprometen gravemente la ventilación.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 5,
+      "pregunta": "105.- La víctima que estamos evaluando presenta un pulso rápido (134 lpm) superficial, esto es indicativo de:",
+      "opciones": {
+        "a": "Alteración cardíaca.",
+        "b": "Hipovolemia.",
+        "c": "Normovolemia.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "b",
+      "explicacion": "Nota: Revisar clave oficial del test (marcada como fallo al elegir la opción b). En la clínica del trauma la taquicardia superficial orienta a hipovolemia (shock hipovolémico), aunque conviene comprobar si la plantilla del curso la asigna a otra opción (como a: Alteración cardíaca o c: Normovolemia).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 6,
+      "pregunta": "106.- Indica cuál de las siguientes actuaciones incluye el examen neurológico:",
+      "opciones": {
+        "a": "Nivel de consciencia.",
+        "b": "Respuesta pupilar y movimientos oculares.",
+        "c": "Valorar la existencia de traumatismo craneal, facial o cervical.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "Nota: Revisar clave oficial del test (marcada como fallo al elegir la opción d). La evaluación neurológica básica comprende el nivel de consciencia y la respuesta pupilar y movimientos oculares; comprueba si el corrector excluye la valoración de traumatismos craneales, faciales o cervicales por considerarla parte de la inspección general.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 7,
+      "pregunta": "107.- En todo paciente con inestabilidad circulatoria se debe canalizar:",
+      "opciones": {
+        "a": "Una vía venosa periférica.",
+        "b": "Una vía venosa central.",
+        "c": "Dos vías venosas periféricas.",
+        "d": "Ninguna es correcta."
+      },
+      "respuesta": "c",
+      "explicacion": "Ante cualquier paciente traumatizado con inestabilidad circulatoria se recomienda canalizar dos vías venosas periféricas cortas y de grueso calibre.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 8,
+      "pregunta": "108.- Las mejores vías de acceso venoso periférico en el adulto son todas las siguientes excepto:",
+      "opciones": {
+        "a": "Vena antecubital.",
+        "b": "Subclavia.",
+        "c": "Vena femoral.",
+        "d": "Otras venas del antebrazo."
+      },
+      "respuesta": "b",
+      "explicacion": "La vena subclavia es una vía de acceso venoso central, no periférico (a diferencia de la vena antecubital y otras venas del antebrazo).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 9,
+      "pregunta": "109.- La extricación del paciente incluye:",
+      "opciones": {
+        "a": "Inmovilización del paciente.",
+        "b": "Estabilización del paciente.",
+        "c": "Movilización del paciente hasta el medio de transporte.",
+        "d": "A y C son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "La extricación engloba las maniobras de inmovilización del paciente y su movilización/extracción hasta el medio de transporte (siendo la estabilización un objetivo paralelo o previo a la extracción).",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 10,
+      "pregunta": "110.- La inmovilización y extricación depende de varios factores como por ejemplo:",
+      "opciones": {
+        "a": "Distancia hasta el medio de transporte.",
+        "b": "Gravedad del paciente.",
+        "c": "Obstáculos existentes.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "La técnica y velocidad de inmovilización y extricación dependen de la gravedad del paciente, los obstáculos existentes y la distancia hasta el medio de transporte.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 11,
+      "pregunta": "111.- El examen secundario de la víctima no se iniciará hasta que:",
+      "opciones": {
+        "a": "Se haya iniciado la resucitación resolviendo las urgencias vitales.",
+        "b": "Se haya reevaluado el ABC debiendo estar el enfermo estable.",
+        "c": "Se haya completado el examen inicial.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "La evaluación secundaria no debe iniciarse hasta haber completado la valoración inicial, haber iniciado la resucitación resolviendo las amenazas vitales y haber reevaluado el ABC comprobando la estabilidad del paciente.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 12,
+      "pregunta": "112.- Mediante la auscultación y percusión de ambos hemitórax se valorará y revevaluará:",
+      "opciones": {
+        "a": "Contusión pulmonar.",
+        "b": "Presencia de neumotórax.",
+        "c": "Presencia de hemotórax.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "La auscultación y percusión comparativa de ambos hemitórax permite detectar y reevaluar contusiones pulmonares, neumotórax y hemotórax.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 13,
+      "pregunta": "113.- La mejor valoración de una resucitación adecuada se realiza por la obtención de parámetros físicos cuantificables, como por ejemplo:",
+      "opciones": {
+        "a": "Saturación de O2.",
+        "b": "Pulso.",
+        "c": "Tensión arterial.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "La eficacia de la resucitación se controla mediante parámetros objetivos y cuantificables como la saturación de oxígeno, el pulso y la tensión arterial.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 14,
+      "pregunta": "114.- Dentro de los analgésicos opiáceos encontramos todos los siguientes excepto:",
+      "opciones": {
+        "a": "Morfina.",
+        "b": "Metamizol.",
+        "c": "Fentanil.",
+        "d": "Tramadol."
+      },
+      "respuesta": "b",
+      "explicacion": "El metamizol es un analgésico no opiáceo (pirazolona), mientras que la morfina, el fentanilo y el tramadol son opiáceos.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    },
+    {
+      "id": 15,
+      "pregunta": "115.- Los efectos secundarios de las benzodiacepinas incluyen:",
+      "opciones": {
+        "a": "Disminución de la TA.",
+        "b": "Depresión del SNC.",
+        "c": "Depresión respiratoria.",
+        "d": "Todas son correctas."
+      },
+      "respuesta": "d",
+      "explicacion": "Las benzodiacepinas pueden provocar disminución de la tensión arterial, depresión del sistema nervioso central y depresión respiratoria.",
+      "tema": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+      "oposicion": {
+        "convocatoria": "SACYL Enfermero/a — Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025; 54 temas: 9 generales + 45 específicos)",
+        "bloque": "Parte específica (Urgencias y emergencias / Atención al paciente politraumatizado)",
+        "tema_numero": null,
+        "estado_mapeo": "Pendiente de confirmar número literal en Anexo II (Orden SAN/1396/2025)",
+        "area_tematica": "Atención inicial al paciente politraumatizado, triaje y soporte vital en múltiples víctimas",
+        "trazabilidad_cuestionario": "Caso clínico - Politraumatizado"
+      }
+    }
+  ],
+  "version": "3.0",
+  "convocatoria": "Orden SAN/1396/2025 (BOCyL n.º 238, 11/12/2025)",
+  "nota_temario": "Se sustituye la etiqueta genérica 'Caso clínico - Politraumatizado' por el bloque de Parte específica alineado con la oposición SACYL (Orden SAN/1396/2025), manteniendo el número exacto de tema (1-54) como pendiente de confirmar en el Anexo II literal."
 }
