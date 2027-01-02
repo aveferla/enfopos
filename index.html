@@ -156,12 +156,30 @@
                     <h3 id="titulo-modalidad-label" class="text-sm font-bold uppercase tracking-wider text-indigo-200">Estado del Repositorio LAAF</h3>
                     <p class="text-xs text-indigo-300 mt-0.5">Progreso de hoy: <strong id="contador-hoy-resumen" class="text-white">0</strong> / 50 preguntas realizadas · Exámenes reales cargados: <strong id="contador-examenes-cargados" class="text-white">0</strong></p>
                 </div>
-                <div class="bg-indigo-800 border border-indigo-700 px-4 py-2 rounded-xl text-center">
-                    <span id="contador-total-global" class="text-lg font-extrabold font-mono">0</span>
-                    <span class="text-[10px] block text-indigo-300 uppercase">Preguntas Totales Únicas</span>
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="toggleInventarioArchivos()" class="bg-indigo-950/70 hover:bg-indigo-950 border border-indigo-600 text-indigo-100 text-xs font-bold px-3 py-2 rounded-xl transition">
+                        📁 Archivos (<span id="contador-archivos-ok">0</span>)
+                    </button>
+                    <div class="bg-indigo-800 border border-indigo-700 px-4 py-2 rounded-xl text-center">
+                        <span id="contador-total-global" class="text-lg font-extrabold font-mono">0</span>
+                        <span class="text-[10px] block text-indigo-300 uppercase">Preguntas en Archivos</span>
+                    </div>
                 </div>
             </div>
-<!-- AVISO EXAMEN GUARDADO -->
+
+            <!-- INVENTARIO DESPLEGABLE DE ARCHIVOS CARGADOS -->
+            <div id="panel-inventario-archivos" class="hidden bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+                <div class="flex flex-wrap justify-between items-center gap-2 border-b pb-2">
+                    <div>
+                        <h4 class="text-sm font-extrabold text-slate-900">Inventario de archivos leídos por manifest</h4>
+                        <p id="resumen-inventario-archivos" class="text-xs text-slate-600"></p>
+                    </div>
+                    <button type="button" onclick="toggleInventarioArchivos()" class="text-xs font-bold text-slate-500 hover:text-slate-800">Cerrar ✕</button>
+                </div>
+                <div id="lista-inventario-archivos" class="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-72 overflow-y-auto text-xs"></div>
+            </div>
+
+            <!-- AVISO EXAMEN GUARDADO -->
             <div id="banner-examen-guardado" class="hidden bg-amber-50 border border-amber-300 text-amber-950 p-4 rounded-2xl shadow-2xs flex flex-col sm:flex-row justify-between items-center gap-3">
                 <div class="text-xs sm:text-sm">
                     <p class="font-extrabold">💾 Tienes un test guardado en curso</p>
@@ -346,7 +364,6 @@
             </div>
         </div>
 
-
         <!-- VISTA CASOS CLÍNICOS (APARTE) -->
         <div id="view-casos" class="hidden space-y-4">
             <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-5">
@@ -476,29 +493,6 @@ let modalidadActual = 'libre';
             "bg-rose-50/70 border-rose-200 hover:bg-rose-50"
         ];
 
-        const NORMATIVA_ESP_3_BASE = [
-            "Constitución Española de 1978 (art. 43: derecho a la protección de la salud y organización de la salud pública; art. 148.1.21ª: competencias autonómicas en sanidad e higiene)",
-            "Ley 14/1986, de 25 de abril, General de Sanidad (articulación de la Atención Primaria de Salud, Zonas Básicas de Salud y Equipos de Atención Primaria)",
-            "Real Decreto 137/1984, de 11 de enero, sobre estructuras básicas de salud",
-            "Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización",
-            "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
-            "Ley 33/2011, de 4 de octubre, General de Salud Pública",
-            "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
-            "Orden SAS/1729/2010, de 17 de junio, por la que se aprueba y publica el programa formativo de la especialidad de Enfermería Familiar y Comunitaria",
-            "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (modificado por el Real Decreto 1302/2018)",
-            "Ley 8/2010, de 30 de agosto, de ordenación del sistema de salud de Castilla y León (organización territorial en Áreas y Zonas Básicas de Salud, Atención Primaria, participación comunitaria y derechos y deberes)",
-            "Decreto 42/2016, de 10 de noviembre, por el que se establece la organización y funcionamiento de la Gerencia Regional de Salud de Castilla y León",
-            "Decreto 14/2022, de 5 de mayo, por el que se establece la estructura orgánica de la Consejería de Sanidad",
-            "Mostaza JM, Pintó X, Armario P, Masana L, Real JT, Valdivielso P, et al. Estándares de la Sociedad Española de Arteriosclerosis 2024 para el control global del riesgo vascular. Clin Investig Arterioscler. 2024;36(2):133-194",
-            "Guía European Society of Cardiology 2024 sobre el manejo de la presión arterial elevada y la hipertensión. Grupo de Trabajo para el manejo de la presión arterial elevada y la hipertensión de la Sociedad Europea de Cardiología (ESC). Traducida por la Sociedad Española de Cardiología. 2024",
-            "Actualización del documento de consenso sobre prevención de la fragilidad en la persona mayor (2022). Grupo de Trabajo de Prevención de la Fragilidad y Caídas de la Estrategia de Promoción de la Salud y Prevención en el Sistema Nacional de Salud. Ministerio de Sanidad. Madrid; 2022",
-            "Lecube A., Azriel S., Barreiro E., Blay G., Carretero J., Ciudin A., Fernández JM., Flores L., de Hollanda A., Martínez E., Miñambres I., Moizé V., Morales C., Ramírez V., Salvador J., Soler MJ., Supervía M., Valentí V., Vicente G., Vilarrasa N., Malagón MªM. Guía Española GIRO: guía española del manejo integral y multidisciplinar de la obesidad en personas adultas, 2024",
-            "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease (GOLD 2025). Disponible en https://goldcopd.org/2025-gold-report/",
-            "Giménez Basallote S, Caballero Vega J, Martín Jiménez JA, Sánchez Fierro J, García García A. Guía práctica para el tratamiento en atención primaria de la artrosis en pacientes con comorbilidad. Madrid: SEMERGEN, SEMG; 2016",
-            "Ministerio de Sanidad, Consumo y Bienestar Social. Página oficial con información sobre cesación tabáquica y recursos disponibles. Consultado en febrero de 2025",
-            "Comité Nacional para la Prevención del Tabaquismo (CNPT). Recomendaciones y estrategias en la lucha contra el tabaquismo. Consultado en febrero de 2025"
-        ];
-
         const CATALOGO_TEMAS = {
             "gen_1": { bloque: "bloque-gen", label: "Tema 1", desc: "Estructura de la Consejería de Sanidad. Reglamento de la Gerencia Regional de Salud de Castilla y León. Estructura orgánica de los Servicios Centrales y Periféricos de la Gerencia Regional de Salud.", apuntesHTML: "", normativa: [] },
             "gen_2": { bloque: "bloque-gen", label: "Tema 2", desc: "Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del personal estatuario del Servicio de Salud de Castilla y León: Clasificación del personal estatutario. Provisión de plazas, selección y promoción interna. Adquisición y pérdida de la condición de personal estatutario fijo. Derechos y deberes. Ley 8/2010, de 30 de agosto de Ordenación del Sistema de Salud de Castilla y León.", apuntesHTML: "", normativa: [] },
@@ -521,7 +515,7 @@ let modalidadActual = 'libre';
             "esp_10": { bloque: "bloque-esp-1", label: "Tema 10", desc: "Educación para la Salud individual, grupal y comunitaria: Concepto, metodología y técnicas didácticas. Técnicas de Educación para la Salud para el fomento del autocuidado y promoción de la salud del paciente, cuidador principal y familia.", apuntesHTML: "", normativa: [] },
             "esp_11": { bloque: "bloque-esp-1", label: "Tema 11", desc: "Estrategia de promoción de la salud y de prevención en el Sistema nacional de Salud. Criterios para la elaboración de Programas de Educación para la Salud. Grupos de autoayuda: Concepto. Formación de Agentes de Salud. Participación comunitaria.", apuntesHTML: "", normativa: [] },
             "esp_12": { bloque: "bloque-esp-1", label: "Tema 12", desc: "Técnicas y habilidades de comunicación y relación interpersonal. Trabajo en equipo. Entrevista clínica: Concepto y características. Identificación de necesidades de apoyo emocional y psicológico al paciente, cuidador principal y familia.", apuntesHTML: "", normativa: [] },
-            "esp_13": { bloque: "bloque-esp-1", label: "Tema 13", desc: "Higiene en centros sanitarios: Conceptos generales. Antisépticos. Desinfectantes. Esterilización. Preparación y tipos de material a esterilizar, métodos de esterilización. Manipulación y conservación del material a esterilizar, métodos de esterilización. Manipulación y conservación del material estéril. Infección nosocomial. Medidas preventivas. Aislamiento hospitalario: Concepto, tipos y descripción. Gestión de residuos sanitarios.", apuntesHTML: "", normativa: [] },
+            "esp_13": { bloque: "bloque-esp-1", label: "Tema 13", desc: "Higiene en centros sanitarios: Conceptos generales. Antisépticos. Desinfectantes. Esterilización. Preparación y tipos de material a esterilizar, métodos de esterilización. Manipulación y conservación del material estéril. Infección nosocomial. Medidas preventivas. Aislamiento hospitalario: Concepto, tipos y descripción. Gestión de residuos sanitarios.", apuntesHTML: "", normativa: [] },
             "esp_14": { bloque: "bloque-esp-1", label: "Tema 14", desc: "Desarrollo de la conducta humana: Etapas del desarrollo. Tipos de personalidad. Hábitos. Motivación. Factores socioculturales: Su incidencia en la salud.", apuntesHTML: "", normativa: [] },
             "esp_15": { bloque: "bloque-esp-1", label: "Tema 15", desc: "Valoración y cuidados de enfermería en los problemas psicosociales y de adaptación del paciente hospitalizado.", apuntesHTML: "", normativa: [] },
             "esp_16": { bloque: "bloque-esp-2", label: "Tema 16", desc: "Sexualidad. Reproducción. Métodos anticonceptivos. Prevención de enfermedades de transmisión sexual.", apuntesHTML: "", normativa: [] },
@@ -552,7 +546,7 @@ let modalidadActual = 'libre';
             "esp_41": { bloque: "bloque-esp-3", label: "Tema 41", desc: "Valoración de enfermería a personas con problemas hematológicos: Anemias, síndromes hemorrágicos, Insuficiencias medulares. Transfusiones.", apuntesHTML: "", normativa: [] },
             "esp_42": { bloque: "bloque-esp-3", label: "Tema 42", desc: "Valoración y cuidados de enfermería en los principales problemas oftalmológicos: Miopía, hipermetropía, orzuelo, blefaritis, conjuntivitis, queratitis, glaucoma, retinopatía diabética, desprendimientos de retina y cataratas. Procedimientos y técnicas de enfermería: aplicación de gotas y pomadas oculares, irrigación del ojo, recogida de muestras conjuntivales. Valoración y cuidados de enfermería en los principales problemas otorrinolaringológicos: Otitis, presbiacusias, enfermedad de Meniere, sinusitis. Procedimientos y técnicas de enfermería: acumetría, audiometría, recogida de frotis nasal.", apuntesHTML: "", normativa: [] },
             "esp_43": { bloque: "bloque-esp-3", label: "Tema 43", desc: "Valoración y cuidados de enfermería a personas con problemas oncológicos. La enfermedad neoplásica: generalidades. Métodos de tratamiento y sus cuidados: cirugía, radioterapia y quimioterapia. Medicamentos antineoplásicos: Clasificación y efectos secundarios. Medicamentos coadyuvantes. Manipulación de medicamentos citostáticos.", apuntesHTML: "", normativa: [] },
-            "esp_44": { bloque: "bloque-esp-3", label: "Tema 44", desc: "Valoración y cuidados de enfermería del paciente quirúrgico: Preoperatorio, intraoperatorio y posquirúrgico. Cirugía MayorAmbulatoria y Cirugía Menor. Procedimientos de enfermería: Drenajes, curas y suturas.", apuntesHTML: "", normativa: [] },
+            "esp_44": { bloque: "bloque-esp-3", label: "Tema 44", desc: "Valoración y cuidados de enfermería del paciente quirúrgico: Preoperatorio, intraoperatorio y posquirúrgico. Cirugía Mayor Ambulatoria y Cirugía Menor. Procedimientos de enfermería: Drenajes, curas y suturas.", apuntesHTML: "", normativa: [] },
             "esp_45": { bloque: "bloque-esp-3", label: "Tema 45", desc: "Valoración y cuidados de enfermería a personas con problemas en la piel. Cuidados generales de la piel. Valoración integral del deterioro de la integridad cutánea. Valoración y cuidados de enfermería en las úlceras por presión: Concepto, factores de riesgo, localización. Procesos de formación y estadios. Escalas Braden, Norton modificada y EMINA. Medidas de prevención y tratamiento: Tipos de apósitos y materiales más utilizados.", apuntesHTML: "", normativa: [] }
         };
 
@@ -560,6 +554,7 @@ let modalidadActual = 'libre';
         let preguntasTemasCargadas = [];
         let casosClinicosCargados = [];
         let bancoPreguntasGlobal = [];
+        let inventarioArchivos = [];
         let catEscalaActiva = 'Todas';
 
         let estadisticasTemas = {};
@@ -579,7 +574,46 @@ let modalidadActual = 'libre';
         let examenEnCursoId = null;
         let cargaInicialPromesa = null;
         let respuestaSeleccionada = false;
-        let temaApunteSeleccionadoId = null;
+
+        function registrarInventario(carpeta, archivo, nombre, cantidad, ok, detalle = '') {
+            inventarioArchivos.push({ carpeta, archivo, nombre, cantidad, ok, detalle });
+        }
+
+        function toggleInventarioArchivos() {
+            const panel = document.getElementById('panel-inventario-archivos');
+            if (!panel) return;
+            panel.classList.toggle('hidden');
+            if (!panel.classList.contains('hidden')) {
+                renderizarInventarioArchivos();
+            }
+        }
+
+        function renderizarInventarioArchivos() {
+            const listaEl = document.getElementById('lista-inventario-archivos');
+            const resumenEl = document.getElementById('resumen-inventario-archivos');
+            const badgeOk = document.getElementById('contador-archivos-ok');
+            const okCount = inventarioArchivos.filter(x => x.ok).length;
+            const errCount = inventarioArchivos.filter(x => !x.ok).length;
+            const totalPreg = inventarioArchivos.reduce((acc, x) => acc + (x.cantidad || 0), 0);
+
+            if (badgeOk) badgeOk.textContent = `${okCount}/${inventarioArchivos.length}`;
+            if (resumenEl) {
+                resumenEl.textContent = `OK: ${okCount} · Sin cargar/404: ${errCount} · Total en archivos: ${totalPreg} preguntas`;
+            }
+            if (!listaEl) return;
+
+            listaEl.innerHTML = inventarioArchivos.map(item => `
+                <div class="p-2.5 rounded-xl border ${item.ok ? 'border-slate-200 bg-slate-50/70' : 'border-rose-200 bg-rose-50/70'} flex justify-between items-center gap-2">
+                    <div class="min-w-0">
+                        <p class="font-bold text-slate-900 truncate">${item.carpeta}/${item.archivo}</p>
+                        <p class="text-[11px] text-slate-600 truncate">${item.nombre}${item.detalle ? ` · ${item.detalle}` : ''}</p>
+                    </div>
+                    <span class="font-mono font-bold px-2 py-0.5 rounded-lg shrink-0 ${item.ok ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+                        ${item.ok ? `${item.cantidad} pgs` : '404'}
+                    </span>
+                </div>
+            `).join('');
+        }
 
         function actualizarBarraNavegacion(vistaActiva) {
             const navEl = document.getElementById('nav-rapida-global');
@@ -618,12 +652,6 @@ let modalidadActual = 'libre';
             }
             actualizarBarraNavegacion('temas');
         }
-
-        const EXAMENES_REALES_RESPALDO = [
-            { id: "examen_2026", nombre: "Examen Oficial SACYL (2026)", archivo: "examenes/examen_2026.json" },
-            { id: "examen_2025", nombre: "Examen Oficial SACYL (15/03/2025)", archivo: "examenes/examen_2025_03_15.json" },
-            { id: "examen_2024", nombre: "Examen Oficial SACYL (01/12/2024)", archivo: "examenes/examen_2024_12_01.json" }
-        ];
 
         const PREGUNTAS_INVENTADAS = [];
 
@@ -697,7 +725,6 @@ let modalidadActual = 'libre';
             const ex = normalizarTextoClave(q && q.examenId);
             return ex ? `${ex}::${base}` : base;
         }
-
 
         function deduplicarPreguntas(lista) {
             if (!Array.isArray(lista)) return [];
@@ -910,10 +937,6 @@ let modalidadActual = 'libre';
                 }
             } catch (_) {}
 
-            if (listaExamenes.length === 0) {
-                listaExamenes = [...EXAMENES_REALES_RESPALDO];
-            }
-
             const idsVistos = new Set();
             listaExamenes = listaExamenes.map((ex, i) => {
                 let uniqueId = ex.id;
@@ -925,17 +948,22 @@ let modalidadActual = 'libre';
             });
 
             const resultadosEx = await Promise.all(listaExamenes.map(async (ex) => {
+                const archCorto = ex.archivo.replace(/^examenes\//, '');
                 try {
                     const res = await fetch(`${ex.archivo}?v=${Date.now()}`, { cache: 'no-store' });
-                    if (!res.ok) return null;
+                    if (!res.ok) {
+                        registrarInventario('examenes', archCorto, ex.nombre, 0, false);
+                        return null;
+                    }
                     const data = await res.json();
                     const rawPreguntas = extraerArrayPreguntas(data);
                     const preguntas = rawPreguntas
                         .map((q, idx) => normalizarPreguntaExamen({ numero: q?.numero ?? (idx + 1), ...q }, ex))
                         .filter(q => String(q.enunciado || "").trim().length > 0 && Array.isArray(q.opciones) && q.opciones.length > 0);
+                    registrarInventario('examenes', archCorto, ex.nombre, preguntas.length, true);
                     return { ...ex, preguntas };
                 } catch (err) {
-                    console.error(`Error cargando ${ex.archivo}:`, err);
+                    registrarInventario('examenes', archCorto, ex.nombre, 0, false);
                     return null;
                 }
             }));
@@ -946,55 +974,65 @@ let modalidadActual = 'libre';
         }
 
         async function cargarPreguntasTemas() {
-            let archivosTemas = [];
+            let entradasTemas = [];
             try {
                 const resManifest = await fetch(`temas/manifest.json?v=${Date.now()}`, { cache: 'no-store' });
                 if (resManifest.ok) {
                     const mData = await resManifest.json();
-                    if (Array.isArray(mData)) {
-                       archivosTemas = mData.map(item => {
-                            const ruta = String(typeof item === 'string' ? item : (item.archivo || '')).trim();
-                            if (!ruta) return null;
-                            if (ruta.startsWith('temas/') || ruta.startsWith('apuntes/')) return ruta;
-                            return `temas/${ruta}`;
-                        }).filter(Boolean);
-                    }
+                    const lista = Array.isArray(mData) ? mData : (Array.isArray(mData?.archivos) ? mData.archivos : []);
+                    entradasTemas = lista.map((item, idx) => {
+                        if (typeof item === 'string') {
+                            const ruta = item.trim();
+                            return { ruta, nombre: ruta, temasManifest: [] };
+                        }
+                        const raw = String(item?.archivo || '').trim();
+                        if (!raw) return null;
+                        const ruta = (raw.startsWith('temas/') || raw.startsWith('apuntes/')) ? raw : `temas/${raw}`;
+                        const temasManifest = Array.isArray(item?.temas)
+                            ? item.temas.filter(t => Object.prototype.hasOwnProperty.call(CATALOGO_TEMAS, t))
+                            : [];
+                        return { ruta, nombre: item?.nombre || item?.id || `Tema ${idx + 1}`, temasManifest };
+                    }).filter(Boolean);
                 }
             } catch (_) {}
 
-            if (archivosTemas.length === 0) {
-                archivosTemas = [
-                    "temas/temas_generales_unificados.json",
-                    "temas/tema_gen_1.json",
-                    "temas/tema_gen_2.json",
-                    ...Object.keys(CATALOGO_TEMAS).map(tId => `temas/${tId}.json`)
-                ];
-            } else if (!archivosTemas.some(r => r.includes("temas_generales_unificados.json"))) {
-                archivosTemas.unshift("temas/temas_generales_unificados.json");
+            if (entradasTemas.length === 0) {
+                preguntasTemasCargadas = [];
+                return;
             }
 
-            const resultadosTemas = await Promise.all(archivosTemas.map(async (ruta) => {
+            const resultadosTemas = await Promise.all(entradasTemas.map(async (entry) => {
+                const archCorto = entry.ruta.replace(/^temas\//, '');
                 try {
-                    const res = await fetch(`${ruta}?v=${Date.now()}`, { cache: 'no-store' });
-                    if (!res.ok) return [];
+                    const res = await fetch(`${entry.ruta}?v=${Date.now()}`, { cache: 'no-store' });
+                    if (!res.ok) {
+                        registrarInventario('temas', archCorto, entry.nombre, 0, false);
+                        return [];
+                    }
                     const data = await res.json();
                     const temaRaiz = (data && typeof data === "object" && !Array.isArray(data))
                         ? (data.temaId || data.tema || data.id || null)
                         : null;
+                    const fallbackManifestTema = entry.temasManifest.length === 1 ? entry.temasManifest[0] : null;
                     const listaItems = extraerArrayPreguntas(data);
                     const itemsNormalizados = [];
                     listaItems.forEach((q, idx) => {
-                        const temaAsignado = (q && (q.temaId || q.tema)) || temaRaiz || undefined;
+                        const temaCandidato = (q && (q.temaId || q.tema)) || temaRaiz || fallbackManifestTema || undefined;
+                        const temaValido = temaCandidato && Object.prototype.hasOwnProperty.call(CATALOGO_TEMAS, temaCandidato)
+                            ? temaCandidato
+                            : undefined;
                         const norm = normalizarPregunta(
-                            { numero: q?.numero ?? (idx + 1), ...q, ...(temaAsignado ? { temaId: temaAsignado } : {}) },
-                            { origen: (q && q.origen) || "Banco por temas" }
+                            { numero: q?.numero ?? (idx + 1), ...q, ...(temaValido ? { temaId: temaValido } : {}) },
+                            { origen: (q && q.origen) || "Banco por temas", _archivoTema: archCorto }
                         );
                         if (norm.enunciado && norm.opciones.length > 0) {
                             itemsNormalizados.push(norm);
                         }
                     });
+                    registrarInventario('temas', archCorto, entry.nombre, itemsNormalizados.length, true);
                     return itemsNormalizados;
                 } catch (_) {
+                    registrarInventario('temas', archCorto, entry.nombre, 0, false);
                     return [];
                 }
             }));
@@ -1016,7 +1054,7 @@ let modalidadActual = 'libre';
                 if (q.temaId !== temaId) return;
                 const limpio = q.enunciado ? q.enunciado.trim() : "";
                 if (!limpio || !Array.isArray(q.opciones) || q.opciones.length === 0) return;
-                const k = clavePregunta(q);
+                const k = normalizarTextoClave(limpio);
                 if (k && vistos.has(k)) return;
                 if (k) vistos.add(k);
                 resultado.push(q);
@@ -1024,56 +1062,10 @@ let modalidadActual = 'libre';
             return resultado;
         }
 
-        function obtenerResumenBancoPreguntas() {
-            const fuente = [
-                ...examenesRealesCargados.flatMap(e => e.preguntas || []),
-                ...preguntasTemasCargadas,
-                ...casosClinicosCargados,
-                ...PREGUNTAS_INVENTADAS
-            ];
-            const porTema = new Map();
-            const sinTema = new Map();
-            const clavesTemaValidas = new Set(Object.keys(CATALOGO_TEMAS));
-            const vistasGlobales = new Set();
-            let registrosValidos = 0;
-            fuente.forEach((rawQ, idx) => {
-                const q = normalizarPregunta({ numero: rawQ?.numero ?? (idx + 1), ...rawQ });
-                if (!q.enunciado || !Array.isArray(q.opciones) || q.opciones.length === 0) return;
-                registrosValidos++;
-                const tema = String(q.temaId || '').trim();
-                const claveTexto = normalizarTextoClave(q.enunciado);
-                const claveUnica = q.examenId ? `${q.examenId}::${claveTexto}` : claveTexto;
-                if (vistasGlobales.has(claveUnica)) return;
-                vistasGlobales.add(claveUnica);
-                if (clavesTemaValidas.has(tema)) {
-                    if (!porTema.has(tema)) porTema.set(tema, new Set());
-                    porTema.get(tema).add(claveUnica);
-                } else {
-                    const grupo = tema || '(sin temaId)';
-                    if (!sinTema.has(grupo)) sinTema.set(grupo, new Set());
-                    sinTema.get(grupo).add(claveUnica);
-                }
-            });
-            const asignadas = [...porTema.values()].reduce((n, grupo) => n + grupo.size, 0);
-            const noAsignadas = [...sinTema.values()].reduce((n, grupo) => n + grupo.size, 0);
-            return { asignadas, noAsignadas, total: asignadas + noAsignadas,
-                registrosValidos, sinTema: [...sinTema].map(([tema, claves]) => ({ tema, cantidad: claves.size })) };
-        }
         function obtenerTotalPreguntasExamenesYTemas() {
-            return obtenerResumenBancoPreguntas().total;
+            return bancoPreguntasGlobal.length;
         }
-        function actualizarDesgloseBanco() {
-            const resumen = obtenerResumenBancoPreguntas();
-            const el = document.getElementById('desglose-banco-preguntas');
-            if (!el) return;
-            el.textContent = `${resumen.asignadas} distribuidas por temas + ${resumen.noAsignadas} sin tema reconocido = ${resumen.total} en el banco`;
-            const detalle = document.getElementById('detalle-temas-no-reconocidos');
-            if (detalle) {
-                detalle.textContent = resumen.sinTema.length
-                    ? 'Pendientes de clasificación: ' + resumen.sinTema.map(x => `${x.tema}: ${x.cantidad}`).join(' · ')
-                    : 'Todas las preguntas tienen un tema reconocido.';
-            }
-        }
+
         function consolidarBancoUnico() {
             const raw = [
                 ...examenesRealesCargados.flatMap(e => e.preguntas || []),
@@ -1087,10 +1079,7 @@ let modalidadActual = 'libre';
                 const q = normalizarPregunta({ numero: item?.numero ?? (idx + 1), ...item });
                 const limpio = q.enunciado ? q.enunciado.trim() : "";
                 if (!limpio || !Array.isArray(q.opciones) || q.opciones.length === 0) return;
-                const temaParte = q.temaId ? `${normalizarTextoClave(q.temaId)}::` : "";
-                const uniqKey = q.examenId
-                    ? `${q.examenId}::${temaParte}${normalizarTextoClave(limpio)}`
-                    : `${temaParte}${normalizarTextoClave(limpio)}`;
+                const uniqKey = normalizarTextoClave(limpio);
                 if (!vistos.has(uniqKey)) {
                     vistos.add(uniqKey);
                     bancoPreguntasGlobal.push(q);
@@ -1099,6 +1088,7 @@ let modalidadActual = 'libre';
         }
 
         async function ejecutarCargaInicial() {
+            inventarioArchivos = [];
             try {
                 await Promise.allSettled([
                     cargarExamenesReales(),
@@ -1111,6 +1101,7 @@ let modalidadActual = 'libre';
                 consolidarBancoUnico();
                 poblarSelectorExamenesOficiales();
                 renderizarAcordeonesTemas();
+                renderizarInventarioArchivos();
                 poblarSelectoresPDF();
                 actualizarControlesImpresion();
                 actualizarBarraNavegacion("menu");
@@ -1323,20 +1314,21 @@ let modalidadActual = 'libre';
             document.getElementById(`icon-${bloqueId}`).classList.toggle('rotate-180');
         }
 
-                  function poblarSelectoresPDF() {
-              const selectPrint = document.getElementById('select-print-tema');
-              if (!selectPrint) return;
-              selectPrint.innerHTML = '<option value="todos">-- Todos los temas --</option>';
-              Object.keys(CATALOGO_TEMAS).forEach(temaId => {
-                  const info = CATALOGO_TEMAS[temaId];
-                  if (!info) return;
-                  const opt = document.createElement('option');
-                  opt.value = temaId;
-                  opt.textContent = `${info.label}: ${info.desc}`;
-                  selectPrint.appendChild(opt);
-              });
-          }
-                 function renderizarAcordeonesTemas() {
+        function poblarSelectoresPDF() {
+            const selectPrint = document.getElementById('select-print-tema');
+            if (!selectPrint) return;
+            selectPrint.innerHTML = '<option value="todos">-- Todos los temas --</option>';
+            Object.keys(CATALOGO_TEMAS).forEach(temaId => {
+                const info = CATALOGO_TEMAS[temaId];
+                if (!info) return;
+                const opt = document.createElement('option');
+                opt.value = temaId;
+                opt.textContent = `${info.label}: ${info.desc}`;
+                selectPrint.appendChild(opt);
+            });
+        }
+
+        function renderizarAcordeonesTemas() {
             const totalesBloque = { 'bloque-gen': 0, 'bloque-esp-1': 0, 'bloque-esp-2': 0, 'bloque-esp-3': 0 };
             Object.entries(CATALOGO_TEMAS).forEach(([temaId, info]) => {
                 if (Object.prototype.hasOwnProperty.call(totalesBloque, info.bloque)) {
@@ -1392,7 +1384,6 @@ let modalidadActual = 'libre';
             if (elTotal) {
                 try {
                     elTotal.textContent = obtenerTotalPreguntasExamenesYTemas();
-                    actualizarDesgloseBanco();
                 } catch (_) {}
             }
         }
@@ -2092,13 +2083,7 @@ let modalidadActual = 'libre';
         ];
 
         async function cargarCasosClinicos() {
-            const respaldo = [
-                { archivo: "caso_clinico_101_120_v2_explicaciones_argumentadas.json", nombre: "Caso Clínico 101–120 (Anticoncepción, lactancia y vacunación)" },
-                { archivo: "caso_clinico_mujer_lactancia_vacunacion.json", nombre: "Mujer · Lactancia y vacunación" },
-                { archivo: "esp_45_caso_clinico_lrd.json", nombre: "Caso Clínico LRD (Tema 45)" },
-                { archivo: "cuestionario_temas_1_a_5_completo.json", nombre: "Cuestionario Temas 1 a 5" }
-            ];
-            let entradas = respaldo;
+            let entradas = [];
             try {
                 for (const mRuta of [`casos_clinicos/manifest.json`, `manifest_casos_clinicos.json`]) {
                     const r = await fetch(`${mRuta}?v=${Date.now()}`, { cache: 'no-store' });
@@ -2117,23 +2102,18 @@ let modalidadActual = 'libre';
                 }
             } catch (_) {}
 
-            if (!entradas.some(e => e.archivo.includes('mujer_lactancia_vacunacion'))) {
-                entradas.splice(1, 0, {
-                    archivo: "caso_clinico_mujer_lactancia_vacunacion.json",
-                    nombre: "Mujer · Lactancia y vacunación"
-                });
-            }
-
             const acum = [];
             for (const entrada of entradas) {
                 const limpio = entrada.archivo.replace(/^.*\//, '');
                 const etiqueta = entrada.nombre || limpio;
+                let cargado = false;
                 for (const ruta of [`casos_clinicos/${limpio}`, limpio]) {
                     try {
                         const res = await fetch(`${ruta}?v=${Date.now()}`, { cache: 'no-store' });
                         if (!res.ok) continue;
                         const data = await res.json();
                         const arr = extraerArrayPreguntas(data);
+                        let countCaso = 0;
                         arr.forEach((q, idx) => {
                             const normQ = normalizarPregunta(
                                 { numero: q?.numero ?? (idx + 1), ...q },
@@ -2143,10 +2123,18 @@ let modalidadActual = 'libre';
                                 const baseImg = String(normQ.imagen).split('/').pop().split('\\').pop();
                                 normQ.imagen = `assets/img/${baseImg}`;
                             }
-                            if (normQ.enunciado && normQ.opciones.length > 0) acum.push(normQ);
+                            if (normQ.enunciado && normQ.opciones.length > 0) {
+                                acum.push(normQ);
+                                countCaso++;
+                            }
                         });
+                        registrarInventario('casos_clinicos', limpio, etiqueta, countCaso, true);
+                        cargado = true;
                         break;
                     } catch (_) {}
+                }
+                if (!cargado) {
+                    registrarInventario('casos_clinicos', limpio, etiqueta, 0, false);
                 }
             }
             casosClinicosCargados = deduplicarPreguntas(acum);
