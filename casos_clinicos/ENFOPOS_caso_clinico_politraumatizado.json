@@ -5,7 +5,9 @@
   "preguntas": [
     {
       "id": 101,
-      "temaId": "esp_28",
+      "numero": 1,
+      "temaId": "esp_27",
+      "fuente": "ATLS / Soporte Vital en Trauma (XABCDE)",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Cuál es la prioridad inmediata en la valoración inicial (ABCDE)?",
       "opciones": [
@@ -14,12 +16,15 @@
         "Canalización de dos vías venosas periféricas",
         "Radiografía de tórax portátil"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "En el trauma grave actual (XABCDE / ABCDE) la prioridad absoluta es asegurar vía aérea con control cervical y frenar sangrados masivos antes que lesiones osteomusculares o pruebas complementarias."
     },
     {
       "id": 102,
+      "numero": 2,
       "temaId": "esp_27",
+      "fuente": "ATLS / Manejo de neumotórax a tensión",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "Si presenta abolición del murmullo vesicular en hemitórax derecho, timpanismo y desviación traqueal, ¿qué maniobra urgente está indicada?",
       "opciones": [
@@ -28,12 +33,15 @@
         "Pericardiocentesis subxifoidea",
         "Sondaje nasogástrico"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "El cuadro es compatible con neumotórax a tensión; requiere descompresión urgente seguida de drenaje torácico."
     },
     {
       "id": 103,
+      "numero": 3,
       "temaId": "esp_27",
+      "fuente": "Escala de Coma de Glasgow (GCS)",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Qué escala se utiliza de forma estándar para valorar el nivel de consciencia en el trauma?",
       "opciones": [
@@ -42,12 +50,15 @@
         "Escala de Braden",
         "Escala de Norton"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "La Escala de Coma de Glasgow (apertura ocular, respuesta verbal y motora) es la referencia en trauma."
     },
     {
       "id": 104,
+      "numero": 4,
       "temaId": "esp_27",
+      "fuente": "Control de hemorragias / Torniquete homologado",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "En el control de sangrado activo en extremidad que no cede con presión directa, ¿cuál es el siguiente paso indicado?",
       "opciones": [
@@ -56,12 +67,15 @@
         "Elevar el miembro sin vendaje",
         "Administrar vitamina K intravenosa"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "El torniquete táctico/homologado está indicado en hemorragias severas de extremidades refractarias a presión directa, anotando la hora de colocación."
     },
     {
       "id": 105,
+      "numero": 5,
       "temaId": "esp_27",
+      "fuente": "Shock hipovolémico hemorrágico",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Qué tipo de shock es el más probable inicialmente por el sangrado y la fractura de fémur?",
       "opciones": [
@@ -70,12 +84,15 @@
         "Shock anafiláctico",
         "Shock neurogénico puro"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "La pérdida hemática externa y el secuestro en fracturas mayores (como fémur) provocan shock hipovolémico."
     },
     {
       "id": 106,
+      "numero": 6,
       "temaId": "esp_27",
+      "fuente": "Reanimación en trauma hemorrágico",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "Respecto a la reanimación con líquidos en el trauma hemorrágico no controlado, ¿qué criterio es correcto?",
       "opciones": [
@@ -84,12 +101,15 @@
         "Evitar cualquier acceso vascular",
         "Administrar bicarbonato de entrada"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "Se evita la hemodilución excesiva y el desplazamiento del coágulo mediante hipotensión permisiva (salvo TCE grave donde prima la perfusión cerebral) y hemoderivados."
     },
     {
       "id": 107,
+      "numero": 7,
       "temaId": "esp_27",
+      "fuente": "CRASH-2 / Ácido tranexámico en trauma",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Qué fármaco antifibrinolítico se recomienda administrar precozmente (< 3 horas) en hemorragia traumática significativa?",
       "opciones": [
@@ -98,12 +118,15 @@
         "Acenocumarol",
         "Protamina"
       ],
+      "correctaOriginal": 0,
       "respuesta": 0,
       "explicacion": "El ácido tranexámico reduce la mortalidad por sangrado si se administra en las primeras 3 horas tras el trauma."
     },
     {
       "id": 108,
+      "numero": 8,
       "temaId": "esp_27",
+      "fuente": "Inmovilización y protección espinal",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "Ante sospecha de lesión medular/raquídea en el traslado, ¿cuál es la medida adecuada?",
       "opciones": [
@@ -112,12 +135,15 @@
         "Retirar collarín para explorar",
         "Sentar al paciente para facilitar la respiración"
       ],
+      "correctaOriginal": 0,
       "respuesta": 0,
       "explicacion": "La protección espinal incluye movilización en bloque y restricciones adecuadas evitando flexión/rotación."
     },
     {
       "id": 109,
+      "numero": 9,
       "temaId": "esp_27",
+      "fuente": "Complicaciones de fracturas de huesos largos",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Qué complicación debe vigilarse especialmente tras una fractura diafisaria de fémur?",
       "opciones": [
@@ -126,12 +152,15 @@
         "Otitis media",
         "Apendicitis"
       ],
+      "correctaOriginal": 0,
       "respuesta": 0,
       "explicacion": "Las fracturas de huesos largos conllevan riesgo de síndrome compartimental, TVP/TEP y síndrome de embolia grasa."
     },
     {
       "id": 110,
+      "numero": 10,
       "temaId": "esp_27",
+      "fuente": "Síndrome compartimental agudo",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Qué signo clínico es más precoz y sensible en un síndrome compartimental?",
       "opciones": [
@@ -140,12 +169,15 @@
         "Cianosis ungueal",
         "Fiebre alta"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "El dolor intenso/desproporcionado (sobre todo al estiramiento pasivo) aparece antes que la pérdida de pulso."
     },
     {
       "id": 111,
+      "numero": 11,
       "temaId": "esp_27",
+      "fuente": "Trauma pélvico y sondaje vesical",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "Si se sospecha fractura pélvica inestable asociada, ¿qué se debe evitar antes de descartar lesión uretral?",
       "opciones": [
@@ -154,12 +186,15 @@
         "Pulsioximetría",
         "Analgesia pautada"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "Signos de rotura uretral contraindican el sondaje vesical sin valoración urológica previa."
     },
     {
       "id": 112,
+      "numero": 12,
       "temaId": "esp_27",
+      "fuente": "Tríada letal del trauma",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Qué tríada forma parte de la 'tríada letal' del trauma?",
       "opciones": [
@@ -168,12 +203,15 @@
         "Hipoglucemia, hipertensión y taquicardia",
         "Hiperpotasemia, ictericia y oliguria"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "La hipotermia, la acidosis metabólica y la coagulopatía se retroalimentan empeorando el sangrado."
     },
     {
       "id": 113,
+      "numero": 13,
       "temaId": "esp_27",
+      "fuente": "Prevención de hipotermia en trauma",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Cuál es una medida enfermera clave para prevenir la hipotermia en el politraumatizado?",
       "opciones": [
@@ -182,12 +220,15 @@
         "Aplicar compresas frías en abdomen",
         "Ventilar la sala con aire frío"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "Prevenir la pérdida de calor es esencial para frenar la coagulopatía."
     },
     {
       "id": 114,
-      "temaId": "esp_30",
+      "numero": 14,
+      "temaId": "esp_27",
+      "fuente": "Transferencia asistencial (SBAR / ATMIST)",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "En la transferencia hospitalaria (SBAR / ATMIST), ¿qué dato es fundamental transmitir?",
       "opciones": [
@@ -196,12 +237,15 @@
         "Preferencia dietética del paciente",
         "Número de habitación deseado"
       ],
+      "correctaOriginal": 1,
       "respuesta": 1,
       "explicacion": "Una transferencia estructurada garantiza continuidad asistencial y seguridad del paciente."
     },
     {
       "id": 115,
-      "temaId": "esp_30",
+      "numero": 15,
+      "temaId": "esp_27",
+      "fuente": "Profilaxis antitetánica en heridas traumáticas",
       "contextoCaso": "Varón de 32 años que sufre accidente de tráfico de alta energía. Al llegar los servicios de emergencia se encuentra consciente, con taquipnea, dolor torácico intenso, deformidad en fémur izquierdo y sangrado activo en miembro inferior.",
       "enunciado": "¿Qué profilaxis suele revisarse en heridas traumáticas contaminadas de alto riesgo?",
       "opciones": [
@@ -210,9 +254,9 @@
         "BCG",
         "Triple vírica"
       ],
+      "correctaOriginal": 0,
       "respuesta": 0,
       "explicacion": "En heridas sucias/traumáticas se evalúa el estado vacunal antitetánico y la necesidad de inmunoglobulina."
     }
   ]
 }
-
